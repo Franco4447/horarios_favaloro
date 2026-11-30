@@ -1,9 +1,114 @@
 {
   "ok": true,
-  "generatedAt": "2026-11-30T02:06:42+00:00",
+  "generatedAt": "2026-11-30T12:04:21+00:00",
   "source": "multi_db",
-  "totalItems": 108,
+  "totalItems": 180,
   "rows": [
+    {
+      "fecha": "2026-11-30",
+      "año": "",
+      "carrera": "ATENEOS Y/O EVENTOS ESPECIALES",
+      "actividad": "UF - Aula Guardado ENFER",
+      "actividad_completa": "- UF - Aula Guardado ENFER",
+      "comision": "1",
+      "id_comision": "1",
+      "horario": "07:00 - 22:00",
+      "horario_ini": "07:00",
+      "horario_fin": "22:00",
+      "turno": "Turno Mañana",
+      "ubicacion": "ENTRE RÍOS 495",
+      "aula": "C012",
+      "docente": "CAMIO, Adriana Victoria",
+      "dia_semana": "Lunes",
+      "observacion": "",
+      "es_clase_virtual": false,
+      "origen_db": "sql_server",
+      "insert_ts": "30/11/2026, 09:04:21"
+    },
+    {
+      "fecha": "2026-11-30",
+      "año": "",
+      "carrera": "ATENEOS Y/O EVENTOS ESPECIALES",
+      "actividad": "HUFF - Residencia Clinica Medica",
+      "actividad_completa": "- HUFF - Residencia Clinica Medica",
+      "comision": "1",
+      "id_comision": "1",
+      "horario": "07:30 - 08:00",
+      "horario_ini": "07:30",
+      "horario_fin": "08:00",
+      "turno": "Turno Mañana",
+      "ubicacion": "SOLÍS 453",
+      "aula": "A104",
+      "docente": "TISSERA, Jorge Horacio",
+      "dia_semana": "Lunes",
+      "observacion": "",
+      "es_clase_virtual": false,
+      "origen_db": "sql_server",
+      "insert_ts": "30/11/2026, 09:04:21"
+    },
+    {
+      "fecha": "2026-11-30",
+      "año": "",
+      "carrera": "ATENEOS Y/O EVENTOS ESPECIALES",
+      "actividad": "UF - Epidemiología  ENF",
+      "actividad_completa": "- UF - Epidemiología  ENF",
+      "comision": "1",
+      "id_comision": "1",
+      "horario": "08:00 - 10:00",
+      "horario_ini": "08:00",
+      "horario_fin": "10:00",
+      "turno": "Turno Mañana",
+      "ubicacion": "ENTRE RÍOS 495",
+      "aula": "C212",
+      "docente": "TISSERA, Jorge Horacio",
+      "dia_semana": "Lunes",
+      "observacion": "",
+      "es_clase_virtual": false,
+      "origen_db": "sql_server",
+      "insert_ts": "30/11/2026, 09:04:21"
+    },
+    {
+      "fecha": "2026-11-30",
+      "año": "",
+      "carrera": "ATENEOS Y/O EVENTOS ESPECIALES",
+      "actividad": "UF - MED Neumonología",
+      "actividad_completa": "- UF - MED Neumonología",
+      "comision": "1",
+      "id_comision": "1",
+      "horario": "08:00 - 12:00",
+      "horario_ini": "08:00",
+      "horario_fin": "12:00",
+      "turno": "Turno Mañana",
+      "ubicacion": "SOLÍS 453",
+      "aula": "A102",
+      "docente": "VÁZQUEZ, Raquel Liliana",
+      "dia_semana": "Lunes",
+      "observacion": "",
+      "es_clase_virtual": false,
+      "origen_db": "sql_server",
+      "insert_ts": "30/11/2026, 09:04:21"
+    },
+    {
+      "fecha": "2026-11-30",
+      "año": "",
+      "carrera": "ATENEOS Y/O EVENTOS ESPECIALES",
+      "actividad": "UF - TAL 2 - NUT",
+      "actividad_completa": "- UF - TAL 2 - NUT",
+      "comision": "1",
+      "id_comision": "1",
+      "horario": "08:00 - 10:00",
+      "horario_ini": "08:00",
+      "horario_fin": "10:00",
+      "turno": "Turno Mañana",
+      "ubicacion": "AV. BELGRANO 1670",
+      "aula": "E202",
+      "docente": "TISSERA, Jorge Horacio",
+      "dia_semana": "Lunes",
+      "observacion": "",
+      "es_clase_virtual": false,
+      "origen_db": "sql_server",
+      "insert_ts": "30/11/2026, 09:04:21"
+    },
     {
       "fecha": "2026-11-30",
       "año": "2º año",
@@ -23,7 +128,7 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "29/11/2026, 23:06:42"
+      "insert_ts": "30/11/2026, 09:04:21"
     },
     {
       "fecha": "2026-11-30",
@@ -44,7 +149,7 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "29/11/2026, 23:06:42"
+      "insert_ts": "30/11/2026, 09:04:21"
     },
     {
       "fecha": "2026-11-30",
@@ -65,7 +170,49 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "29/11/2026, 23:06:42"
+      "insert_ts": "30/11/2026, 09:04:21"
+    },
+    {
+      "fecha": "2026-11-30",
+      "año": "1º año",
+      "carrera": "LICENCIATURA EN NUTRICIÓN",
+      "actividad": "Psicología de la Nutrición - Examen Final",
+      "actividad_completa": "1º año - Psicología de la Nutrición - Examen Final",
+      "comision": "0",
+      "id_comision": "0",
+      "horario": "08:00 - 10:00",
+      "horario_ini": "08:00",
+      "horario_fin": "10:00",
+      "turno": "Turno Mañana",
+      "ubicacion": "AV. BELGRANO 1670",
+      "aula": "E201",
+      "docente": "",
+      "dia_semana": "Lunes",
+      "observacion": "PSIN - Final - 30-11",
+      "es_clase_virtual": false,
+      "origen_db": "sql_server",
+      "insert_ts": "30/11/2026, 09:04:21"
+    },
+    {
+      "fecha": "2026-11-30",
+      "año": "2º año",
+      "carrera": "LICENCIATURA EN NUTRICIÓN",
+      "actividad": "Microbiología e Inmunología - Examen Final",
+      "actividad_completa": "2º año - Microbiología e Inmunología - Examen Final",
+      "comision": "0",
+      "id_comision": "0",
+      "horario": "08:00 - 11:00",
+      "horario_ini": "08:00",
+      "horario_fin": "11:00",
+      "turno": "Turno Mañana",
+      "ubicacion": "AV. BELGRANO 1670",
+      "aula": "E702",
+      "docente": "",
+      "dia_semana": "Lunes",
+      "observacion": "Final  MIC",
+      "es_clase_virtual": false,
+      "origen_db": "sql_server",
+      "insert_ts": "30/11/2026, 09:04:21"
     },
     {
       "fecha": "2026-11-30",
@@ -86,7 +233,49 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "29/11/2026, 23:06:42"
+      "insert_ts": "30/11/2026, 09:04:21"
+    },
+    {
+      "fecha": "2026-11-30",
+      "año": "3º año",
+      "carrera": "LICENCIATURA EN PSICOLOGÍA",
+      "actividad": "Evaluación Psicológica - Examen Final",
+      "actividad_completa": "3º año - Evaluación Psicológica - Examen Final",
+      "comision": "0",
+      "id_comision": "0",
+      "horario": "08:00 - 12:00",
+      "horario_ini": "08:00",
+      "horario_fin": "12:00",
+      "turno": "Turno Mañana",
+      "ubicacion": "SARMIENTO 1853",
+      "aula": "B501",
+      "docente": "",
+      "dia_semana": "Lunes",
+      "observacion": "",
+      "es_clase_virtual": false,
+      "origen_db": "sql_server",
+      "insert_ts": "30/11/2026, 09:04:21"
+    },
+    {
+      "fecha": "2026-11-30",
+      "año": "5º año",
+      "carrera": "LICENCIATURA EN PSICOLOGÍA",
+      "actividad": "Psicología Clínica: Niños y Adolescentes - Examen Final",
+      "actividad_completa": "5º año - Psicología Clínica: Niños y Adolescentes - Examen Final",
+      "comision": "0",
+      "id_comision": "0",
+      "horario": "08:00 - 10:00",
+      "horario_ini": "08:00",
+      "horario_fin": "10:00",
+      "turno": "Turno Mañana",
+      "ubicacion": "SARMIENTO 1853",
+      "aula": "B302",
+      "docente": "",
+      "dia_semana": "Lunes",
+      "observacion": "",
+      "es_clase_virtual": false,
+      "origen_db": "sql_server",
+      "insert_ts": "30/11/2026, 09:04:21"
     },
     {
       "fecha": "2026-11-30",
@@ -107,7 +296,28 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "29/11/2026, 23:06:42"
+      "insert_ts": "30/11/2026, 09:04:21"
+    },
+    {
+      "fecha": "2026-11-30",
+      "año": "3º año",
+      "carrera": "MEDICINA",
+      "actividad": "Medicina I - Medicina I",
+      "actividad_completa": "3º año - Medicina I",
+      "comision": "0",
+      "id_comision": "0",
+      "horario": "08:00 - 12:00",
+      "horario_ini": "08:00",
+      "horario_fin": "12:00",
+      "turno": "Turno Mañana",
+      "ubicacion": "AV. BELGRANO 1670",
+      "aula": "E501",
+      "docente": "CÁNEVA, Jorge Osvaldo",
+      "dia_semana": "Lunes",
+      "observacion": "Recup. 1º parcial - Neumo",
+      "es_clase_virtual": false,
+      "origen_db": "sql_server",
+      "insert_ts": "30/11/2026, 09:04:21"
     },
     {
       "fecha": "2026-11-30",
@@ -128,7 +338,7 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "29/11/2026, 23:06:42"
+      "insert_ts": "30/11/2026, 09:04:21"
     },
     {
       "fecha": "2026-11-30",
@@ -149,7 +359,7 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "29/11/2026, 23:06:42"
+      "insert_ts": "30/11/2026, 09:04:21"
     },
     {
       "fecha": "2026-11-30",
@@ -170,7 +380,7 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "29/11/2026, 23:06:42"
+      "insert_ts": "30/11/2026, 09:04:21"
     },
     {
       "fecha": "2026-11-30",
@@ -191,7 +401,133 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "29/11/2026, 23:06:42"
+      "insert_ts": "30/11/2026, 09:04:21"
+    },
+    {
+      "fecha": "2026-11-30",
+      "año": "5º año",
+      "carrera": "MEDICINA",
+      "actividad": "Pediatría",
+      "actividad_completa": "5º año - Pediatría",
+      "comision": "2",
+      "id_comision": "2",
+      "horario": "08:00 - 12:00",
+      "horario_ini": "08:00",
+      "horario_fin": "12:00",
+      "turno": "Turno Mañana",
+      "ubicacion": "HOSPITAL PIROVANO",
+      "aula": "HPIROVANO",
+      "docente": "COOK, Silvia Claudia",
+      "dia_semana": "Lunes",
+      "observacion": "",
+      "es_clase_virtual": false,
+      "origen_db": "sql_server",
+      "insert_ts": "30/11/2026, 09:04:21"
+    },
+    {
+      "fecha": "2026-11-30",
+      "año": "5º año",
+      "carrera": "MEDICINA",
+      "actividad": "Pediatría",
+      "actividad_completa": "5º año - Pediatría",
+      "comision": "1",
+      "id_comision": "1",
+      "horario": "08:00 - 12:00",
+      "horario_ini": "08:00",
+      "horario_fin": "12:00",
+      "turno": "Turno Mañana",
+      "ubicacion": "HOSPITAL PIROVANO",
+      "aula": "HPIROVANO",
+      "docente": "COOK, Silvia Claudia",
+      "dia_semana": "Lunes",
+      "observacion": "",
+      "es_clase_virtual": false,
+      "origen_db": "sql_server",
+      "insert_ts": "30/11/2026, 09:04:21"
+    },
+    {
+      "fecha": "2026-11-30",
+      "año": "1º año",
+      "carrera": "POSGRADO",
+      "actividad": "- Clínica de Endodoncia I",
+      "actividad_completa": "1º año - - Clínica de Endodoncia I",
+      "comision": "1",
+      "id_comision": "1",
+      "horario": "08:00 - 12:00",
+      "horario_ini": "08:00",
+      "horario_fin": "12:00",
+      "turno": "Turno Mañana",
+      "ubicacion": "ANCHORENA 1176",
+      "aula": "AODO1",
+      "docente": "FERNÁNDEZ MONJES, Eduardo Javier",
+      "dia_semana": "Lunes",
+      "observacion": "",
+      "es_clase_virtual": false,
+      "origen_db": "sql_server",
+      "insert_ts": "30/11/2026, 09:04:21"
+    },
+    {
+      "fecha": "2026-11-30",
+      "año": "2º año",
+      "carrera": "POSGRADO",
+      "actividad": "- Actividades Varias: Ateneos de Casos Clínicos. Toma de Evaluaciones. Preparación de Tesina",
+      "actividad_completa": "2º año - - Actividades Varias: Ateneos de Casos Clínicos. Toma de Evaluaciones. Preparación de Tesina",
+      "comision": "1",
+      "id_comision": "1",
+      "horario": "08:00 - 12:00",
+      "horario_ini": "08:00",
+      "horario_fin": "12:00",
+      "turno": "Turno Mañana",
+      "ubicacion": "ANCHORENA 1176",
+      "aula": "AODO1",
+      "docente": "FERNÁNDEZ MONJES, Eduardo Javier",
+      "dia_semana": "Lunes",
+      "observacion": "",
+      "es_clase_virtual": false,
+      "origen_db": "sql_server",
+      "insert_ts": "30/11/2026, 09:04:21"
+    },
+    {
+      "fecha": "2026-11-30",
+      "año": "2º año",
+      "carrera": "POSGRADO",
+      "actividad": "- Clínica de Endodoncia II",
+      "actividad_completa": "2º año - - Clínica de Endodoncia II",
+      "comision": "1",
+      "id_comision": "1",
+      "horario": "08:00 - 12:00",
+      "horario_ini": "08:00",
+      "horario_fin": "12:00",
+      "turno": "Turno Mañana",
+      "ubicacion": "ANCHORENA 1176",
+      "aula": "AODO1",
+      "docente": "FERNÁNDEZ MONJES, Eduardo Javier",
+      "dia_semana": "Lunes",
+      "observacion": "",
+      "es_clase_virtual": false,
+      "origen_db": "sql_server",
+      "insert_ts": "30/11/2026, 09:04:21"
+    },
+    {
+      "fecha": "2026-11-30",
+      "año": "",
+      "carrera": "ATENEOS Y/O EVENTOS ESPECIALES",
+      "actividad": "UF - MED Nefrología",
+      "actividad_completa": "- UF - MED Nefrología",
+      "comision": "1",
+      "id_comision": "1",
+      "horario": "08:30 - 12:00",
+      "horario_ini": "08:30",
+      "horario_fin": "12:00",
+      "turno": "Turno Mañana",
+      "ubicacion": "AV. BELGRANO 1670",
+      "aula": "E602",
+      "docente": "VÁZQUEZ, Raquel Liliana",
+      "dia_semana": "Lunes",
+      "observacion": "",
+      "es_clase_virtual": false,
+      "origen_db": "sql_server",
+      "insert_ts": "30/11/2026, 09:04:21"
     },
     {
       "fecha": "2026-11-30",
@@ -212,7 +548,133 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "29/11/2026, 23:06:42"
+      "insert_ts": "30/11/2026, 09:04:21"
+    },
+    {
+      "fecha": "2026-11-30",
+      "año": "",
+      "carrera": "ATENEOS Y/O EVENTOS ESPECIALES",
+      "actividad": "UF - NUTRICIÓN ENF",
+      "actividad_completa": "- UF - NUTRICIÓN ENF",
+      "comision": "1",
+      "id_comision": "1",
+      "horario": "09:00 - 12:00",
+      "horario_ini": "09:00",
+      "horario_fin": "12:00",
+      "turno": "Turno Mañana",
+      "ubicacion": "ENTRE RÍOS 495",
+      "aula": "C412",
+      "docente": "TISSERA, Jorge Horacio",
+      "dia_semana": "Lunes",
+      "observacion": "",
+      "es_clase_virtual": false,
+      "origen_db": "sql_server",
+      "insert_ts": "30/11/2026, 09:04:21"
+    },
+    {
+      "fecha": "2026-11-30",
+      "año": "",
+      "carrera": "ATENEOS Y/O EVENTOS ESPECIALES",
+      "actividad": "UF-Bases de Datos",
+      "actividad_completa": "- UF-Bases de Datos",
+      "comision": "1",
+      "id_comision": "1",
+      "horario": "09:00 - 12:00",
+      "horario_ini": "09:00",
+      "horario_fin": "12:00",
+      "turno": "Turno Mañana",
+      "ubicacion": "SARMIENTO 1853",
+      "aula": "B403",
+      "docente": "TISSERA, Jorge Horacio",
+      "dia_semana": "Lunes",
+      "observacion": "",
+      "es_clase_virtual": false,
+      "origen_db": "sql_server",
+      "insert_ts": "30/11/2026, 09:04:21"
+    },
+    {
+      "fecha": "2026-11-30",
+      "año": "",
+      "carrera": "ATENEOS Y/O EVENTOS ESPECIALES",
+      "actividad": "UF-Calculo III",
+      "actividad_completa": "- UF-Calculo III",
+      "comision": "1",
+      "id_comision": "1",
+      "horario": "09:00 - 12:00",
+      "horario_ini": "09:00",
+      "horario_fin": "12:00",
+      "turno": "Turno Mañana",
+      "ubicacion": "SARMIENTO 1853",
+      "aula": "B502",
+      "docente": "TISSERA, Jorge Horacio",
+      "dia_semana": "Lunes",
+      "observacion": "",
+      "es_clase_virtual": false,
+      "origen_db": "sql_server",
+      "insert_ts": "30/11/2026, 09:04:21"
+    },
+    {
+      "fecha": "2026-11-30",
+      "año": "",
+      "carrera": "ATENEOS Y/O EVENTOS ESPECIALES",
+      "actividad": "UF-Dosimetria Fisica y Aplica",
+      "actividad_completa": "- UF-Dosimetria Fisica y Aplica",
+      "comision": "1",
+      "id_comision": "1",
+      "horario": "09:00 - 12:00",
+      "horario_ini": "09:00",
+      "horario_fin": "12:00",
+      "turno": "Turno Mañana",
+      "ubicacion": "SARMIENTO 1853",
+      "aula": "B404",
+      "docente": "TISSERA, Jorge Horacio",
+      "dia_semana": "Lunes",
+      "observacion": "",
+      "es_clase_virtual": false,
+      "origen_db": "sql_server",
+      "insert_ts": "30/11/2026, 09:04:21"
+    },
+    {
+      "fecha": "2026-11-30",
+      "año": "",
+      "carrera": "ATENEOS Y/O EVENTOS ESPECIALES",
+      "actividad": "UF-Introduccón a la Computación",
+      "actividad_completa": "- UF-Introduccón a la Computación",
+      "comision": "1",
+      "id_comision": "1",
+      "horario": "09:00 - 12:00",
+      "horario_ini": "09:00",
+      "horario_fin": "12:00",
+      "turno": "Turno Mañana",
+      "ubicacion": "SARMIENTO 1853",
+      "aula": "B202",
+      "docente": "TISSERA, Jorge Horacio",
+      "dia_semana": "Lunes",
+      "observacion": "",
+      "es_clase_virtual": false,
+      "origen_db": "sql_server",
+      "insert_ts": "30/11/2026, 09:04:21"
+    },
+    {
+      "fecha": "2026-11-30",
+      "año": "",
+      "carrera": "ATENEOS Y/O EVENTOS ESPECIALES",
+      "actividad": "UF-Medicina Nuclear",
+      "actividad_completa": "- UF-Medicina Nuclear",
+      "comision": "1",
+      "id_comision": "1",
+      "horario": "09:00 - 12:00",
+      "horario_ini": "09:00",
+      "horario_fin": "12:00",
+      "turno": "Turno Mañana",
+      "ubicacion": "SARMIENTO 1853",
+      "aula": "B301",
+      "docente": "TISSERA, Jorge Horacio",
+      "dia_semana": "Lunes",
+      "observacion": "",
+      "es_clase_virtual": false,
+      "origen_db": "sql_server",
+      "insert_ts": "30/11/2026, 09:04:21"
     },
     {
       "fecha": "2026-11-30",
@@ -233,7 +695,49 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "29/11/2026, 23:06:42"
+      "insert_ts": "30/11/2026, 09:04:21"
+    },
+    {
+      "fecha": "2026-11-30",
+      "año": "1º año",
+      "carrera": "LICENCIATURA EN PSICOLOGÍA",
+      "actividad": "Historia de la Psicología - Examen Final",
+      "actividad_completa": "1º año - Historia de la Psicología - Examen Final",
+      "comision": "0",
+      "id_comision": "0",
+      "horario": "09:00 - 11:00",
+      "horario_ini": "09:00",
+      "horario_fin": "11:00",
+      "turno": "Turno Mañana",
+      "ubicacion": "SARMIENTO 1853",
+      "aula": "B402",
+      "docente": "",
+      "dia_semana": "Lunes",
+      "observacion": "",
+      "es_clase_virtual": false,
+      "origen_db": "sql_server",
+      "insert_ts": "30/11/2026, 09:04:21"
+    },
+    {
+      "fecha": "2026-11-30",
+      "año": "4º año",
+      "carrera": "LICENCIATURA EN PSICOLOGÍA",
+      "actividad": "Psicología Clínica: Orientación Cognitivo Conductual - Examen Final",
+      "actividad_completa": "4º año - Psicología Clínica: Orientación Cognitivo Conductual - Examen Final",
+      "comision": "0",
+      "id_comision": "0",
+      "horario": "09:00 - 13:00",
+      "horario_ini": "09:00",
+      "horario_fin": "13:00",
+      "turno": "Turno Mañana",
+      "ubicacion": "SARMIENTO 1853",
+      "aula": "B203",
+      "docente": "",
+      "dia_semana": "Lunes",
+      "observacion": "",
+      "es_clase_virtual": false,
+      "origen_db": "sql_server",
+      "insert_ts": "30/11/2026, 09:04:21"
     },
     {
       "fecha": "2026-11-30",
@@ -254,7 +758,70 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "29/11/2026, 23:06:42"
+      "insert_ts": "30/11/2026, 09:04:21"
+    },
+    {
+      "fecha": "2026-11-30",
+      "año": "",
+      "carrera": "ATENEOS Y/O EVENTOS ESPECIALES",
+      "actividad": "UF - ETICA Y DEONTOLOGIA PROFESIONAL ENF",
+      "actividad_completa": "- UF - ETICA Y DEONTOLOGIA PROFESIONAL ENF",
+      "comision": "1",
+      "id_comision": "1",
+      "horario": "10:00 - 13:00",
+      "horario_ini": "10:00",
+      "horario_fin": "13:00",
+      "turno": "Turno Mañana",
+      "ubicacion": "AV. BELGRANO 1670",
+      "aula": "E701",
+      "docente": "TISSERA, Jorge Horacio",
+      "dia_semana": "Lunes",
+      "observacion": "",
+      "es_clase_virtual": false,
+      "origen_db": "sql_server",
+      "insert_ts": "30/11/2026, 09:04:21"
+    },
+    {
+      "fecha": "2026-11-30",
+      "año": "",
+      "carrera": "ATENEOS Y/O EVENTOS ESPECIALES",
+      "actividad": "UF - LIQ MPV",
+      "actividad_completa": "- UF - LIQ MPV",
+      "comision": "1",
+      "id_comision": "1",
+      "horario": "10:00 - 13:00",
+      "horario_ini": "10:00",
+      "horario_fin": "13:00",
+      "turno": "Turno Mañana",
+      "ubicacion": "ENTRE RÍOS 495",
+      "aula": "C211",
+      "docente": "PIROLA, Daniel Alberto",
+      "dia_semana": "Lunes",
+      "observacion": "",
+      "es_clase_virtual": false,
+      "origen_db": "sql_server",
+      "insert_ts": "30/11/2026, 09:04:21"
+    },
+    {
+      "fecha": "2026-11-30",
+      "año": "",
+      "carrera": "ATENEOS Y/O EVENTOS ESPECIALES",
+      "actividad": "UF- Laboratorio y Trabajo de Campo Biología",
+      "actividad_completa": "- UF- Laboratorio y Trabajo de Campo Biología",
+      "comision": "1",
+      "id_comision": "1",
+      "horario": "10:00 - 17:00",
+      "horario_ini": "10:00",
+      "horario_fin": "17:00",
+      "turno": "Turno Mañana",
+      "ubicacion": "SOLÍS 453",
+      "aula": "A301",
+      "docente": "TISSERA, Jorge Horacio",
+      "dia_semana": "Lunes",
+      "observacion": "",
+      "es_clase_virtual": false,
+      "origen_db": "sql_server",
+      "insert_ts": "30/11/2026, 09:04:21"
     },
     {
       "fecha": "2026-11-30",
@@ -275,7 +842,7 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "29/11/2026, 23:06:42"
+      "insert_ts": "30/11/2026, 09:04:21"
     },
     {
       "fecha": "2026-11-30",
@@ -296,7 +863,7 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "29/11/2026, 23:06:42"
+      "insert_ts": "30/11/2026, 09:04:21"
     },
     {
       "fecha": "2026-11-30",
@@ -317,7 +884,70 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "29/11/2026, 23:06:42"
+      "insert_ts": "30/11/2026, 09:04:21"
+    },
+    {
+      "fecha": "2026-11-30",
+      "año": "2º año",
+      "carrera": "LICENCIATURA EN NUTRICIÓN",
+      "actividad": "Inglés Técnico II - Examen Final",
+      "actividad_completa": "2º año - Inglés Técnico II - Examen Final",
+      "comision": "0",
+      "id_comision": "0",
+      "horario": "10:00 - 12:00",
+      "horario_ini": "10:00",
+      "horario_fin": "12:00",
+      "turno": "Turno Mañana",
+      "ubicacion": "AV. BELGRANO 1670",
+      "aula": "E201",
+      "docente": "",
+      "dia_semana": "Lunes",
+      "observacion": "Final ING2 (Comisión 2)",
+      "es_clase_virtual": false,
+      "origen_db": "sql_server",
+      "insert_ts": "30/11/2026, 09:04:21"
+    },
+    {
+      "fecha": "2026-11-30",
+      "año": "3º año",
+      "carrera": "LICENCIATURA EN NUTRICIÓN",
+      "actividad": "Fisiopatología y Dietoterapia del Adulto",
+      "actividad_completa": "3º año - Fisiopatología y Dietoterapia del Adulto",
+      "comision": "0",
+      "id_comision": "0",
+      "horario": "10:00 - 13:00",
+      "horario_ini": "10:00",
+      "horario_fin": "13:00",
+      "turno": "Turno Mañana",
+      "ubicacion": "SOLÍS 453",
+      "aula": "A101",
+      "docente": "VÁZQUEZ, Raquel Liliana",
+      "dia_semana": "Lunes",
+      "observacion": "Parcial Recuperatorio (FISIOP)",
+      "es_clase_virtual": false,
+      "origen_db": "sql_server",
+      "insert_ts": "30/11/2026, 09:04:21"
+    },
+    {
+      "fecha": "2026-11-30",
+      "año": "4º año",
+      "carrera": "LICENCIATURA EN PSICOPEDAGOGÍA",
+      "actividad": "Clínica Psicopedagógica - Examen Final",
+      "actividad_completa": "4º año - Clínica Psicopedagógica - Examen Final",
+      "comision": "0",
+      "id_comision": "0",
+      "horario": "10:00 - 13:00",
+      "horario_ini": "10:00",
+      "horario_fin": "13:00",
+      "turno": "Turno Mañana",
+      "ubicacion": "SARMIENTO 1853",
+      "aula": "B302",
+      "docente": "",
+      "dia_semana": "Lunes",
+      "observacion": "",
+      "es_clase_virtual": false,
+      "origen_db": "sql_server",
+      "insert_ts": "30/11/2026, 09:04:21"
     },
     {
       "fecha": "2026-11-30",
@@ -338,7 +968,91 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "29/11/2026, 23:06:42"
+      "insert_ts": "30/11/2026, 09:04:21"
+    },
+    {
+      "fecha": "2026-11-30",
+      "año": "2º año",
+      "carrera": "MEDICINA",
+      "actividad": "Química Biológica",
+      "actividad_completa": "2º año - Química Biológica",
+      "comision": "0",
+      "id_comision": "0",
+      "horario": "10:00 - 13:00",
+      "horario_ini": "10:00",
+      "horario_fin": "13:00",
+      "turno": "Turno Mañana",
+      "ubicacion": "SOLÍS 453",
+      "aula": "A104",
+      "docente": "PIGNATARO, Omar Pedro",
+      "dia_semana": "Lunes",
+      "observacion": "Rec. QB",
+      "es_clase_virtual": false,
+      "origen_db": "sql_server",
+      "insert_ts": "30/11/2026, 09:04:21"
+    },
+    {
+      "fecha": "2026-11-30",
+      "año": "",
+      "carrera": "ATENEOS Y/O EVENTOS ESPECIALES",
+      "actividad": "UF - trasplante renal y Renopancreas",
+      "actividad_completa": "- UF - trasplante renal y Renopancreas",
+      "comision": "1",
+      "id_comision": "1",
+      "horario": "10:30 - 12:00",
+      "horario_ini": "10:30",
+      "horario_fin": "12:00",
+      "turno": "Turno Mañana",
+      "ubicacion": "ENTRE RÍOS 495",
+      "aula": "C411",
+      "docente": "TISSERA, Jorge Horacio",
+      "dia_semana": "Lunes",
+      "observacion": "",
+      "es_clase_virtual": false,
+      "origen_db": "sql_server",
+      "insert_ts": "30/11/2026, 09:04:21"
+    },
+    {
+      "fecha": "2026-11-30",
+      "año": "2º año",
+      "carrera": "LICENCIATURA EN PSICOLOGÍA",
+      "actividad": "Psicoanálisis - Examen Final",
+      "actividad_completa": "2º año - Psicoanálisis - Examen Final",
+      "comision": "0",
+      "id_comision": "0",
+      "horario": "10:30 - 14:00",
+      "horario_ini": "10:30",
+      "horario_fin": "14:00",
+      "turno": "Turno Mañana",
+      "ubicacion": "AV. BELGRANO 1670",
+      "aula": "E502",
+      "docente": "",
+      "dia_semana": "Lunes",
+      "observacion": "",
+      "es_clase_virtual": false,
+      "origen_db": "sql_server",
+      "insert_ts": "30/11/2026, 09:04:21"
+    },
+    {
+      "fecha": "2026-11-30",
+      "año": "",
+      "carrera": "ATENEOS Y/O EVENTOS ESPECIALES",
+      "actividad": "UF - GESTIÓN DE LOS SERVICIOS EN ENFERMERIA I INT",
+      "actividad_completa": "- UF - GESTIÓN DE LOS SERVICIOS EN ENFERMERIA I INT",
+      "comision": "1",
+      "id_comision": "1",
+      "horario": "11:00 - 14:00",
+      "horario_ini": "11:00",
+      "horario_fin": "14:00",
+      "turno": "Turno Mañana",
+      "ubicacion": "AV. BELGRANO 1670",
+      "aula": "E601",
+      "docente": "TISSERA, Jorge Horacio",
+      "dia_semana": "Lunes",
+      "observacion": "",
+      "es_clase_virtual": false,
+      "origen_db": "sql_server",
+      "insert_ts": "30/11/2026, 09:04:21"
     },
     {
       "fecha": "2026-11-30",
@@ -359,7 +1073,154 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "29/11/2026, 23:06:42"
+      "insert_ts": "30/11/2026, 09:04:21"
+    },
+    {
+      "fecha": "2026-11-30",
+      "año": "",
+      "carrera": "ATENEOS Y/O EVENTOS ESPECIALES",
+      "actividad": "UF - [ESP] UF - trasplante renal y Renopancreas",
+      "actividad_completa": "- UF - [ESP] UF - trasplante renal y Renopancreas",
+      "comision": "1",
+      "id_comision": "1",
+      "horario": "12:00 - 12:30",
+      "horario_ini": "12:00",
+      "horario_fin": "12:30",
+      "turno": "Turno Mañana",
+      "ubicacion": "ENTRE RÍOS 495",
+      "aula": "C411",
+      "docente": "TISSERA, Jorge Horacio",
+      "dia_semana": "Lunes",
+      "observacion": "",
+      "es_clase_virtual": false,
+      "origen_db": "sql_server",
+      "insert_ts": "30/11/2026, 09:04:21"
+    },
+    {
+      "fecha": "2026-11-30",
+      "año": "",
+      "carrera": "ATENEOS Y/O EVENTOS ESPECIALES",
+      "actividad": "UF - Esparcimiento",
+      "actividad_completa": "- UF - Esparcimiento",
+      "comision": "1",
+      "id_comision": "1",
+      "horario": "12:00 - 14:00",
+      "horario_ini": "12:00",
+      "horario_fin": "14:00",
+      "turno": "Turno Mañana",
+      "ubicacion": "AV. BELGRANO 1670",
+      "aula": "E202",
+      "docente": "TISSERA, Jorge Horacio",
+      "dia_semana": "Lunes",
+      "observacion": "",
+      "es_clase_virtual": false,
+      "origen_db": "sql_server",
+      "insert_ts": "30/11/2026, 09:04:21"
+    },
+    {
+      "fecha": "2026-11-30",
+      "año": "2º año",
+      "carrera": "LICENCIATURA EN NUTRICIÓN",
+      "actividad": "Bioética",
+      "actividad_completa": "2º año - Bioética",
+      "comision": "0",
+      "id_comision": "0",
+      "horario": "12:00 - 14:00",
+      "horario_ini": "12:00",
+      "horario_fin": "14:00",
+      "turno": "Turno Mañana",
+      "ubicacion": "AV. BELGRANO 1670",
+      "aula": "E201",
+      "docente": "CAMBARIERE, Roberto",
+      "dia_semana": "Lunes",
+      "observacion": "Parcial Recuperatorio BIOE",
+      "es_clase_virtual": false,
+      "origen_db": "sql_server",
+      "insert_ts": "30/11/2026, 09:04:21"
+    },
+    {
+      "fecha": "2026-11-30",
+      "año": "",
+      "carrera": "ATENEOS Y/O EVENTOS ESPECIALES",
+      "actividad": "UF-Lógica, Epistemología y Ética",
+      "actividad_completa": "- UF-Lógica, Epistemología y Ética",
+      "comision": "1",
+      "id_comision": "1",
+      "horario": "12:30 - 15:30",
+      "horario_ini": "12:30",
+      "horario_fin": "15:30",
+      "turno": "Turno Mañana",
+      "ubicacion": "SARMIENTO 1853",
+      "aula": "B502",
+      "docente": "TISSERA, Jorge Horacio",
+      "dia_semana": "Lunes",
+      "observacion": "",
+      "es_clase_virtual": false,
+      "origen_db": "sql_server",
+      "insert_ts": "30/11/2026, 09:04:21"
+    },
+    {
+      "fecha": "2026-11-30",
+      "año": "",
+      "carrera": "ATENEOS Y/O EVENTOS ESPECIALES",
+      "actividad": "HUFF -  Residencia de Cardiología",
+      "actividad_completa": "- HUFF - Residencia de Cardiología",
+      "comision": "1",
+      "id_comision": "1",
+      "horario": "13:00 - 14:00",
+      "horario_ini": "13:00",
+      "horario_fin": "14:00",
+      "turno": "Turno Mañana",
+      "ubicacion": "ENTRE RÍOS 495",
+      "aula": "C412",
+      "docente": "TISSERA, Jorge Horacio",
+      "dia_semana": "Lunes",
+      "observacion": "",
+      "es_clase_virtual": false,
+      "origen_db": "sql_server",
+      "insert_ts": "30/11/2026, 09:04:21"
+    },
+    {
+      "fecha": "2026-11-30",
+      "año": "",
+      "carrera": "ATENEOS Y/O EVENTOS ESPECIALES",
+      "actividad": "UF - MED Química General",
+      "actividad_completa": "- UF - MED Química General",
+      "comision": "1",
+      "id_comision": "1",
+      "horario": "13:00 - 16:00",
+      "horario_ini": "13:00",
+      "horario_fin": "16:00",
+      "turno": "Turno Mañana",
+      "ubicacion": "SOLÍS 453",
+      "aula": "A104",
+      "docente": "VÁZQUEZ, Raquel Liliana",
+      "dia_semana": "Lunes",
+      "observacion": "",
+      "es_clase_virtual": false,
+      "origen_db": "sql_server",
+      "insert_ts": "30/11/2026, 09:04:21"
+    },
+    {
+      "fecha": "2026-11-30",
+      "año": "",
+      "carrera": "ATENEOS Y/O EVENTOS ESPECIALES",
+      "actividad": "UF-Procesamiento Digital de Señales",
+      "actividad_completa": "- UF-Procesamiento Digital de Señales",
+      "comision": "1",
+      "id_comision": "1",
+      "horario": "13:00 - 16:00",
+      "horario_ini": "13:00",
+      "horario_fin": "16:00",
+      "turno": "Turno Mañana",
+      "ubicacion": "SARMIENTO 1853",
+      "aula": "B403",
+      "docente": "TISSERA, Jorge Horacio",
+      "dia_semana": "Lunes",
+      "observacion": "",
+      "es_clase_virtual": false,
+      "origen_db": "sql_server",
+      "insert_ts": "30/11/2026, 09:04:21"
     },
     {
       "fecha": "2026-11-30",
@@ -380,7 +1241,154 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "29/11/2026, 23:06:42"
+      "insert_ts": "30/11/2026, 09:04:21"
+    },
+    {
+      "fecha": "2026-11-30",
+      "año": "1º año",
+      "carrera": "POSGRADO",
+      "actividad": "- Asignaturas Co-curriculares: Búsqueda Bibliográfica, Inglés Técnico, Metodología de la Investigación I",
+      "actividad_completa": "1º año - - Asignaturas Co-curriculares: Búsqueda Bibliográfica, Inglés Técnico, Metodología de la Investigación I",
+      "comision": "1",
+      "id_comision": "1",
+      "horario": "13:00 - 17:00",
+      "horario_ini": "13:00",
+      "horario_fin": "17:00",
+      "turno": "Turno Mañana",
+      "ubicacion": "ANCHORENA 1176",
+      "aula": "AODO1",
+      "docente": "CAZAU, Pablo María José",
+      "dia_semana": "Lunes",
+      "observacion": "",
+      "es_clase_virtual": false,
+      "origen_db": "sql_server",
+      "insert_ts": "30/11/2026, 09:04:21"
+    },
+    {
+      "fecha": "2026-11-30",
+      "año": "",
+      "carrera": "ATENEOS Y/O EVENTOS ESPECIALES",
+      "actividad": "UF - KIN Kinefisiatría Legal, Ética y Deontología",
+      "actividad_completa": "- UF - KIN Kinefisiatría Legal, Ética y Deontología",
+      "comision": "1",
+      "id_comision": "1",
+      "horario": "14:00 - 16:00",
+      "horario_ini": "14:00",
+      "horario_fin": "16:00",
+      "turno": "Turno Mañana",
+      "ubicacion": "SOLÍS 453",
+      "aula": "A102",
+      "docente": "DI YELSI, Sergio Osvaldo",
+      "dia_semana": "Lunes",
+      "observacion": "",
+      "es_clase_virtual": false,
+      "origen_db": "sql_server",
+      "insert_ts": "30/11/2026, 09:04:21"
+    },
+    {
+      "fecha": "2026-11-30",
+      "año": "",
+      "carrera": "ATENEOS Y/O EVENTOS ESPECIALES",
+      "actividad": "UF - LIQ EST",
+      "actividad_completa": "- UF - LIQ EST",
+      "comision": "1",
+      "id_comision": "1",
+      "horario": "14:00 - 17:00",
+      "horario_ini": "14:00",
+      "horario_fin": "17:00",
+      "turno": "Turno Mañana",
+      "ubicacion": "SOLÍS 453",
+      "aula": "A101",
+      "docente": "GALLO, Silvana",
+      "dia_semana": "Lunes",
+      "observacion": "",
+      "es_clase_virtual": false,
+      "origen_db": "sql_server",
+      "insert_ts": "30/11/2026, 09:04:21"
+    },
+    {
+      "fecha": "2026-11-30",
+      "año": "",
+      "carrera": "ATENEOS Y/O EVENTOS ESPECIALES",
+      "actividad": "UF - MED Hematología",
+      "actividad_completa": "- UF - MED Hematología",
+      "comision": "1",
+      "id_comision": "1",
+      "horario": "14:00 - 16:00",
+      "horario_ini": "14:00",
+      "horario_fin": "16:00",
+      "turno": "Turno Mañana",
+      "ubicacion": "AV. BELGRANO 1670",
+      "aula": "E701",
+      "docente": "VÁZQUEZ, Raquel Liliana",
+      "dia_semana": "Lunes",
+      "observacion": "",
+      "es_clase_virtual": false,
+      "origen_db": "sql_server",
+      "insert_ts": "30/11/2026, 09:04:21"
+    },
+    {
+      "fecha": "2026-11-30",
+      "año": "",
+      "carrera": "ATENEOS Y/O EVENTOS ESPECIALES",
+      "actividad": "UF - MED ICBM IV",
+      "actividad_completa": "- UF - MED ICBM IV",
+      "comision": "1",
+      "id_comision": "1",
+      "horario": "14:00 - 17:00",
+      "horario_ini": "14:00",
+      "horario_fin": "17:00",
+      "turno": "Turno Mañana",
+      "ubicacion": "AV. BELGRANO 1670",
+      "aula": "E201",
+      "docente": "RAPACIOLI, Melina Paola",
+      "dia_semana": "Lunes",
+      "observacion": "",
+      "es_clase_virtual": false,
+      "origen_db": "sql_server",
+      "insert_ts": "30/11/2026, 09:04:21"
+    },
+    {
+      "fecha": "2026-11-30",
+      "año": "",
+      "carrera": "ATENEOS Y/O EVENTOS ESPECIALES",
+      "actividad": "UF - MED Toxicología",
+      "actividad_completa": "- UF - MED Toxicología",
+      "comision": "1",
+      "id_comision": "1",
+      "horario": "14:00 - 16:00",
+      "horario_ini": "14:00",
+      "horario_fin": "16:00",
+      "turno": "Turno Mañana",
+      "ubicacion": "AV. BELGRANO 1670",
+      "aula": "E501",
+      "docente": "VÁZQUEZ, Raquel Liliana",
+      "dia_semana": "Lunes",
+      "observacion": "",
+      "es_clase_virtual": false,
+      "origen_db": "sql_server",
+      "insert_ts": "30/11/2026, 09:04:21"
+    },
+    {
+      "fecha": "2026-11-30",
+      "año": "",
+      "carrera": "ATENEOS Y/O EVENTOS ESPECIALES",
+      "actividad": "UF-Electonica Analogica/ Instrumentación Biomédica",
+      "actividad_completa": "- UF-Electonica Analogica/ Instrumentación Biomédica",
+      "comision": "1",
+      "id_comision": "1",
+      "horario": "14:00 - 17:00",
+      "horario_ini": "14:00",
+      "horario_fin": "17:00",
+      "turno": "Turno Mañana",
+      "ubicacion": "SARMIENTO 1853",
+      "aula": "B302",
+      "docente": "TISSERA, Jorge Horacio",
+      "dia_semana": "Lunes",
+      "observacion": "",
+      "es_clase_virtual": false,
+      "origen_db": "sql_server",
+      "insert_ts": "30/11/2026, 09:04:21"
     },
     {
       "fecha": "2026-11-30",
@@ -401,7 +1409,7 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "29/11/2026, 23:06:42"
+      "insert_ts": "30/11/2026, 09:04:21"
     },
     {
       "fecha": "2026-11-30",
@@ -422,7 +1430,7 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "29/11/2026, 23:06:42"
+      "insert_ts": "30/11/2026, 09:04:21"
     },
     {
       "fecha": "2026-11-30",
@@ -443,7 +1451,112 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "29/11/2026, 23:06:42"
+      "insert_ts": "30/11/2026, 09:04:21"
+    },
+    {
+      "fecha": "2026-11-30",
+      "año": "",
+      "carrera": "ATENEOS Y/O EVENTOS ESPECIALES",
+      "actividad": "HUFF - Curso Anual Residentes Neumonología",
+      "actividad_completa": "- HUFF - Curso Anual Residentes Neumonología",
+      "comision": "1",
+      "id_comision": "1",
+      "horario": "15:00 - 16:00",
+      "horario_ini": "15:00",
+      "horario_fin": "16:00",
+      "turno": "Turno Vespertino",
+      "ubicacion": "ENTRE RÍOS 495",
+      "aula": "C111",
+      "docente": "CÁNEVA, Jorge Osvaldo",
+      "dia_semana": "Lunes",
+      "observacion": "",
+      "es_clase_virtual": false,
+      "origen_db": "sql_server",
+      "insert_ts": "30/11/2026, 09:04:21"
+    },
+    {
+      "fecha": "2026-11-30",
+      "año": "",
+      "carrera": "ATENEOS Y/O EVENTOS ESPECIALES",
+      "actividad": "UF - ETICA Y DEONTOLOGIA PROFESIONAL",
+      "actividad_completa": "- UF - ETICA Y DEONTOLOGIA PROFESIONAL",
+      "comision": "1",
+      "id_comision": "1",
+      "horario": "15:00 - 18:00",
+      "horario_ini": "15:00",
+      "horario_fin": "18:00",
+      "turno": "Turno Vespertino",
+      "ubicacion": "ENTRE RÍOS 495",
+      "aula": "C411",
+      "docente": "TISSERA, Jorge Horacio",
+      "dia_semana": "Lunes",
+      "observacion": "",
+      "es_clase_virtual": false,
+      "origen_db": "sql_server",
+      "insert_ts": "30/11/2026, 09:04:21"
+    },
+    {
+      "fecha": "2026-11-30",
+      "año": "",
+      "carrera": "ATENEOS Y/O EVENTOS ESPECIALES",
+      "actividad": "UF - GESTIÓN DE LOS SERVICIOS EN ENFERMERIA EXT",
+      "actividad_completa": "- UF - GESTIÓN DE LOS SERVICIOS EN ENFERMERIA EXT",
+      "comision": "1",
+      "id_comision": "1",
+      "horario": "15:00 - 18:00",
+      "horario_ini": "15:00",
+      "horario_fin": "18:00",
+      "turno": "Turno Vespertino",
+      "ubicacion": "AV. BELGRANO 1670",
+      "aula": "E602",
+      "docente": "TISSERA, Jorge Horacio",
+      "dia_semana": "Lunes",
+      "observacion": "",
+      "es_clase_virtual": false,
+      "origen_db": "sql_server",
+      "insert_ts": "30/11/2026, 09:04:21"
+    },
+    {
+      "fecha": "2026-11-30",
+      "año": "",
+      "carrera": "ATENEOS Y/O EVENTOS ESPECIALES",
+      "actividad": "UF - NUTRICIÓN ENF",
+      "actividad_completa": "- UF - NUTRICIÓN ENF",
+      "comision": "1",
+      "id_comision": "1",
+      "horario": "15:00 - 18:00",
+      "horario_ini": "15:00",
+      "horario_fin": "18:00",
+      "turno": "Turno Vespertino",
+      "ubicacion": "AV. BELGRANO 1670",
+      "aula": "E601",
+      "docente": "TISSERA, Jorge Horacio",
+      "dia_semana": "Lunes",
+      "observacion": "",
+      "es_clase_virtual": false,
+      "origen_db": "sql_server",
+      "insert_ts": "30/11/2026, 09:04:21"
+    },
+    {
+      "fecha": "2026-11-30",
+      "año": "",
+      "carrera": "ATENEOS Y/O EVENTOS ESPECIALES",
+      "actividad": "UF-Radiaciones y Radioprotección",
+      "actividad_completa": "- UF-Radiaciones y Radioprotección",
+      "comision": "1",
+      "id_comision": "1",
+      "horario": "15:00 - 18:00",
+      "horario_ini": "15:00",
+      "horario_fin": "18:00",
+      "turno": "Turno Vespertino",
+      "ubicacion": "SARMIENTO 1853",
+      "aula": "B501",
+      "docente": "TISSERA, Jorge Horacio",
+      "dia_semana": "Lunes",
+      "observacion": "",
+      "es_clase_virtual": false,
+      "origen_db": "sql_server",
+      "insert_ts": "30/11/2026, 09:04:21"
     },
     {
       "fecha": "2026-11-30",
@@ -464,7 +1577,7 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "29/11/2026, 23:06:42"
+      "insert_ts": "30/11/2026, 09:04:21"
     },
     {
       "fecha": "2026-11-30",
@@ -485,7 +1598,7 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "29/11/2026, 23:06:42"
+      "insert_ts": "30/11/2026, 09:04:21"
     },
     {
       "fecha": "2026-11-30",
@@ -506,7 +1619,7 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "29/11/2026, 23:06:42"
+      "insert_ts": "30/11/2026, 09:04:21"
     },
     {
       "fecha": "2026-11-30",
@@ -527,7 +1640,70 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "29/11/2026, 23:06:42"
+      "insert_ts": "30/11/2026, 09:04:21"
+    },
+    {
+      "fecha": "2026-11-30",
+      "año": "1º año",
+      "carrera": "LICENCIATURA EN KINESIOLOGÍA Y FISIATRÍA",
+      "actividad": "Anatomía y Anatomía Funcional",
+      "actividad_completa": "1º año - Anatomía y Anatomía Funcional",
+      "comision": "1",
+      "id_comision": "1",
+      "horario": "15:00 - 18:00",
+      "horario_ini": "15:00",
+      "horario_fin": "18:00",
+      "turno": "Turno Vespertino",
+      "ubicacion": "SOLÍS 453",
+      "aula": "A302",
+      "docente": "DI YELSI, Sergio Osvaldo",
+      "dia_semana": "Lunes",
+      "observacion": "",
+      "es_clase_virtual": false,
+      "origen_db": "sql_server",
+      "insert_ts": "30/11/2026, 09:04:21"
+    },
+    {
+      "fecha": "2026-11-30",
+      "año": "",
+      "carrera": "ATENEOS Y/O EVENTOS ESPECIALES",
+      "actividad": "UF - BIMA RXC I",
+      "actividad_completa": "- UF - BIMA RXC I",
+      "comision": "1",
+      "id_comision": "1",
+      "horario": "16:00 - 20:00",
+      "horario_ini": "16:00",
+      "horario_fin": "20:00",
+      "turno": "Turno Vespertino",
+      "ubicacion": "SOLÍS 453",
+      "aula": "A104",
+      "docente": "ROSSETTI, Adrián",
+      "dia_semana": "Lunes",
+      "observacion": "",
+      "es_clase_virtual": false,
+      "origen_db": "sql_server",
+      "insert_ts": "30/11/2026, 09:04:21"
+    },
+    {
+      "fecha": "2026-11-30",
+      "año": "",
+      "carrera": "ATENEOS Y/O EVENTOS ESPECIALES",
+      "actividad": "UF - KIN Semiopatología Médico-Kinésica II",
+      "actividad_completa": "- UF - KIN Semiopatología Médico-Kinésica II",
+      "comision": "1",
+      "id_comision": "1",
+      "horario": "16:30 - 19:30",
+      "horario_ini": "16:30",
+      "horario_fin": "19:30",
+      "turno": "Turno Vespertino",
+      "ubicacion": "ENTRE RÍOS 495",
+      "aula": "C211",
+      "docente": "DI YELSI, Sergio Osvaldo",
+      "dia_semana": "Lunes",
+      "observacion": "",
+      "es_clase_virtual": false,
+      "origen_db": "sql_server",
+      "insert_ts": "30/11/2026, 09:04:21"
     },
     {
       "fecha": "2026-11-30",
@@ -548,7 +1724,91 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "29/11/2026, 23:06:42"
+      "insert_ts": "30/11/2026, 09:04:21"
+    },
+    {
+      "fecha": "2026-11-30",
+      "año": "",
+      "carrera": "ATENEOS Y/O EVENTOS ESPECIALES",
+      "actividad": "UF-Introducción a la Física Nuclear",
+      "actividad_completa": "- UF-Introducción a la Física Nuclear",
+      "comision": "1",
+      "id_comision": "1",
+      "horario": "17:00 - 21:00",
+      "horario_ini": "17:00",
+      "horario_fin": "21:00",
+      "turno": "Turno Vespertino",
+      "ubicacion": "SARMIENTO 1853",
+      "aula": "B301",
+      "docente": "TISSERA, Jorge Horacio",
+      "dia_semana": "Lunes",
+      "observacion": "",
+      "es_clase_virtual": false,
+      "origen_db": "sql_server",
+      "insert_ts": "30/11/2026, 09:04:21"
+    },
+    {
+      "fecha": "2026-11-30",
+      "año": "",
+      "carrera": "ATENEOS Y/O EVENTOS ESPECIALES",
+      "actividad": "UF-charla informativa de la Especialización en Psi",
+      "actividad_completa": "- UF-charla informativa de la Especialización en Psi",
+      "comision": "1",
+      "id_comision": "1",
+      "horario": "17:30 - 20:00",
+      "horario_ini": "17:30",
+      "horario_fin": "20:00",
+      "turno": "Turno Vespertino",
+      "ubicacion": "Virtual (Zoom)",
+      "aula": "z_fcm_10",
+      "docente": "TISSERA, Jorge Horacio",
+      "dia_semana": "Lunes",
+      "observacion": "Clase virtual",
+      "es_clase_virtual": true,
+      "origen_db": "sql_server",
+      "insert_ts": "30/11/2026, 09:04:21"
+    },
+    {
+      "fecha": "2026-11-30",
+      "año": "",
+      "carrera": "ATENEOS Y/O EVENTOS ESPECIALES",
+      "actividad": "UF -  Programa de Nivelación FCM",
+      "actividad_completa": "- UF - Programa de Nivelación FCM",
+      "comision": "1",
+      "id_comision": "1",
+      "horario": "18:00 - 21:00",
+      "horario_ini": "18:00",
+      "horario_fin": "21:00",
+      "turno": "Turno Vespertino",
+      "ubicacion": "Virtual (Zoom)",
+      "aula": "z_fcm_21",
+      "docente": "FLORES, Domingo Vladimir",
+      "dia_semana": "Lunes",
+      "observacion": "Clase virtual",
+      "es_clase_virtual": true,
+      "origen_db": "sql_server",
+      "insert_ts": "30/11/2026, 09:04:21"
+    },
+    {
+      "fecha": "2026-11-30",
+      "año": "1º año",
+      "carrera": "LICENCIATURA EN KINESIOLOGÍA Y FISIATRÍA",
+      "actividad": "Anatomía y Anatomía Funcional",
+      "actividad_completa": "1º año - Anatomía y Anatomía Funcional",
+      "comision": "2",
+      "id_comision": "2",
+      "horario": "18:00 - 21:00",
+      "horario_ini": "18:00",
+      "horario_fin": "21:00",
+      "turno": "Turno Vespertino",
+      "ubicacion": "SOLÍS 453",
+      "aula": "A302",
+      "docente": "DI YELSI, Sergio Osvaldo",
+      "dia_semana": "Lunes",
+      "observacion": "",
+      "es_clase_virtual": false,
+      "origen_db": "sql_server",
+      "insert_ts": "30/11/2026, 09:04:21"
     },
     {
       "fecha": "2026-11-30",
@@ -569,7 +1829,112 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "29/11/2026, 23:06:42"
+      "insert_ts": "30/11/2026, 09:04:21"
+    },
+    {
+      "fecha": "2026-11-30",
+      "año": "2º año",
+      "carrera": "LICENCIATURA EN PSICOLOGÍA",
+      "actividad": "Psicoanálisis - Examen Final",
+      "actividad_completa": "2º año - Psicoanálisis - Examen Final",
+      "comision": "0",
+      "id_comision": "0",
+      "horario": "18:00 - 22:00",
+      "horario_ini": "18:00",
+      "horario_fin": "22:00",
+      "turno": "Turno Vespertino",
+      "ubicacion": "SARMIENTO 1853",
+      "aula": "B302",
+      "docente": "",
+      "dia_semana": "Lunes",
+      "observacion": "",
+      "es_clase_virtual": false,
+      "origen_db": "sql_server",
+      "insert_ts": "30/11/2026, 09:04:21"
+    },
+    {
+      "fecha": "2026-11-30",
+      "año": "3º año",
+      "carrera": "LICENCIATURA EN PSICOLOGÍA",
+      "actividad": "Evaluación Psicológica - Examen Final",
+      "actividad_completa": "3º año - Evaluación Psicológica - Examen Final",
+      "comision": "0",
+      "id_comision": "0",
+      "horario": "18:00 - 22:00",
+      "horario_ini": "18:00",
+      "horario_fin": "22:00",
+      "turno": "Turno Vespertino",
+      "ubicacion": "SARMIENTO 1853",
+      "aula": "B404",
+      "docente": "",
+      "dia_semana": "Lunes",
+      "observacion": "",
+      "es_clase_virtual": false,
+      "origen_db": "sql_server",
+      "insert_ts": "30/11/2026, 09:04:21"
+    },
+    {
+      "fecha": "2026-11-30",
+      "año": "4º año",
+      "carrera": "LICENCIATURA EN PSICOLOGÍA",
+      "actividad": "Ética y Deontología Profesional - Examen Final",
+      "actividad_completa": "4º año - Ética y Deontología Profesional - Examen Final",
+      "comision": "0",
+      "id_comision": "0",
+      "horario": "18:00 - 20:00",
+      "horario_ini": "18:00",
+      "horario_fin": "20:00",
+      "turno": "Turno Vespertino",
+      "ubicacion": "SARMIENTO 1853",
+      "aula": "B203",
+      "docente": "",
+      "dia_semana": "Lunes",
+      "observacion": "",
+      "es_clase_virtual": false,
+      "origen_db": "sql_server",
+      "insert_ts": "30/11/2026, 09:04:21"
+    },
+    {
+      "fecha": "2026-11-30",
+      "año": "",
+      "carrera": "ATENEOS Y/O EVENTOS ESPECIALES",
+      "actividad": "UF - KIN Inglés IV",
+      "actividad_completa": "- UF - KIN Inglés IV",
+      "comision": "1",
+      "id_comision": "1",
+      "horario": "18:30 - 20:30",
+      "horario_ini": "18:30",
+      "horario_fin": "20:30",
+      "turno": "Turno Vespertino",
+      "ubicacion": "ENTRE RÍOS 495",
+      "aula": "C011",
+      "docente": "DI YELSI, Sergio Osvaldo",
+      "dia_semana": "Lunes",
+      "observacion": "",
+      "es_clase_virtual": false,
+      "origen_db": "sql_server",
+      "insert_ts": "30/11/2026, 09:04:21"
+    },
+    {
+      "fecha": "2026-11-30",
+      "año": "",
+      "carrera": "ATENEOS Y/O EVENTOS ESPECIALES",
+      "actividad": "UF - ncsPSIP26",
+      "actividad_completa": "- UF - ncsPSIP26",
+      "comision": "1",
+      "id_comision": "1",
+      "horario": "18:30 - 20:00",
+      "horario_ini": "18:30",
+      "horario_fin": "20:00",
+      "turno": "Turno Vespertino",
+      "ubicacion": "Virtual (Zoom)",
+      "aula": "z_fcm_03",
+      "docente": "TISSERA, Jorge Horacio",
+      "dia_semana": "Lunes",
+      "observacion": "Clase virtual",
+      "es_clase_virtual": true,
+      "origen_db": "sql_server",
+      "insert_ts": "30/11/2026, 09:04:21"
     },
     {
       "fecha": "2026-11-30",
@@ -584,13 +1949,34 @@
       "horario_fin": "20:30",
       "turno": "Turno Vespertino",
       "ubicacion": "Espacios UF",
-      "aula": "Aula A101 (1º Piso) - Sede Solís",
+      "aula": "Aula C011 (Subsuelo) - Entre Ríos 495",
       "docente": "",
       "dia_semana": "Lunes",
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "29/11/2026, 23:06:42"
+      "insert_ts": "30/11/2026, 09:04:21"
+    },
+    {
+      "fecha": "2026-11-30",
+      "año": "1º año",
+      "carrera": "LICENCIATURA EN PSICOLOGÍA",
+      "actividad": "Inglés Científico - Examen Final",
+      "actividad_completa": "1º año - Inglés Científico - Examen Final",
+      "comision": "0",
+      "id_comision": "0",
+      "horario": "20:00 - 22:00",
+      "horario_ini": "20:00",
+      "horario_fin": "22:00",
+      "turno": "Turno Vespertino",
+      "ubicacion": "SARMIENTO 1853",
+      "aula": "B403",
+      "docente": "",
+      "dia_semana": "Lunes",
+      "observacion": "",
+      "es_clase_virtual": false,
+      "origen_db": "sql_server",
+      "insert_ts": "30/11/2026, 09:04:21"
     },
     {
       "fecha": "2026-12-01",
@@ -611,7 +1997,7 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "29/11/2026, 23:06:42"
+      "insert_ts": "30/11/2026, 09:04:21"
     },
     {
       "fecha": "2026-12-01",
@@ -632,7 +2018,7 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "29/11/2026, 23:06:42"
+      "insert_ts": "30/11/2026, 09:04:21"
     },
     {
       "fecha": "2026-12-01",
@@ -653,7 +2039,7 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "29/11/2026, 23:06:42"
+      "insert_ts": "30/11/2026, 09:04:21"
     },
     {
       "fecha": "2026-12-01",
@@ -674,7 +2060,7 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "29/11/2026, 23:06:42"
+      "insert_ts": "30/11/2026, 09:04:21"
     },
     {
       "fecha": "2026-12-01",
@@ -695,7 +2081,7 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "29/11/2026, 23:06:42"
+      "insert_ts": "30/11/2026, 09:04:21"
     },
     {
       "fecha": "2026-12-01",
@@ -716,7 +2102,7 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "29/11/2026, 23:06:42"
+      "insert_ts": "30/11/2026, 09:04:21"
     },
     {
       "fecha": "2026-12-01",
@@ -737,7 +2123,7 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "29/11/2026, 23:06:42"
+      "insert_ts": "30/11/2026, 09:04:21"
     },
     {
       "fecha": "2026-12-01",
@@ -758,7 +2144,7 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "29/11/2026, 23:06:42"
+      "insert_ts": "30/11/2026, 09:04:21"
     },
     {
       "fecha": "2026-12-01",
@@ -779,7 +2165,7 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "29/11/2026, 23:06:42"
+      "insert_ts": "30/11/2026, 09:04:21"
     },
     {
       "fecha": "2026-12-01",
@@ -800,7 +2186,7 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "29/11/2026, 23:06:42"
+      "insert_ts": "30/11/2026, 09:04:21"
     },
     {
       "fecha": "2026-12-01",
@@ -821,7 +2207,7 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "29/11/2026, 23:06:42"
+      "insert_ts": "30/11/2026, 09:04:21"
     },
     {
       "fecha": "2026-12-01",
@@ -842,28 +2228,7 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "29/11/2026, 23:06:42"
-    },
-    {
-      "fecha": "2026-12-01",
-      "año": "4º año",
-      "carrera": "MEDICINA",
-      "actividad": "Inglés Médico - Módulo III",
-      "actividad_completa": "4 AÑO - Inglés Médico - Módulo III - INGM - M3 Comisión 0",
-      "comision": "INGM - M3 Comisión 0 (#4958)",
-      "id_comision": "4958",
-      "horario": "14:00 - 16:00",
-      "horario_ini": "14:00",
-      "horario_fin": "16:00",
-      "turno": "Turno Mañana",
-      "ubicacion": "Espacios UF",
-      "aula": "Aula A104 (1º Piso) - Sede Solís",
-      "docente": "",
-      "dia_semana": "Martes",
-      "observacion": "",
-      "es_clase_virtual": false,
-      "origen_db": "postgresql",
-      "insert_ts": "29/11/2026, 23:06:42"
+      "insert_ts": "30/11/2026, 09:04:21"
     },
     {
       "fecha": "2026-12-01",
@@ -884,7 +2249,7 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "29/11/2026, 23:06:42"
+      "insert_ts": "30/11/2026, 09:04:21"
     },
     {
       "fecha": "2026-12-01",
@@ -905,7 +2270,7 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "29/11/2026, 23:06:42"
+      "insert_ts": "30/11/2026, 09:04:21"
     },
     {
       "fecha": "2026-12-01",
@@ -926,7 +2291,7 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "29/11/2026, 23:06:42"
+      "insert_ts": "30/11/2026, 09:04:21"
     },
     {
       "fecha": "2026-12-01",
@@ -947,7 +2312,7 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "29/11/2026, 23:06:42"
+      "insert_ts": "30/11/2026, 09:04:21"
     },
     {
       "fecha": "2026-12-01",
@@ -968,7 +2333,7 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "29/11/2026, 23:06:42"
+      "insert_ts": "30/11/2026, 09:04:21"
     },
     {
       "fecha": "2026-12-01",
@@ -989,7 +2354,7 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "29/11/2026, 23:06:42"
+      "insert_ts": "30/11/2026, 09:04:21"
     },
     {
       "fecha": "2026-12-01",
@@ -1010,7 +2375,7 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "29/11/2026, 23:06:42"
+      "insert_ts": "30/11/2026, 09:04:21"
     },
     {
       "fecha": "2026-12-02",
@@ -1031,7 +2396,7 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "29/11/2026, 23:06:42"
+      "insert_ts": "30/11/2026, 09:04:21"
     },
     {
       "fecha": "2026-12-02",
@@ -1052,7 +2417,7 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "29/11/2026, 23:06:42"
+      "insert_ts": "30/11/2026, 09:04:21"
     },
     {
       "fecha": "2026-12-02",
@@ -1073,7 +2438,7 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "29/11/2026, 23:06:42"
+      "insert_ts": "30/11/2026, 09:04:21"
     },
     {
       "fecha": "2026-12-02",
@@ -1094,7 +2459,7 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "29/11/2026, 23:06:42"
+      "insert_ts": "30/11/2026, 09:04:21"
     },
     {
       "fecha": "2026-12-02",
@@ -1115,7 +2480,7 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "29/11/2026, 23:06:42"
+      "insert_ts": "30/11/2026, 09:04:21"
     },
     {
       "fecha": "2026-12-02",
@@ -1136,7 +2501,7 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "29/11/2026, 23:06:42"
+      "insert_ts": "30/11/2026, 09:04:21"
     },
     {
       "fecha": "2026-12-02",
@@ -1157,7 +2522,7 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "29/11/2026, 23:06:42"
+      "insert_ts": "30/11/2026, 09:04:21"
     },
     {
       "fecha": "2026-12-02",
@@ -1178,7 +2543,7 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "29/11/2026, 23:06:42"
+      "insert_ts": "30/11/2026, 09:04:21"
     },
     {
       "fecha": "2026-12-02",
@@ -1199,7 +2564,7 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "29/11/2026, 23:06:42"
+      "insert_ts": "30/11/2026, 09:04:21"
     },
     {
       "fecha": "2026-12-02",
@@ -1220,7 +2585,7 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "29/11/2026, 23:06:42"
+      "insert_ts": "30/11/2026, 09:04:21"
     },
     {
       "fecha": "2026-12-02",
@@ -1241,7 +2606,7 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "29/11/2026, 23:06:42"
+      "insert_ts": "30/11/2026, 09:04:21"
     },
     {
       "fecha": "2026-12-02",
@@ -1262,7 +2627,7 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "29/11/2026, 23:06:42"
+      "insert_ts": "30/11/2026, 09:04:21"
     },
     {
       "fecha": "2026-12-02",
@@ -1283,7 +2648,7 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "29/11/2026, 23:06:42"
+      "insert_ts": "30/11/2026, 09:04:21"
     },
     {
       "fecha": "2026-12-02",
@@ -1304,7 +2669,7 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "29/11/2026, 23:06:42"
+      "insert_ts": "30/11/2026, 09:04:21"
     },
     {
       "fecha": "2026-12-02",
@@ -1325,7 +2690,7 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "29/11/2026, 23:06:42"
+      "insert_ts": "30/11/2026, 09:04:21"
     },
     {
       "fecha": "2026-12-02",
@@ -1346,7 +2711,7 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "29/11/2026, 23:06:42"
+      "insert_ts": "30/11/2026, 09:04:21"
     },
     {
       "fecha": "2026-12-02",
@@ -1367,7 +2732,7 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "29/11/2026, 23:06:42"
+      "insert_ts": "30/11/2026, 09:04:21"
     },
     {
       "fecha": "2026-12-02",
@@ -1388,7 +2753,7 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "29/11/2026, 23:06:42"
+      "insert_ts": "30/11/2026, 09:04:21"
     },
     {
       "fecha": "2026-12-02",
@@ -1409,7 +2774,7 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "29/11/2026, 23:06:42"
+      "insert_ts": "30/11/2026, 09:04:21"
     },
     {
       "fecha": "2026-12-03",
@@ -1430,7 +2795,7 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "29/11/2026, 23:06:42"
+      "insert_ts": "30/11/2026, 09:04:21"
     },
     {
       "fecha": "2026-12-03",
@@ -1451,7 +2816,7 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "29/11/2026, 23:06:42"
+      "insert_ts": "30/11/2026, 09:04:21"
     },
     {
       "fecha": "2026-12-03",
@@ -1472,7 +2837,7 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "29/11/2026, 23:06:42"
+      "insert_ts": "30/11/2026, 09:04:21"
     },
     {
       "fecha": "2026-12-03",
@@ -1493,7 +2858,7 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "29/11/2026, 23:06:42"
+      "insert_ts": "30/11/2026, 09:04:21"
     },
     {
       "fecha": "2026-12-03",
@@ -1514,7 +2879,7 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "29/11/2026, 23:06:42"
+      "insert_ts": "30/11/2026, 09:04:21"
     },
     {
       "fecha": "2026-12-03",
@@ -1535,7 +2900,7 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "29/11/2026, 23:06:42"
+      "insert_ts": "30/11/2026, 09:04:21"
     },
     {
       "fecha": "2026-12-03",
@@ -1556,7 +2921,7 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "29/11/2026, 23:06:42"
+      "insert_ts": "30/11/2026, 09:04:21"
     },
     {
       "fecha": "2026-12-03",
@@ -1577,7 +2942,7 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "29/11/2026, 23:06:42"
+      "insert_ts": "30/11/2026, 09:04:21"
     },
     {
       "fecha": "2026-12-03",
@@ -1598,7 +2963,7 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "29/11/2026, 23:06:42"
+      "insert_ts": "30/11/2026, 09:04:21"
     },
     {
       "fecha": "2026-12-03",
@@ -1619,7 +2984,7 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "29/11/2026, 23:06:42"
+      "insert_ts": "30/11/2026, 09:04:21"
     },
     {
       "fecha": "2026-12-03",
@@ -1640,7 +3005,7 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "29/11/2026, 23:06:42"
+      "insert_ts": "30/11/2026, 09:04:21"
     },
     {
       "fecha": "2026-12-03",
@@ -1661,7 +3026,7 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "29/11/2026, 23:06:42"
+      "insert_ts": "30/11/2026, 09:04:21"
     },
     {
       "fecha": "2026-12-03",
@@ -1682,7 +3047,7 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "29/11/2026, 23:06:42"
+      "insert_ts": "30/11/2026, 09:04:21"
     },
     {
       "fecha": "2026-12-03",
@@ -1703,7 +3068,7 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "29/11/2026, 23:06:42"
+      "insert_ts": "30/11/2026, 09:04:21"
     },
     {
       "fecha": "2026-12-03",
@@ -1724,7 +3089,7 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "29/11/2026, 23:06:42"
+      "insert_ts": "30/11/2026, 09:04:21"
     },
     {
       "fecha": "2026-12-03",
@@ -1745,7 +3110,7 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "29/11/2026, 23:06:42"
+      "insert_ts": "30/11/2026, 09:04:21"
     },
     {
       "fecha": "2026-12-03",
@@ -1766,7 +3131,7 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "29/11/2026, 23:06:42"
+      "insert_ts": "30/11/2026, 09:04:21"
     },
     {
       "fecha": "2026-12-03",
@@ -1787,7 +3152,7 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "29/11/2026, 23:06:42"
+      "insert_ts": "30/11/2026, 09:04:21"
     },
     {
       "fecha": "2026-12-03",
@@ -1808,7 +3173,7 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "29/11/2026, 23:06:42"
+      "insert_ts": "30/11/2026, 09:04:21"
     },
     {
       "fecha": "2026-12-03",
@@ -1829,7 +3194,7 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "29/11/2026, 23:06:42"
+      "insert_ts": "30/11/2026, 09:04:21"
     },
     {
       "fecha": "2026-12-03",
@@ -1850,7 +3215,7 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "29/11/2026, 23:06:42"
+      "insert_ts": "30/11/2026, 09:04:21"
     },
     {
       "fecha": "2026-12-03",
@@ -1871,7 +3236,7 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "29/11/2026, 23:06:42"
+      "insert_ts": "30/11/2026, 09:04:21"
     },
     {
       "fecha": "2026-12-03",
@@ -1892,7 +3257,7 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "29/11/2026, 23:06:42"
+      "insert_ts": "30/11/2026, 09:04:21"
     },
     {
       "fecha": "2026-12-03",
@@ -1913,7 +3278,7 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "29/11/2026, 23:06:42"
+      "insert_ts": "30/11/2026, 09:04:21"
     },
     {
       "fecha": "2026-12-04",
@@ -1934,7 +3299,7 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "29/11/2026, 23:06:42"
+      "insert_ts": "30/11/2026, 09:04:21"
     },
     {
       "fecha": "2026-12-04",
@@ -1955,7 +3320,7 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "29/11/2026, 23:06:42"
+      "insert_ts": "30/11/2026, 09:04:21"
     },
     {
       "fecha": "2026-12-04",
@@ -1976,7 +3341,7 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "29/11/2026, 23:06:42"
+      "insert_ts": "30/11/2026, 09:04:21"
     },
     {
       "fecha": "2026-12-04",
@@ -1997,7 +3362,7 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "29/11/2026, 23:06:42"
+      "insert_ts": "30/11/2026, 09:04:21"
     },
     {
       "fecha": "2026-12-04",
@@ -2018,7 +3383,7 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "29/11/2026, 23:06:42"
+      "insert_ts": "30/11/2026, 09:04:21"
     },
     {
       "fecha": "2026-12-04",
@@ -2039,7 +3404,7 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "29/11/2026, 23:06:42"
+      "insert_ts": "30/11/2026, 09:04:21"
     },
     {
       "fecha": "2026-12-04",
@@ -2060,7 +3425,7 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "29/11/2026, 23:06:42"
+      "insert_ts": "30/11/2026, 09:04:21"
     },
     {
       "fecha": "2026-12-04",
@@ -2081,7 +3446,7 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "29/11/2026, 23:06:42"
+      "insert_ts": "30/11/2026, 09:04:21"
     },
     {
       "fecha": "2026-12-04",
@@ -2102,7 +3467,7 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "29/11/2026, 23:06:42"
+      "insert_ts": "30/11/2026, 09:04:21"
     },
     {
       "fecha": "2026-12-04",
@@ -2123,7 +3488,7 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "29/11/2026, 23:06:42"
+      "insert_ts": "30/11/2026, 09:04:21"
     },
     {
       "fecha": "2026-12-04",
@@ -2144,7 +3509,7 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "29/11/2026, 23:06:42"
+      "insert_ts": "30/11/2026, 09:04:21"
     },
     {
       "fecha": "2026-12-04",
@@ -2165,7 +3530,7 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "29/11/2026, 23:06:42"
+      "insert_ts": "30/11/2026, 09:04:21"
     },
     {
       "fecha": "2026-12-04",
@@ -2186,7 +3551,7 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "29/11/2026, 23:06:42"
+      "insert_ts": "30/11/2026, 09:04:21"
     },
     {
       "fecha": "2026-12-05",
@@ -2207,7 +3572,7 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "29/11/2026, 23:06:42"
+      "insert_ts": "30/11/2026, 09:04:21"
     },
     {
       "fecha": "2026-12-05",
@@ -2228,7 +3593,7 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "29/11/2026, 23:06:42"
+      "insert_ts": "30/11/2026, 09:04:21"
     },
     {
       "fecha": "2026-12-05",
@@ -2249,7 +3614,7 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "29/11/2026, 23:06:42"
+      "insert_ts": "30/11/2026, 09:04:21"
     },
     {
       "fecha": "2026-12-05",
@@ -2270,7 +3635,154 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "29/11/2026, 23:06:42"
+      "insert_ts": "30/11/2026, 09:04:21"
+    },
+    {
+      "fecha": "2026-12-07",
+      "año": "3º año",
+      "carrera": "LICENCIATURA EN PSICOLOGÍA",
+      "actividad": "Evaluación Psicológica",
+      "actividad_completa": "3 AÑO - Evaluación Psicológica - TM - C1",
+      "comision": "EVALUACIÓN PSICOLÓGICA - TM - C1 (#292)",
+      "id_comision": "292",
+      "horario": "08:00 - 12:00",
+      "horario_ini": "08:00",
+      "horario_fin": "12:00",
+      "turno": "Turno Mañana",
+      "ubicacion": "Espacios UF",
+      "aula": "Aula B404 (4º Piso) - Sarmiento 1853",
+      "docente": "",
+      "dia_semana": "Lunes",
+      "observacion": "",
+      "es_clase_virtual": false,
+      "origen_db": "postgresql",
+      "insert_ts": "30/11/2026, 09:04:21"
+    },
+    {
+      "fecha": "2026-12-07",
+      "año": "3º año",
+      "carrera": "LICENCIATURA EN PSICOLOGÍA",
+      "actividad": "Evaluación Psicológica",
+      "actividad_completa": "3 AÑO - Evaluación Psicológica - TM - C2",
+      "comision": "EVALUACIÓN PSICOLÓGICA - TM - C2 (#293)",
+      "id_comision": "293",
+      "horario": "08:00 - 12:00",
+      "horario_ini": "08:00",
+      "horario_fin": "12:00",
+      "turno": "Turno Mañana",
+      "ubicacion": "Espacios UF",
+      "aula": "Aula B402 (4° Piso) - Lab. Elect. Analóg. - Sarmiento 1853",
+      "docente": "",
+      "dia_semana": "Lunes",
+      "observacion": "",
+      "es_clase_virtual": false,
+      "origen_db": "postgresql",
+      "insert_ts": "30/11/2026, 09:04:21"
+    },
+    {
+      "fecha": "2026-12-07",
+      "año": "3º año",
+      "carrera": "LICENCIATURA EN PSICOPEDAGOGÍA",
+      "actividad": "Técnicas de Evaluación Psicopedagógicas",
+      "actividad_completa": "3 AÑO - Técnicas de Evaluación Psicopedagógicas",
+      "comision": "TÉCNICAS DE EVALUACIÓN PSICOPEDAGÓGICAS (#352)",
+      "id_comision": "352",
+      "horario": "09:00 - 13:00",
+      "horario_ini": "09:00",
+      "horario_fin": "13:00",
+      "turno": "Turno Mañana",
+      "ubicacion": "Espacios UF",
+      "aula": "Aula C111 (1° Piso) - Entre Ríos 495",
+      "docente": "",
+      "dia_semana": "Lunes",
+      "observacion": "",
+      "es_clase_virtual": false,
+      "origen_db": "postgresql",
+      "insert_ts": "30/11/2026, 09:04:21"
+    },
+    {
+      "fecha": "2026-12-07",
+      "año": "1º año",
+      "carrera": "LICENCIATURA EN NUTRICIÓN",
+      "actividad": "Saneamiento Ambiental",
+      "actividad_completa": "1 AÑO - Saneamiento Ambiental - 3016SANE",
+      "comision": "3016SANE (#6312)",
+      "id_comision": "6312",
+      "horario": "10:00 - 12:00",
+      "horario_ini": "10:00",
+      "horario_fin": "12:00",
+      "turno": "Turno Mañana",
+      "ubicacion": "Espacios UF",
+      "aula": "Aula C212 (2° Piso) - Entre Ríos 495",
+      "docente": "",
+      "dia_semana": "Lunes",
+      "observacion": "",
+      "es_clase_virtual": false,
+      "origen_db": "postgresql",
+      "insert_ts": "30/11/2026, 09:04:21"
+    },
+    {
+      "fecha": "2026-12-07",
+      "año": "4º año",
+      "carrera": "LICENCIATURA EN PSICOPEDAGOGÍA",
+      "actividad": "Clínica Psicopedagógica",
+      "actividad_completa": "4 AÑO - Clínica Psicopedagógica",
+      "comision": "CLÍNICA PSICOPEDAGÓGICA (#350)",
+      "id_comision": "350",
+      "horario": "10:00 - 13:00",
+      "horario_ini": "10:00",
+      "horario_fin": "13:00",
+      "turno": "Turno Mañana",
+      "ubicacion": "Espacios UF",
+      "aula": "Aula B202 (2º Piso) - Laboratorio PCs - Sarmiento 1853",
+      "docente": "",
+      "dia_semana": "Lunes",
+      "observacion": "",
+      "es_clase_virtual": false,
+      "origen_db": "postgresql",
+      "insert_ts": "30/11/2026, 09:04:21"
+    },
+    {
+      "fecha": "2026-12-07",
+      "año": "2º año",
+      "carrera": "LICENCIATURA EN PSICOLOGÍA",
+      "actividad": "Psicoanálisis",
+      "actividad_completa": "2 AÑO - Psicoanálisis - TV",
+      "comision": "PSICOANÁLISIS - TV (#275)",
+      "id_comision": "275",
+      "horario": "18:00 - 21:00",
+      "horario_ini": "18:00",
+      "horario_fin": "21:00",
+      "turno": "Turno Vespertino",
+      "ubicacion": "Espacios UF",
+      "aula": "Aula B501 (5º Piso) - Sarmiento 1853",
+      "docente": "",
+      "dia_semana": "Lunes",
+      "observacion": "",
+      "es_clase_virtual": false,
+      "origen_db": "postgresql",
+      "insert_ts": "30/11/2026, 09:04:21"
+    },
+    {
+      "fecha": "2026-12-07",
+      "año": "3º año",
+      "carrera": "LICENCIATURA EN PSICOLOGÍA",
+      "actividad": "Evaluación Psicológica",
+      "actividad_completa": "3 AÑO - Evaluación Psicológica - TV",
+      "comision": "EVALUACIÓN PSICOLÓGICA - TV (#294)",
+      "id_comision": "294",
+      "horario": "18:00 - 22:00",
+      "horario_ini": "18:00",
+      "horario_fin": "22:00",
+      "turno": "Turno Vespertino",
+      "ubicacion": "Espacios UF",
+      "aula": "Aula B301 (3° Piso) - Sarmiento 1853",
+      "docente": "",
+      "dia_semana": "Lunes",
+      "observacion": "",
+      "es_clase_virtual": false,
+      "origen_db": "postgresql",
+      "insert_ts": "30/11/2026, 09:04:21"
     }
   ]
 }
