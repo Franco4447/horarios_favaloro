@@ -1,8 +1,8 @@
 {
   "ok": true,
-  "generatedAt": "2026-12-13T14:51:58+00:00",
+  "generatedAt": "2026-12-14T05:28:28+00:00",
   "source": "multi_db",
-  "totalItems": 105,
+  "totalItems": 109,
   "rows": [
     {
       "fecha": "2026-12-14",
@@ -23,7 +23,7 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "13/12/2026, 11:51:58"
+      "insert_ts": "14/12/2026, 02:28:28"
     },
     {
       "fecha": "2026-12-14",
@@ -44,7 +44,7 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "13/12/2026, 11:51:58"
+      "insert_ts": "14/12/2026, 02:28:28"
     },
     {
       "fecha": "2026-12-14",
@@ -65,7 +65,7 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "13/12/2026, 11:51:58"
+      "insert_ts": "14/12/2026, 02:28:28"
     },
     {
       "fecha": "2026-12-14",
@@ -86,7 +86,7 @@
       "observacion": "Examen Final (virtual)",
       "es_clase_virtual": true,
       "origen_db": "postgresql",
-      "insert_ts": "13/12/2026, 11:51:58"
+      "insert_ts": "14/12/2026, 02:28:28"
     },
     {
       "fecha": "2026-12-14",
@@ -107,7 +107,7 @@
       "observacion": "Examen Final (virtual)",
       "es_clase_virtual": true,
       "origen_db": "postgresql",
-      "insert_ts": "13/12/2026, 11:51:58"
+      "insert_ts": "14/12/2026, 02:28:28"
     },
     {
       "fecha": "2026-12-14",
@@ -128,7 +128,7 @@
       "observacion": "Examen Final",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "13/12/2026, 11:51:58"
+      "insert_ts": "14/12/2026, 02:28:28"
     },
     {
       "fecha": "2026-12-14",
@@ -149,7 +149,7 @@
       "observacion": "Examen Final",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "13/12/2026, 11:51:58"
+      "insert_ts": "14/12/2026, 02:28:28"
     },
     {
       "fecha": "2026-12-14",
@@ -170,7 +170,7 @@
       "observacion": "Examen Final",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "13/12/2026, 11:51:58"
+      "insert_ts": "14/12/2026, 02:28:28"
     },
     {
       "fecha": "2026-12-14",
@@ -191,7 +191,7 @@
       "observacion": "Examen Final (virtual)",
       "es_clase_virtual": true,
       "origen_db": "postgresql",
-      "insert_ts": "13/12/2026, 11:51:58"
+      "insert_ts": "14/12/2026, 02:28:28"
     },
     {
       "fecha": "2026-12-14",
@@ -212,7 +212,7 @@
       "observacion": "Examen Final (virtual)",
       "es_clase_virtual": true,
       "origen_db": "postgresql",
-      "insert_ts": "13/12/2026, 11:51:58"
+      "insert_ts": "14/12/2026, 02:28:28"
     },
     {
       "fecha": "2026-12-14",
@@ -233,7 +233,7 @@
       "observacion": "Examen Final",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "13/12/2026, 11:51:58"
+      "insert_ts": "14/12/2026, 02:28:28"
     },
     {
       "fecha": "2026-12-14",
@@ -254,7 +254,7 @@
       "observacion": "Examen Final",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "13/12/2026, 11:51:58"
+      "insert_ts": "14/12/2026, 02:28:28"
     },
     {
       "fecha": "2026-12-14",
@@ -275,7 +275,7 @@
       "observacion": "Examen Final",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "13/12/2026, 11:51:58"
+      "insert_ts": "14/12/2026, 02:28:28"
     },
     {
       "fecha": "2026-12-14",
@@ -296,7 +296,7 @@
       "observacion": "Examen Final",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "13/12/2026, 11:51:58"
+      "insert_ts": "14/12/2026, 02:28:28"
     },
     {
       "fecha": "2026-12-14",
@@ -317,7 +317,7 @@
       "observacion": "Examen Final",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "13/12/2026, 11:51:58"
+      "insert_ts": "14/12/2026, 02:28:28"
     },
     {
       "fecha": "2026-12-14",
@@ -338,7 +338,7 @@
       "observacion": "Examen Final (virtual)",
       "es_clase_virtual": true,
       "origen_db": "postgresql",
-      "insert_ts": "13/12/2026, 11:51:58"
+      "insert_ts": "14/12/2026, 02:28:28"
     },
     {
       "fecha": "2026-12-14",
@@ -359,7 +359,7 @@
       "observacion": "Examen Final (virtual)",
       "es_clase_virtual": true,
       "origen_db": "postgresql",
-      "insert_ts": "13/12/2026, 11:51:58"
+      "insert_ts": "14/12/2026, 02:28:28"
     },
     {
       "fecha": "2026-12-14",
@@ -380,7 +380,7 @@
       "observacion": "Examen Final",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "13/12/2026, 11:51:58"
+      "insert_ts": "14/12/2026, 02:28:28"
     },
     {
       "fecha": "2026-12-14",
@@ -401,7 +401,7 @@
       "observacion": "Examen Final",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "13/12/2026, 11:51:58"
+      "insert_ts": "14/12/2026, 02:28:28"
     },
     {
       "fecha": "2026-12-14",
@@ -422,7 +422,7 @@
       "observacion": "Examen Final",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "13/12/2026, 11:51:58"
+      "insert_ts": "14/12/2026, 02:28:28"
     },
     {
       "fecha": "2026-12-14",
@@ -443,7 +443,7 @@
       "observacion": "Examen Final",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "13/12/2026, 11:51:58"
+      "insert_ts": "14/12/2026, 02:28:28"
     },
     {
       "fecha": "2026-12-14",
@@ -464,7 +464,7 @@
       "observacion": "Examen Final (virtual)",
       "es_clase_virtual": true,
       "origen_db": "postgresql",
-      "insert_ts": "13/12/2026, 11:51:58"
+      "insert_ts": "14/12/2026, 02:28:28"
     },
     {
       "fecha": "2026-12-14",
@@ -485,7 +485,7 @@
       "observacion": "Examen Final (virtual)",
       "es_clase_virtual": true,
       "origen_db": "postgresql",
-      "insert_ts": "13/12/2026, 11:51:58"
+      "insert_ts": "14/12/2026, 02:28:28"
     },
     {
       "fecha": "2026-12-14",
@@ -506,7 +506,7 @@
       "observacion": "Examen Final",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "13/12/2026, 11:51:58"
+      "insert_ts": "14/12/2026, 02:28:28"
     },
     {
       "fecha": "2026-12-14",
@@ -527,7 +527,7 @@
       "observacion": "Examen Final",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "13/12/2026, 11:51:58"
+      "insert_ts": "14/12/2026, 02:28:28"
     },
     {
       "fecha": "2026-12-14",
@@ -548,7 +548,7 @@
       "observacion": "Examen Final",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "13/12/2026, 11:51:58"
+      "insert_ts": "14/12/2026, 02:28:28"
     },
     {
       "fecha": "2026-12-14",
@@ -569,7 +569,7 @@
       "observacion": "Examen Final",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "13/12/2026, 11:51:58"
+      "insert_ts": "14/12/2026, 02:28:28"
     },
     {
       "fecha": "2026-12-14",
@@ -590,7 +590,7 @@
       "observacion": "Examen Final (virtual)",
       "es_clase_virtual": true,
       "origen_db": "postgresql",
-      "insert_ts": "13/12/2026, 11:51:58"
+      "insert_ts": "14/12/2026, 02:28:28"
     },
     {
       "fecha": "2026-12-14",
@@ -611,7 +611,7 @@
       "observacion": "Examen Final (virtual)",
       "es_clase_virtual": true,
       "origen_db": "postgresql",
-      "insert_ts": "13/12/2026, 11:51:58"
+      "insert_ts": "14/12/2026, 02:28:28"
     },
     {
       "fecha": "2026-12-14",
@@ -632,7 +632,7 @@
       "observacion": "Examen Final",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "13/12/2026, 11:51:58"
+      "insert_ts": "14/12/2026, 02:28:28"
     },
     {
       "fecha": "2026-12-14",
@@ -653,7 +653,7 @@
       "observacion": "Examen Final",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "13/12/2026, 11:51:58"
+      "insert_ts": "14/12/2026, 02:28:28"
     },
     {
       "fecha": "2026-12-14",
@@ -674,7 +674,7 @@
       "observacion": "Examen Final",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "13/12/2026, 11:51:58"
+      "insert_ts": "14/12/2026, 02:28:28"
     },
     {
       "fecha": "2026-12-14",
@@ -695,7 +695,7 @@
       "observacion": "Examen Final",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "13/12/2026, 11:51:58"
+      "insert_ts": "14/12/2026, 02:28:28"
     },
     {
       "fecha": "2026-12-14",
@@ -716,7 +716,7 @@
       "observacion": "Examen Final",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "13/12/2026, 11:51:58"
+      "insert_ts": "14/12/2026, 02:28:28"
     },
     {
       "fecha": "2026-12-14",
@@ -737,7 +737,7 @@
       "observacion": "Examen Final",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "13/12/2026, 11:51:58"
+      "insert_ts": "14/12/2026, 02:28:28"
     },
     {
       "fecha": "2026-12-14",
@@ -758,7 +758,7 @@
       "observacion": "Examen Final",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "13/12/2026, 11:51:58"
+      "insert_ts": "14/12/2026, 02:28:28"
     },
     {
       "fecha": "2026-12-14",
@@ -779,7 +779,7 @@
       "observacion": "Examen Final",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "13/12/2026, 11:51:58"
+      "insert_ts": "14/12/2026, 02:28:28"
     },
     {
       "fecha": "2026-12-14",
@@ -800,7 +800,7 @@
       "observacion": "Examen Final",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "13/12/2026, 11:51:58"
+      "insert_ts": "14/12/2026, 02:28:28"
     },
     {
       "fecha": "2026-12-14",
@@ -821,7 +821,7 @@
       "observacion": "Examen Final",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "13/12/2026, 11:51:58"
+      "insert_ts": "14/12/2026, 02:28:28"
     },
     {
       "fecha": "2026-12-14",
@@ -842,7 +842,7 @@
       "observacion": "Examen Final",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "13/12/2026, 11:51:58"
+      "insert_ts": "14/12/2026, 02:28:28"
     },
     {
       "fecha": "2026-12-14",
@@ -863,7 +863,7 @@
       "observacion": "Examen Final",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "13/12/2026, 11:51:58"
+      "insert_ts": "14/12/2026, 02:28:28"
     },
     {
       "fecha": "2026-12-14",
@@ -884,7 +884,7 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "13/12/2026, 11:51:58"
+      "insert_ts": "14/12/2026, 02:28:28"
     },
     {
       "fecha": "2026-12-14",
@@ -905,7 +905,7 @@
       "observacion": "Examen Final",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "13/12/2026, 11:51:58"
+      "insert_ts": "14/12/2026, 02:28:28"
     },
     {
       "fecha": "2026-12-14",
@@ -926,7 +926,7 @@
       "observacion": "Examen Final",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "13/12/2026, 11:51:58"
+      "insert_ts": "14/12/2026, 02:28:28"
     },
     {
       "fecha": "2026-12-14",
@@ -947,7 +947,7 @@
       "observacion": "Examen Final",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "13/12/2026, 11:51:58"
+      "insert_ts": "14/12/2026, 02:28:28"
     },
     {
       "fecha": "2026-12-14",
@@ -968,7 +968,7 @@
       "observacion": "Examen Final",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "13/12/2026, 11:51:58"
+      "insert_ts": "14/12/2026, 02:28:28"
     },
     {
       "fecha": "2026-12-14",
@@ -989,7 +989,7 @@
       "observacion": "Examen Final",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "13/12/2026, 11:51:58"
+      "insert_ts": "14/12/2026, 02:28:28"
     },
     {
       "fecha": "2026-12-14",
@@ -1010,7 +1010,7 @@
       "observacion": "Examen Final",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "13/12/2026, 11:51:58"
+      "insert_ts": "14/12/2026, 02:28:28"
     },
     {
       "fecha": "2026-12-14",
@@ -1031,7 +1031,7 @@
       "observacion": "Examen Final",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "13/12/2026, 11:51:58"
+      "insert_ts": "14/12/2026, 02:28:28"
     },
     {
       "fecha": "2026-12-14",
@@ -1052,7 +1052,7 @@
       "observacion": "Examen Final",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "13/12/2026, 11:51:58"
+      "insert_ts": "14/12/2026, 02:28:28"
     },
     {
       "fecha": "2026-12-14",
@@ -1073,7 +1073,7 @@
       "observacion": "Examen Final",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "13/12/2026, 11:51:58"
+      "insert_ts": "14/12/2026, 02:28:28"
     },
     {
       "fecha": "2026-12-14",
@@ -1094,7 +1094,7 @@
       "observacion": "Examen Final",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "13/12/2026, 11:51:58"
+      "insert_ts": "14/12/2026, 02:28:28"
     },
     {
       "fecha": "2026-12-14",
@@ -1115,7 +1115,7 @@
       "observacion": "Examen Final",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "13/12/2026, 11:51:58"
+      "insert_ts": "14/12/2026, 02:28:28"
     },
     {
       "fecha": "2026-12-14",
@@ -1136,7 +1136,7 @@
       "observacion": "Examen Final",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "13/12/2026, 11:51:58"
+      "insert_ts": "14/12/2026, 02:28:28"
     },
     {
       "fecha": "2026-12-14",
@@ -1157,7 +1157,7 @@
       "observacion": "Examen Final",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "13/12/2026, 11:51:58"
+      "insert_ts": "14/12/2026, 02:28:28"
     },
     {
       "fecha": "2026-12-14",
@@ -1178,7 +1178,7 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "13/12/2026, 11:51:58"
+      "insert_ts": "14/12/2026, 02:28:28"
     },
     {
       "fecha": "2026-12-14",
@@ -1199,7 +1199,7 @@
       "observacion": "Examen Final",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "13/12/2026, 11:51:58"
+      "insert_ts": "14/12/2026, 02:28:28"
     },
     {
       "fecha": "2026-12-14",
@@ -1220,7 +1220,7 @@
       "observacion": "Examen Final",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "13/12/2026, 11:51:58"
+      "insert_ts": "14/12/2026, 02:28:28"
     },
     {
       "fecha": "2026-12-14",
@@ -1241,7 +1241,7 @@
       "observacion": "Examen Final",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "13/12/2026, 11:51:58"
+      "insert_ts": "14/12/2026, 02:28:28"
     },
     {
       "fecha": "2026-12-14",
@@ -1262,7 +1262,7 @@
       "observacion": "Examen Final",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "13/12/2026, 11:51:58"
+      "insert_ts": "14/12/2026, 02:28:28"
     },
     {
       "fecha": "2026-12-14",
@@ -1283,7 +1283,7 @@
       "observacion": "Examen Final",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "13/12/2026, 11:51:58"
+      "insert_ts": "14/12/2026, 02:28:28"
     },
     {
       "fecha": "2026-12-14",
@@ -1304,7 +1304,7 @@
       "observacion": "Examen Final",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "13/12/2026, 11:51:58"
+      "insert_ts": "14/12/2026, 02:28:28"
     },
     {
       "fecha": "2026-12-14",
@@ -1325,7 +1325,7 @@
       "observacion": "Examen Final",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "13/12/2026, 11:51:58"
+      "insert_ts": "14/12/2026, 02:28:28"
     },
     {
       "fecha": "2026-12-14",
@@ -1346,7 +1346,7 @@
       "observacion": "Examen Final",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "13/12/2026, 11:51:58"
+      "insert_ts": "14/12/2026, 02:28:28"
     },
     {
       "fecha": "2026-12-14",
@@ -1367,7 +1367,7 @@
       "observacion": "Examen Final",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "13/12/2026, 11:51:58"
+      "insert_ts": "14/12/2026, 02:28:28"
     },
     {
       "fecha": "2026-12-14",
@@ -1388,7 +1388,7 @@
       "observacion": "Examen Final",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "13/12/2026, 11:51:58"
+      "insert_ts": "14/12/2026, 02:28:28"
     },
     {
       "fecha": "2026-12-14",
@@ -1409,7 +1409,7 @@
       "observacion": "Examen Final",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "13/12/2026, 11:51:58"
+      "insert_ts": "14/12/2026, 02:28:28"
     },
     {
       "fecha": "2026-12-15",
@@ -1430,7 +1430,7 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "13/12/2026, 11:51:58"
+      "insert_ts": "14/12/2026, 02:28:28"
     },
     {
       "fecha": "2026-12-15",
@@ -1451,7 +1451,7 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "13/12/2026, 11:51:58"
+      "insert_ts": "14/12/2026, 02:28:28"
     },
     {
       "fecha": "2026-12-15",
@@ -1472,7 +1472,7 @@
       "observacion": "Examen Final",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "13/12/2026, 11:51:58"
+      "insert_ts": "14/12/2026, 02:28:28"
     },
     {
       "fecha": "2026-12-15",
@@ -1493,7 +1493,7 @@
       "observacion": "Examen Final",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "13/12/2026, 11:51:58"
+      "insert_ts": "14/12/2026, 02:28:28"
     },
     {
       "fecha": "2026-12-15",
@@ -1514,7 +1514,7 @@
       "observacion": "Examen Final",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "13/12/2026, 11:51:58"
+      "insert_ts": "14/12/2026, 02:28:28"
     },
     {
       "fecha": "2026-12-15",
@@ -1535,7 +1535,7 @@
       "observacion": "Tesis",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "13/12/2026, 11:51:58"
+      "insert_ts": "14/12/2026, 02:28:28"
     },
     {
       "fecha": "2026-12-15",
@@ -1556,7 +1556,7 @@
       "observacion": "Examen Final (virtual)",
       "es_clase_virtual": true,
       "origen_db": "postgresql",
-      "insert_ts": "13/12/2026, 11:51:58"
+      "insert_ts": "14/12/2026, 02:28:28"
     },
     {
       "fecha": "2026-12-16",
@@ -1577,7 +1577,7 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "13/12/2026, 11:51:58"
+      "insert_ts": "14/12/2026, 02:28:28"
     },
     {
       "fecha": "2026-12-16",
@@ -1598,7 +1598,7 @@
       "observacion": "Examen Final",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "13/12/2026, 11:51:58"
+      "insert_ts": "14/12/2026, 02:28:28"
     },
     {
       "fecha": "2026-12-16",
@@ -1619,7 +1619,7 @@
       "observacion": "Examen Final",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "13/12/2026, 11:51:58"
+      "insert_ts": "14/12/2026, 02:28:28"
     },
     {
       "fecha": "2026-12-16",
@@ -1640,7 +1640,7 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "13/12/2026, 11:51:58"
+      "insert_ts": "14/12/2026, 02:28:28"
     },
     {
       "fecha": "2026-12-16",
@@ -1661,7 +1661,7 @@
       "observacion": "Examen Final",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "13/12/2026, 11:51:58"
+      "insert_ts": "14/12/2026, 02:28:28"
     },
     {
       "fecha": "2026-12-16",
@@ -1682,7 +1682,7 @@
       "observacion": "Examen Final",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "13/12/2026, 11:51:58"
+      "insert_ts": "14/12/2026, 02:28:28"
     },
     {
       "fecha": "2026-12-16",
@@ -1703,7 +1703,7 @@
       "observacion": "Examen Final",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "13/12/2026, 11:51:58"
+      "insert_ts": "14/12/2026, 02:28:28"
     },
     {
       "fecha": "2026-12-16",
@@ -1724,7 +1724,7 @@
       "observacion": "Examen Final",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "13/12/2026, 11:51:58"
+      "insert_ts": "14/12/2026, 02:28:28"
     },
     {
       "fecha": "2026-12-17",
@@ -1745,7 +1745,7 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "13/12/2026, 11:51:58"
+      "insert_ts": "14/12/2026, 02:28:28"
     },
     {
       "fecha": "2026-12-17",
@@ -1766,7 +1766,7 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "13/12/2026, 11:51:58"
+      "insert_ts": "14/12/2026, 02:28:28"
     },
     {
       "fecha": "2026-12-17",
@@ -1787,7 +1787,7 @@
       "observacion": "Examen Final",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "13/12/2026, 11:51:58"
+      "insert_ts": "14/12/2026, 02:28:28"
     },
     {
       "fecha": "2026-12-17",
@@ -1808,7 +1808,7 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "13/12/2026, 11:51:58"
+      "insert_ts": "14/12/2026, 02:28:28"
     },
     {
       "fecha": "2026-12-17",
@@ -1829,7 +1829,7 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "13/12/2026, 11:51:58"
+      "insert_ts": "14/12/2026, 02:28:28"
     },
     {
       "fecha": "2026-12-17",
@@ -1850,7 +1850,7 @@
       "observacion": "Examen Final",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "13/12/2026, 11:51:58"
+      "insert_ts": "14/12/2026, 02:28:28"
     },
     {
       "fecha": "2026-12-17",
@@ -1871,7 +1871,7 @@
       "observacion": "Examen Final",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "13/12/2026, 11:51:58"
+      "insert_ts": "14/12/2026, 02:28:28"
     },
     {
       "fecha": "2026-12-17",
@@ -1892,7 +1892,7 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "13/12/2026, 11:51:58"
+      "insert_ts": "14/12/2026, 02:28:28"
     },
     {
       "fecha": "2026-12-17",
@@ -1913,7 +1913,7 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "13/12/2026, 11:51:58"
+      "insert_ts": "14/12/2026, 02:28:28"
     },
     {
       "fecha": "2026-12-17",
@@ -1934,7 +1934,7 @@
       "observacion": "Examen Final",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "13/12/2026, 11:51:58"
+      "insert_ts": "14/12/2026, 02:28:28"
     },
     {
       "fecha": "2026-12-17",
@@ -1955,7 +1955,7 @@
       "observacion": "Examen Final",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "13/12/2026, 11:51:58"
+      "insert_ts": "14/12/2026, 02:28:28"
     },
     {
       "fecha": "2026-12-17",
@@ -1976,7 +1976,7 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "13/12/2026, 11:51:58"
+      "insert_ts": "14/12/2026, 02:28:28"
     },
     {
       "fecha": "2026-12-17",
@@ -1997,7 +1997,7 @@
       "observacion": "Examen Final",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "13/12/2026, 11:51:58"
+      "insert_ts": "14/12/2026, 02:28:28"
     },
     {
       "fecha": "2026-12-18",
@@ -2018,7 +2018,7 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "13/12/2026, 11:51:58"
+      "insert_ts": "14/12/2026, 02:28:28"
     },
     {
       "fecha": "2026-12-18",
@@ -2039,7 +2039,7 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "13/12/2026, 11:51:58"
+      "insert_ts": "14/12/2026, 02:28:28"
     },
     {
       "fecha": "2026-12-18",
@@ -2060,7 +2060,7 @@
       "observacion": "Examen Final",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "13/12/2026, 11:51:58"
+      "insert_ts": "14/12/2026, 02:28:28"
     },
     {
       "fecha": "2026-12-18",
@@ -2081,7 +2081,7 @@
       "observacion": "Tesis",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "13/12/2026, 11:51:58"
+      "insert_ts": "14/12/2026, 02:28:28"
     },
     {
       "fecha": "2026-12-18",
@@ -2102,7 +2102,7 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "13/12/2026, 11:51:58"
+      "insert_ts": "14/12/2026, 02:28:28"
     },
     {
       "fecha": "2026-12-18",
@@ -2123,7 +2123,7 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "13/12/2026, 11:51:58"
+      "insert_ts": "14/12/2026, 02:28:28"
     },
     {
       "fecha": "2026-12-18",
@@ -2144,7 +2144,7 @@
       "observacion": "Examen Final",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "13/12/2026, 11:51:58"
+      "insert_ts": "14/12/2026, 02:28:28"
     },
     {
       "fecha": "2026-12-18",
@@ -2165,7 +2165,7 @@
       "observacion": "Examen Final",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "13/12/2026, 11:51:58"
+      "insert_ts": "14/12/2026, 02:28:28"
     },
     {
       "fecha": "2026-12-18",
@@ -2186,7 +2186,7 @@
       "observacion": "Examen Final (virtual)",
       "es_clase_virtual": true,
       "origen_db": "postgresql",
-      "insert_ts": "13/12/2026, 11:51:58"
+      "insert_ts": "14/12/2026, 02:28:28"
     },
     {
       "fecha": "2026-12-19",
@@ -2207,7 +2207,91 @@
       "observacion": "Examen Final (virtual)",
       "es_clase_virtual": true,
       "origen_db": "postgresql",
-      "insert_ts": "13/12/2026, 11:51:58"
+      "insert_ts": "14/12/2026, 02:28:28"
+    },
+    {
+      "fecha": "2026-12-21",
+      "año": "",
+      "carrera": "EVENTOS ESPECIALES",
+      "actividad": "Eventos Especiales HUFF",
+      "actividad_completa": "Eventos Especiales HUFF",
+      "comision": "Eventos Especiales HUFF (#744)",
+      "id_comision": "744",
+      "horario": "08:00 - 10:00",
+      "horario_ini": "08:00",
+      "horario_fin": "10:00",
+      "turno": "Turno Mañana",
+      "ubicacion": "Espacios UF",
+      "aula": "Aula A101 (1º Piso) - Sede Solís",
+      "docente": "",
+      "dia_semana": "Lunes",
+      "observacion": "",
+      "es_clase_virtual": false,
+      "origen_db": "postgresql",
+      "insert_ts": "14/12/2026, 02:28:28"
+    },
+    {
+      "fecha": "2026-12-21",
+      "año": "",
+      "carrera": "EVENTOS ESPECIALES",
+      "actividad": "Eventos Especiales HUFF",
+      "actividad_completa": "Eventos Especiales HUFF",
+      "comision": "Eventos Especiales HUFF (#744)",
+      "id_comision": "744",
+      "horario": "13:00 - 14:00",
+      "horario_ini": "13:00",
+      "horario_fin": "14:00",
+      "turno": "Turno Mañana",
+      "ubicacion": "Espacios UF",
+      "aula": "Aula E201 - Sede Belgrano",
+      "docente": "",
+      "dia_semana": "Lunes",
+      "observacion": "",
+      "es_clase_virtual": false,
+      "origen_db": "postgresql",
+      "insert_ts": "14/12/2026, 02:28:28"
+    },
+    {
+      "fecha": "2026-12-21",
+      "año": "",
+      "carrera": "EVENTOS ESPECIALES",
+      "actividad": "Eventos Especiales HUFF",
+      "actividad_completa": "Eventos Especiales HUFF",
+      "comision": "Eventos Especiales HUFF (#744)",
+      "id_comision": "744",
+      "horario": "14:00 - 16:00",
+      "horario_ini": "14:00",
+      "horario_fin": "16:00",
+      "turno": "Turno Mañana",
+      "ubicacion": "Espacios UF",
+      "aula": "Aula Magna - Sede Solís",
+      "docente": "",
+      "dia_semana": "Lunes",
+      "observacion": "",
+      "es_clase_virtual": false,
+      "origen_db": "postgresql",
+      "insert_ts": "14/12/2026, 02:28:28"
+    },
+    {
+      "fecha": "2026-12-21",
+      "año": "",
+      "carrera": "EVENTOS ESPECIALES",
+      "actividad": "Eventos Especiales UF",
+      "actividad_completa": "Eventos Especiales UF",
+      "comision": "Eventos Especiales UF (#743)",
+      "id_comision": "743",
+      "horario": "15:00 - 16:00",
+      "horario_ini": "15:00",
+      "horario_fin": "16:00",
+      "turno": "Turno Vespertino",
+      "ubicacion": "Espacios UF",
+      "aula": "Aula F401 - Sede Moreno",
+      "docente": "",
+      "dia_semana": "Lunes",
+      "observacion": "",
+      "es_clase_virtual": false,
+      "origen_db": "postgresql",
+      "insert_ts": "14/12/2026, 02:28:28"
     }
   ]
 }
