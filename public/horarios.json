@@ -1,30 +1,9 @@
 {
   "ok": true,
-  "generatedAt": "2026-12-14T05:28:28+00:00",
+  "generatedAt": "2026-12-14T23:13:50+00:00",
   "source": "multi_db",
-  "totalItems": 109,
+  "totalItems": 160,
   "rows": [
-    {
-      "fecha": "2026-12-14",
-      "año": "",
-      "carrera": "EVENTOS ESPECIALES",
-      "actividad": "Eventos Especiales UF",
-      "actividad_completa": "Eventos Especiales UF",
-      "comision": "Eventos Especiales UF (#743)",
-      "id_comision": "743",
-      "horario": "07:00 - 22:00",
-      "horario_ini": "07:00",
-      "horario_fin": "22:00",
-      "turno": "Turno Mañana",
-      "ubicacion": "Espacios UF",
-      "aula": "Aula Magna - Sede Solís",
-      "docente": "",
-      "dia_semana": "Lunes",
-      "observacion": "",
-      "es_clase_virtual": false,
-      "origen_db": "postgresql",
-      "insert_ts": "14/12/2026, 02:28:28"
-    },
     {
       "fecha": "2026-12-14",
       "año": "",
@@ -44,7 +23,7 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "14/12/2026, 02:28:28"
+      "insert_ts": "14/12/2026, 20:13:50"
     },
     {
       "fecha": "2026-12-14",
@@ -65,7 +44,7 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "14/12/2026, 02:28:28"
+      "insert_ts": "14/12/2026, 20:13:50"
     },
     {
       "fecha": "2026-12-14",
@@ -86,7 +65,7 @@
       "observacion": "Examen Final (virtual)",
       "es_clase_virtual": true,
       "origen_db": "postgresql",
-      "insert_ts": "14/12/2026, 02:28:28"
+      "insert_ts": "14/12/2026, 20:13:50"
     },
     {
       "fecha": "2026-12-14",
@@ -107,7 +86,7 @@
       "observacion": "Examen Final (virtual)",
       "es_clase_virtual": true,
       "origen_db": "postgresql",
-      "insert_ts": "14/12/2026, 02:28:28"
+      "insert_ts": "14/12/2026, 20:13:50"
     },
     {
       "fecha": "2026-12-14",
@@ -128,7 +107,7 @@
       "observacion": "Examen Final",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "14/12/2026, 02:28:28"
+      "insert_ts": "14/12/2026, 20:13:50"
     },
     {
       "fecha": "2026-12-14",
@@ -149,7 +128,7 @@
       "observacion": "Examen Final",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "14/12/2026, 02:28:28"
+      "insert_ts": "14/12/2026, 20:13:50"
     },
     {
       "fecha": "2026-12-14",
@@ -170,7 +149,7 @@
       "observacion": "Examen Final",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "14/12/2026, 02:28:28"
+      "insert_ts": "14/12/2026, 20:13:50"
     },
     {
       "fecha": "2026-12-14",
@@ -191,7 +170,7 @@
       "observacion": "Examen Final (virtual)",
       "es_clase_virtual": true,
       "origen_db": "postgresql",
-      "insert_ts": "14/12/2026, 02:28:28"
+      "insert_ts": "14/12/2026, 20:13:50"
     },
     {
       "fecha": "2026-12-14",
@@ -212,7 +191,7 @@
       "observacion": "Examen Final (virtual)",
       "es_clase_virtual": true,
       "origen_db": "postgresql",
-      "insert_ts": "14/12/2026, 02:28:28"
+      "insert_ts": "14/12/2026, 20:13:50"
     },
     {
       "fecha": "2026-12-14",
@@ -233,7 +212,7 @@
       "observacion": "Examen Final",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "14/12/2026, 02:28:28"
+      "insert_ts": "14/12/2026, 20:13:50"
     },
     {
       "fecha": "2026-12-14",
@@ -254,7 +233,7 @@
       "observacion": "Examen Final",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "14/12/2026, 02:28:28"
+      "insert_ts": "14/12/2026, 20:13:50"
     },
     {
       "fecha": "2026-12-14",
@@ -275,7 +254,7 @@
       "observacion": "Examen Final",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "14/12/2026, 02:28:28"
+      "insert_ts": "14/12/2026, 20:13:50"
     },
     {
       "fecha": "2026-12-14",
@@ -296,7 +275,7 @@
       "observacion": "Examen Final",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "14/12/2026, 02:28:28"
+      "insert_ts": "14/12/2026, 20:13:50"
     },
     {
       "fecha": "2026-12-14",
@@ -317,7 +296,7 @@
       "observacion": "Examen Final",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "14/12/2026, 02:28:28"
+      "insert_ts": "14/12/2026, 20:13:50"
     },
     {
       "fecha": "2026-12-14",
@@ -338,7 +317,7 @@
       "observacion": "Examen Final (virtual)",
       "es_clase_virtual": true,
       "origen_db": "postgresql",
-      "insert_ts": "14/12/2026, 02:28:28"
+      "insert_ts": "14/12/2026, 20:13:50"
     },
     {
       "fecha": "2026-12-14",
@@ -359,7 +338,7 @@
       "observacion": "Examen Final (virtual)",
       "es_clase_virtual": true,
       "origen_db": "postgresql",
-      "insert_ts": "14/12/2026, 02:28:28"
+      "insert_ts": "14/12/2026, 20:13:50"
     },
     {
       "fecha": "2026-12-14",
@@ -380,7 +359,7 @@
       "observacion": "Examen Final",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "14/12/2026, 02:28:28"
+      "insert_ts": "14/12/2026, 20:13:50"
     },
     {
       "fecha": "2026-12-14",
@@ -401,7 +380,7 @@
       "observacion": "Examen Final",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "14/12/2026, 02:28:28"
+      "insert_ts": "14/12/2026, 20:13:50"
     },
     {
       "fecha": "2026-12-14",
@@ -422,7 +401,7 @@
       "observacion": "Examen Final",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "14/12/2026, 02:28:28"
+      "insert_ts": "14/12/2026, 20:13:50"
     },
     {
       "fecha": "2026-12-14",
@@ -443,7 +422,7 @@
       "observacion": "Examen Final",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "14/12/2026, 02:28:28"
+      "insert_ts": "14/12/2026, 20:13:50"
     },
     {
       "fecha": "2026-12-14",
@@ -464,7 +443,7 @@
       "observacion": "Examen Final (virtual)",
       "es_clase_virtual": true,
       "origen_db": "postgresql",
-      "insert_ts": "14/12/2026, 02:28:28"
+      "insert_ts": "14/12/2026, 20:13:50"
     },
     {
       "fecha": "2026-12-14",
@@ -485,7 +464,7 @@
       "observacion": "Examen Final (virtual)",
       "es_clase_virtual": true,
       "origen_db": "postgresql",
-      "insert_ts": "14/12/2026, 02:28:28"
+      "insert_ts": "14/12/2026, 20:13:50"
     },
     {
       "fecha": "2026-12-14",
@@ -506,7 +485,7 @@
       "observacion": "Examen Final",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "14/12/2026, 02:28:28"
+      "insert_ts": "14/12/2026, 20:13:50"
     },
     {
       "fecha": "2026-12-14",
@@ -527,7 +506,7 @@
       "observacion": "Examen Final",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "14/12/2026, 02:28:28"
+      "insert_ts": "14/12/2026, 20:13:50"
     },
     {
       "fecha": "2026-12-14",
@@ -548,7 +527,7 @@
       "observacion": "Examen Final",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "14/12/2026, 02:28:28"
+      "insert_ts": "14/12/2026, 20:13:50"
     },
     {
       "fecha": "2026-12-14",
@@ -569,7 +548,7 @@
       "observacion": "Examen Final",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "14/12/2026, 02:28:28"
+      "insert_ts": "14/12/2026, 20:13:50"
     },
     {
       "fecha": "2026-12-14",
@@ -590,7 +569,7 @@
       "observacion": "Examen Final (virtual)",
       "es_clase_virtual": true,
       "origen_db": "postgresql",
-      "insert_ts": "14/12/2026, 02:28:28"
+      "insert_ts": "14/12/2026, 20:13:50"
     },
     {
       "fecha": "2026-12-14",
@@ -611,28 +590,7 @@
       "observacion": "Examen Final (virtual)",
       "es_clase_virtual": true,
       "origen_db": "postgresql",
-      "insert_ts": "14/12/2026, 02:28:28"
-    },
-    {
-      "fecha": "2026-12-14",
-      "año": "",
-      "carrera": "LICENCIATURA EN CIENCIAS BIOLÓGICAS",
-      "actividad": "Neurociencia Molecular y Celular",
-      "actividad_completa": "Neurociencia Molecular y Celular",
-      "comision": "",
-      "id_comision": "",
-      "horario": "09:00 - 12:00",
-      "horario_ini": "09:00",
-      "horario_fin": "12:00",
-      "turno": "Turno Mañana",
-      "ubicacion": "Sarmiento 1853",
-      "aula": "Aula B501 (5º Piso) - Sarmiento 1853",
-      "docente": "",
-      "dia_semana": "Lunes",
-      "observacion": "Examen Final",
-      "es_clase_virtual": false,
-      "origen_db": "postgresql",
-      "insert_ts": "14/12/2026, 02:28:28"
+      "insert_ts": "14/12/2026, 20:13:50"
     },
     {
       "fecha": "2026-12-14",
@@ -653,7 +611,7 @@
       "observacion": "Examen Final",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "14/12/2026, 02:28:28"
+      "insert_ts": "14/12/2026, 20:13:50"
     },
     {
       "fecha": "2026-12-14",
@@ -674,7 +632,7 @@
       "observacion": "Examen Final",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "14/12/2026, 02:28:28"
+      "insert_ts": "14/12/2026, 20:13:50"
     },
     {
       "fecha": "2026-12-14",
@@ -695,7 +653,7 @@
       "observacion": "Examen Final",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "14/12/2026, 02:28:28"
+      "insert_ts": "14/12/2026, 20:13:50"
     },
     {
       "fecha": "2026-12-14",
@@ -716,7 +674,7 @@
       "observacion": "Examen Final",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "14/12/2026, 02:28:28"
+      "insert_ts": "14/12/2026, 20:13:50"
     },
     {
       "fecha": "2026-12-14",
@@ -730,14 +688,14 @@
       "horario_ini": "10:00",
       "horario_fin": "13:00",
       "turno": "Turno Mañana",
-      "ubicacion": "Sarmiento 1853",
-      "aula": "Aula B403 (4° Piso) - Sarmiento 1853",
+      "ubicacion": "Av. Belgrano 1670",
+      "aula": "Aula E601 - Sede Belgrano",
       "docente": "",
       "dia_semana": "Lunes",
       "observacion": "Examen Final",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "14/12/2026, 02:28:28"
+      "insert_ts": "14/12/2026, 20:13:50"
     },
     {
       "fecha": "2026-12-14",
@@ -758,7 +716,7 @@
       "observacion": "Examen Final",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "14/12/2026, 02:28:28"
+      "insert_ts": "14/12/2026, 20:13:50"
     },
     {
       "fecha": "2026-12-14",
@@ -772,14 +730,35 @@
       "horario_ini": "10:00",
       "horario_fin": "13:00",
       "turno": "Turno Mañana",
-      "ubicacion": "Sarmiento 1853",
-      "aula": "Aula B403 (4° Piso) - Sarmiento 1853",
+      "ubicacion": "Av. Belgrano 1670",
+      "aula": "Aula E601 - Sede Belgrano",
       "docente": "",
       "dia_semana": "Lunes",
       "observacion": "Examen Final",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "14/12/2026, 02:28:28"
+      "insert_ts": "14/12/2026, 20:13:50"
+    },
+    {
+      "fecha": "2026-12-14",
+      "año": "",
+      "carrera": "EVENTOS ESPECIALES",
+      "actividad": "Eventos Especiales HUFF",
+      "actividad_completa": "Eventos Especiales HUFF",
+      "comision": "Eventos Especiales HUFF (#744)",
+      "id_comision": "744",
+      "horario": "10:30 - 12:00",
+      "horario_ini": "10:30",
+      "horario_fin": "12:00",
+      "turno": "Turno Mañana",
+      "ubicacion": "Espacios UF",
+      "aula": "Aula A102 (Entrepiso) - Sede Solís",
+      "docente": "",
+      "dia_semana": "Lunes",
+      "observacion": "",
+      "es_clase_virtual": false,
+      "origen_db": "postgresql",
+      "insert_ts": "14/12/2026, 20:13:50"
     },
     {
       "fecha": "2026-12-14",
@@ -800,7 +779,7 @@
       "observacion": "Examen Final",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "14/12/2026, 02:28:28"
+      "insert_ts": "14/12/2026, 20:13:50"
     },
     {
       "fecha": "2026-12-14",
@@ -821,7 +800,7 @@
       "observacion": "Examen Final",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "14/12/2026, 02:28:28"
+      "insert_ts": "14/12/2026, 20:13:50"
     },
     {
       "fecha": "2026-12-14",
@@ -842,7 +821,7 @@
       "observacion": "Examen Final",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "14/12/2026, 02:28:28"
+      "insert_ts": "14/12/2026, 20:13:50"
     },
     {
       "fecha": "2026-12-14",
@@ -863,7 +842,7 @@
       "observacion": "Examen Final",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "14/12/2026, 02:28:28"
+      "insert_ts": "14/12/2026, 20:13:50"
     },
     {
       "fecha": "2026-12-14",
@@ -884,7 +863,7 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "14/12/2026, 02:28:28"
+      "insert_ts": "14/12/2026, 20:13:50"
     },
     {
       "fecha": "2026-12-14",
@@ -905,7 +884,7 @@
       "observacion": "Examen Final",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "14/12/2026, 02:28:28"
+      "insert_ts": "14/12/2026, 20:13:50"
     },
     {
       "fecha": "2026-12-14",
@@ -926,7 +905,7 @@
       "observacion": "Examen Final",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "14/12/2026, 02:28:28"
+      "insert_ts": "14/12/2026, 20:13:50"
     },
     {
       "fecha": "2026-12-14",
@@ -947,7 +926,7 @@
       "observacion": "Examen Final",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "14/12/2026, 02:28:28"
+      "insert_ts": "14/12/2026, 20:13:50"
     },
     {
       "fecha": "2026-12-14",
@@ -968,7 +947,7 @@
       "observacion": "Examen Final",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "14/12/2026, 02:28:28"
+      "insert_ts": "14/12/2026, 20:13:50"
     },
     {
       "fecha": "2026-12-14",
@@ -989,7 +968,7 @@
       "observacion": "Examen Final",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "14/12/2026, 02:28:28"
+      "insert_ts": "14/12/2026, 20:13:50"
     },
     {
       "fecha": "2026-12-14",
@@ -1010,7 +989,7 @@
       "observacion": "Examen Final",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "14/12/2026, 02:28:28"
+      "insert_ts": "14/12/2026, 20:13:50"
     },
     {
       "fecha": "2026-12-14",
@@ -1031,7 +1010,7 @@
       "observacion": "Examen Final",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "14/12/2026, 02:28:28"
+      "insert_ts": "14/12/2026, 20:13:50"
     },
     {
       "fecha": "2026-12-14",
@@ -1052,7 +1031,7 @@
       "observacion": "Examen Final",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "14/12/2026, 02:28:28"
+      "insert_ts": "14/12/2026, 20:13:50"
     },
     {
       "fecha": "2026-12-14",
@@ -1073,7 +1052,7 @@
       "observacion": "Examen Final",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "14/12/2026, 02:28:28"
+      "insert_ts": "14/12/2026, 20:13:50"
     },
     {
       "fecha": "2026-12-14",
@@ -1094,7 +1073,7 @@
       "observacion": "Examen Final",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "14/12/2026, 02:28:28"
+      "insert_ts": "14/12/2026, 20:13:50"
     },
     {
       "fecha": "2026-12-14",
@@ -1115,7 +1094,28 @@
       "observacion": "Examen Final",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "14/12/2026, 02:28:28"
+      "insert_ts": "14/12/2026, 20:13:50"
+    },
+    {
+      "fecha": "2026-12-14",
+      "año": "1º año",
+      "carrera": "LICENCIATURA EN INSTRUMENTACIÓN QUIRÚRGICA",
+      "actividad": "Fundamentos de la Instrumentación II",
+      "actividad_completa": "1 AÑO - Fundamentos de la Instrumentación II - FI2",
+      "comision": "FI2 (#6372)",
+      "id_comision": "6372",
+      "horario": "14:00 - 18:00",
+      "horario_ini": "14:00",
+      "horario_fin": "18:00",
+      "turno": "Turno Mañana",
+      "ubicacion": "Espacios UF",
+      "aula": "Aula A102 (Entrepiso) - Sede Solís",
+      "docente": "",
+      "dia_semana": "Lunes",
+      "observacion": "",
+      "es_clase_virtual": false,
+      "origen_db": "postgresql",
+      "insert_ts": "14/12/2026, 20:13:50"
     },
     {
       "fecha": "2026-12-14",
@@ -1136,7 +1136,28 @@
       "observacion": "Examen Final",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "14/12/2026, 02:28:28"
+      "insert_ts": "14/12/2026, 20:13:50"
+    },
+    {
+      "fecha": "2026-12-14",
+      "año": "",
+      "carrera": "EVENTOS ESPECIALES",
+      "actividad": "Eventos Especiales UF",
+      "actividad_completa": "Eventos Especiales UF",
+      "comision": "Eventos Especiales UF (#743)",
+      "id_comision": "743",
+      "horario": "14:30 - 16:30",
+      "horario_ini": "14:30",
+      "horario_fin": "16:30",
+      "turno": "Turno Mañana",
+      "ubicacion": "Espacios UF",
+      "aula": "Aula A801 (8º Piso) - LaboratorioPCs - Sede Solís",
+      "docente": "",
+      "dia_semana": "Lunes",
+      "observacion": "",
+      "es_clase_virtual": false,
+      "origen_db": "postgresql",
+      "insert_ts": "14/12/2026, 20:13:50"
     },
     {
       "fecha": "2026-12-14",
@@ -1157,7 +1178,7 @@
       "observacion": "Examen Final",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "14/12/2026, 02:28:28"
+      "insert_ts": "14/12/2026, 20:13:50"
     },
     {
       "fecha": "2026-12-14",
@@ -1178,7 +1199,7 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "14/12/2026, 02:28:28"
+      "insert_ts": "14/12/2026, 20:13:50"
     },
     {
       "fecha": "2026-12-14",
@@ -1199,7 +1220,7 @@
       "observacion": "Examen Final",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "14/12/2026, 02:28:28"
+      "insert_ts": "14/12/2026, 20:13:50"
     },
     {
       "fecha": "2026-12-14",
@@ -1220,7 +1241,7 @@
       "observacion": "Examen Final",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "14/12/2026, 02:28:28"
+      "insert_ts": "14/12/2026, 20:13:50"
     },
     {
       "fecha": "2026-12-14",
@@ -1241,7 +1262,28 @@
       "observacion": "Examen Final",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "14/12/2026, 02:28:28"
+      "insert_ts": "14/12/2026, 20:13:50"
+    },
+    {
+      "fecha": "2026-12-14",
+      "año": "",
+      "carrera": "EVENTOS ESPECIALES",
+      "actividad": "Eventos Especiales UF",
+      "actividad_completa": "Eventos Especiales UF",
+      "comision": "Eventos Especiales UF (#743)",
+      "id_comision": "743",
+      "horario": "15:30 - 20:00",
+      "horario_ini": "15:30",
+      "horario_fin": "20:00",
+      "turno": "Turno Vespertino",
+      "ubicacion": "Espacios UF",
+      "aula": "Aula F502 - Sede Moreno",
+      "docente": "",
+      "dia_semana": "Lunes",
+      "observacion": "",
+      "es_clase_virtual": false,
+      "origen_db": "postgresql",
+      "insert_ts": "14/12/2026, 20:13:50"
     },
     {
       "fecha": "2026-12-14",
@@ -1262,7 +1304,7 @@
       "observacion": "Examen Final",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "14/12/2026, 02:28:28"
+      "insert_ts": "14/12/2026, 20:13:50"
     },
     {
       "fecha": "2026-12-14",
@@ -1283,7 +1325,7 @@
       "observacion": "Examen Final",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "14/12/2026, 02:28:28"
+      "insert_ts": "14/12/2026, 20:13:50"
     },
     {
       "fecha": "2026-12-14",
@@ -1304,7 +1346,7 @@
       "observacion": "Examen Final",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "14/12/2026, 02:28:28"
+      "insert_ts": "14/12/2026, 20:13:50"
     },
     {
       "fecha": "2026-12-14",
@@ -1325,7 +1367,7 @@
       "observacion": "Examen Final",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "14/12/2026, 02:28:28"
+      "insert_ts": "14/12/2026, 20:13:50"
     },
     {
       "fecha": "2026-12-14",
@@ -1346,7 +1388,7 @@
       "observacion": "Examen Final",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "14/12/2026, 02:28:28"
+      "insert_ts": "14/12/2026, 20:13:50"
     },
     {
       "fecha": "2026-12-14",
@@ -1367,7 +1409,7 @@
       "observacion": "Examen Final",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "14/12/2026, 02:28:28"
+      "insert_ts": "14/12/2026, 20:13:50"
     },
     {
       "fecha": "2026-12-14",
@@ -1388,7 +1430,7 @@
       "observacion": "Examen Final",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "14/12/2026, 02:28:28"
+      "insert_ts": "14/12/2026, 20:13:50"
     },
     {
       "fecha": "2026-12-14",
@@ -1409,7 +1451,28 @@
       "observacion": "Examen Final",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "14/12/2026, 02:28:28"
+      "insert_ts": "14/12/2026, 20:13:50"
+    },
+    {
+      "fecha": "2026-12-14",
+      "año": "",
+      "carrera": "EVENTOS ESPECIALES",
+      "actividad": "Eventos Especiales UF",
+      "actividad_completa": "Eventos Especiales UF",
+      "comision": "Eventos Especiales UF (#743)",
+      "id_comision": "743",
+      "horario": "19:00 - 21:00",
+      "horario_ini": "19:00",
+      "horario_fin": "21:00",
+      "turno": "Turno Vespertino",
+      "ubicacion": "Espacios UF",
+      "aula": "Aula C011 (Subsuelo) - Entre Ríos 495",
+      "docente": "",
+      "dia_semana": "Lunes",
+      "observacion": "",
+      "es_clase_virtual": false,
+      "origen_db": "postgresql",
+      "insert_ts": "14/12/2026, 20:13:50"
     },
     {
       "fecha": "2026-12-15",
@@ -1430,7 +1493,679 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "14/12/2026, 02:28:28"
+      "insert_ts": "14/12/2026, 20:13:50"
+    },
+    {
+      "fecha": "2026-12-15",
+      "año": "",
+      "carrera": "INGENIERÍA BIOMÉDICA",
+      "actividad": "Cálculo II",
+      "actividad_completa": "Cálculo II",
+      "comision": "",
+      "id_comision": "",
+      "horario": "08:00 - 11:00",
+      "horario_ini": "08:00",
+      "horario_fin": "11:00",
+      "turno": "Turno Mañana",
+      "ubicacion": "Sarmiento 1853",
+      "aula": "Aula B501 (5º Piso) - Sarmiento 1853",
+      "docente": "",
+      "dia_semana": "Martes",
+      "observacion": "Examen Final",
+      "es_clase_virtual": false,
+      "origen_db": "postgresql",
+      "insert_ts": "14/12/2026, 20:13:50"
+    },
+    {
+      "fecha": "2026-12-15",
+      "año": "",
+      "carrera": "INGENIERÍA BIOMÉDICA",
+      "actividad": "Física IV.",
+      "actividad_completa": "Física IV.",
+      "comision": "",
+      "id_comision": "",
+      "horario": "08:00 - 11:00",
+      "horario_ini": "08:00",
+      "horario_fin": "11:00",
+      "turno": "Turno Mañana",
+      "ubicacion": "Sarmiento 1853",
+      "aula": "Aula B302 (3° Piso) - Sarmiento 1853",
+      "docente": "",
+      "dia_semana": "Martes",
+      "observacion": "Examen Final",
+      "es_clase_virtual": false,
+      "origen_db": "postgresql",
+      "insert_ts": "14/12/2026, 20:13:50"
+    },
+    {
+      "fecha": "2026-12-15",
+      "año": "",
+      "carrera": "INGENIERÍA BIOMÉDICA",
+      "actividad": "Introducción a la Biología",
+      "actividad_completa": "Introducción a la Biología",
+      "comision": "",
+      "id_comision": "",
+      "horario": "08:00 - 11:00",
+      "horario_ini": "08:00",
+      "horario_fin": "11:00",
+      "turno": "Turno Mañana",
+      "ubicacion": "Av. Belgrano 1670",
+      "aula": "Aula E601 - Sede Belgrano",
+      "docente": "",
+      "dia_semana": "Martes",
+      "observacion": "Examen Final",
+      "es_clase_virtual": false,
+      "origen_db": "postgresql",
+      "insert_ts": "14/12/2026, 20:13:50"
+    },
+    {
+      "fecha": "2026-12-15",
+      "año": "",
+      "carrera": "INGENIERÍA EN COMPUTACIÓN",
+      "actividad": "Cálculo II",
+      "actividad_completa": "Cálculo II",
+      "comision": "",
+      "id_comision": "",
+      "horario": "08:00 - 11:00",
+      "horario_ini": "08:00",
+      "horario_fin": "11:00",
+      "turno": "Turno Mañana",
+      "ubicacion": "Sarmiento 1853",
+      "aula": "Aula B501 (5º Piso) - Sarmiento 1853",
+      "docente": "",
+      "dia_semana": "Martes",
+      "observacion": "Examen Final",
+      "es_clase_virtual": false,
+      "origen_db": "postgresql",
+      "insert_ts": "14/12/2026, 20:13:50"
+    },
+    {
+      "fecha": "2026-12-15",
+      "año": "",
+      "carrera": "INGENIERÍA EN COMPUTACIÓN",
+      "actividad": "Física IV.",
+      "actividad_completa": "Física IV.",
+      "comision": "",
+      "id_comision": "",
+      "horario": "08:00 - 11:00",
+      "horario_ini": "08:00",
+      "horario_fin": "11:00",
+      "turno": "Turno Mañana",
+      "ubicacion": "Sarmiento 1853",
+      "aula": "Aula B302 (3° Piso) - Sarmiento 1853",
+      "docente": "",
+      "dia_semana": "Martes",
+      "observacion": "Examen Final",
+      "es_clase_virtual": false,
+      "origen_db": "postgresql",
+      "insert_ts": "14/12/2026, 20:13:50"
+    },
+    {
+      "fecha": "2026-12-15",
+      "año": "",
+      "carrera": "INGENIERÍA EN COMPUTACIÓN",
+      "actividad": "Introducción a la Biología",
+      "actividad_completa": "Introducción a la Biología",
+      "comision": "",
+      "id_comision": "",
+      "horario": "08:00 - 11:00",
+      "horario_ini": "08:00",
+      "horario_fin": "11:00",
+      "turno": "Turno Mañana",
+      "ubicacion": "Av. Belgrano 1670",
+      "aula": "Aula E601 - Sede Belgrano",
+      "docente": "",
+      "dia_semana": "Martes",
+      "observacion": "Examen Final",
+      "es_clase_virtual": false,
+      "origen_db": "postgresql",
+      "insert_ts": "14/12/2026, 20:13:50"
+    },
+    {
+      "fecha": "2026-12-15",
+      "año": "",
+      "carrera": "INGENIERÍA EN FÍSICA MÉDICA",
+      "actividad": "Cálculo II",
+      "actividad_completa": "Cálculo II",
+      "comision": "",
+      "id_comision": "",
+      "horario": "08:00 - 11:00",
+      "horario_ini": "08:00",
+      "horario_fin": "11:00",
+      "turno": "Turno Mañana",
+      "ubicacion": "Sarmiento 1853",
+      "aula": "Aula B501 (5º Piso) - Sarmiento 1853",
+      "docente": "",
+      "dia_semana": "Martes",
+      "observacion": "Examen Final",
+      "es_clase_virtual": false,
+      "origen_db": "postgresql",
+      "insert_ts": "14/12/2026, 20:13:50"
+    },
+    {
+      "fecha": "2026-12-15",
+      "año": "",
+      "carrera": "INGENIERÍA EN FÍSICA MÉDICA",
+      "actividad": "Física IV.",
+      "actividad_completa": "Física IV.",
+      "comision": "",
+      "id_comision": "",
+      "horario": "08:00 - 11:00",
+      "horario_ini": "08:00",
+      "horario_fin": "11:00",
+      "turno": "Turno Mañana",
+      "ubicacion": "Sarmiento 1853",
+      "aula": "Aula B302 (3° Piso) - Sarmiento 1853",
+      "docente": "",
+      "dia_semana": "Martes",
+      "observacion": "Examen Final",
+      "es_clase_virtual": false,
+      "origen_db": "postgresql",
+      "insert_ts": "14/12/2026, 20:13:50"
+    },
+    {
+      "fecha": "2026-12-15",
+      "año": "",
+      "carrera": "INGENIERÍA EN FÍSICA MÉDICA",
+      "actividad": "Introducción a la Biología",
+      "actividad_completa": "Introducción a la Biología",
+      "comision": "",
+      "id_comision": "",
+      "horario": "08:00 - 11:00",
+      "horario_ini": "08:00",
+      "horario_fin": "11:00",
+      "turno": "Turno Mañana",
+      "ubicacion": "Av. Belgrano 1670",
+      "aula": "Aula E601 - Sede Belgrano",
+      "docente": "",
+      "dia_semana": "Martes",
+      "observacion": "Examen Final",
+      "es_clase_virtual": false,
+      "origen_db": "postgresql",
+      "insert_ts": "14/12/2026, 20:13:50"
+    },
+    {
+      "fecha": "2026-12-15",
+      "año": "",
+      "carrera": "LICENCIATURA EN PSICOLOGÍA",
+      "actividad": "Psicología Organizacional y Laboral",
+      "actividad_completa": "Psicología Organizacional y Laboral",
+      "comision": "",
+      "id_comision": "",
+      "horario": "08:00 - 10:00",
+      "horario_ini": "08:00",
+      "horario_fin": "10:00",
+      "turno": "Turno Mañana",
+      "ubicacion": "Sarmiento 1853",
+      "aula": "Aula B203 (2º Piso) - Sarmiento 1853",
+      "docente": "",
+      "dia_semana": "Martes",
+      "observacion": "Examen Final",
+      "es_clase_virtual": false,
+      "origen_db": "postgresql",
+      "insert_ts": "14/12/2026, 20:13:50"
+    },
+    {
+      "fecha": "2026-12-15",
+      "año": "",
+      "carrera": "EVENTOS ESPECIALES",
+      "actividad": "Eventos Especiales HUFF",
+      "actividad_completa": "Eventos Especiales HUFF",
+      "comision": "Eventos Especiales HUFF (#744)",
+      "id_comision": "744",
+      "horario": "09:00 - 12:30",
+      "horario_ini": "09:00",
+      "horario_fin": "12:30",
+      "turno": "Turno Mañana",
+      "ubicacion": "Espacios UF",
+      "aula": "Aula A801 (8º Piso) - LaboratorioPCs - Sede Solís",
+      "docente": "",
+      "dia_semana": "Martes",
+      "observacion": "",
+      "es_clase_virtual": false,
+      "origen_db": "postgresql",
+      "insert_ts": "14/12/2026, 20:13:50"
+    },
+    {
+      "fecha": "2026-12-15",
+      "año": "",
+      "carrera": "INGENIERÍA BIOMÉDICA",
+      "actividad": "Física II",
+      "actividad_completa": "Física II",
+      "comision": "",
+      "id_comision": "",
+      "horario": "09:00 - 12:00",
+      "horario_ini": "09:00",
+      "horario_fin": "12:00",
+      "turno": "Turno Mañana",
+      "ubicacion": "Sarmiento 1853",
+      "aula": "Aula B403 (4° Piso) - Sarmiento 1853",
+      "docente": "",
+      "dia_semana": "Martes",
+      "observacion": "Examen Final",
+      "es_clase_virtual": false,
+      "origen_db": "postgresql",
+      "insert_ts": "14/12/2026, 20:13:50"
+    },
+    {
+      "fecha": "2026-12-15",
+      "año": "",
+      "carrera": "INGENIERÍA BIOMÉDICA",
+      "actividad": "Mecánica de Fluidos",
+      "actividad_completa": "Mecánica de Fluidos",
+      "comision": "",
+      "id_comision": "",
+      "horario": "09:00 - 12:00",
+      "horario_ini": "09:00",
+      "horario_fin": "12:00",
+      "turno": "Turno Mañana",
+      "ubicacion": "Sarmiento 1853",
+      "aula": "Aula B402 (4° Piso) - Lab. Elect. Analóg. - Sarmiento 1853",
+      "docente": "",
+      "dia_semana": "Martes",
+      "observacion": "Examen Final",
+      "es_clase_virtual": false,
+      "origen_db": "postgresql",
+      "insert_ts": "14/12/2026, 20:13:50"
+    },
+    {
+      "fecha": "2026-12-15",
+      "año": "",
+      "carrera": "INGENIERÍA EN COMPUTACIÓN",
+      "actividad": "Física II",
+      "actividad_completa": "Física II",
+      "comision": "",
+      "id_comision": "",
+      "horario": "09:00 - 12:00",
+      "horario_ini": "09:00",
+      "horario_fin": "12:00",
+      "turno": "Turno Mañana",
+      "ubicacion": "Sarmiento 1853",
+      "aula": "Aula B403 (4° Piso) - Sarmiento 1853",
+      "docente": "",
+      "dia_semana": "Martes",
+      "observacion": "Examen Final",
+      "es_clase_virtual": false,
+      "origen_db": "postgresql",
+      "insert_ts": "14/12/2026, 20:13:50"
+    },
+    {
+      "fecha": "2026-12-15",
+      "año": "",
+      "carrera": "INGENIERÍA EN FÍSICA MÉDICA",
+      "actividad": "Física II",
+      "actividad_completa": "Física II",
+      "comision": "",
+      "id_comision": "",
+      "horario": "09:00 - 12:00",
+      "horario_ini": "09:00",
+      "horario_fin": "12:00",
+      "turno": "Turno Mañana",
+      "ubicacion": "Sarmiento 1853",
+      "aula": "Aula B403 (4° Piso) - Sarmiento 1853",
+      "docente": "",
+      "dia_semana": "Martes",
+      "observacion": "Examen Final",
+      "es_clase_virtual": false,
+      "origen_db": "postgresql",
+      "insert_ts": "14/12/2026, 20:13:50"
+    },
+    {
+      "fecha": "2026-12-15",
+      "año": "",
+      "carrera": "LICENCIATURA EN CIENCIAS BIOLÓGICAS",
+      "actividad": "Biodiversidad Vegetal",
+      "actividad_completa": "Biodiversidad Vegetal",
+      "comision": "",
+      "id_comision": "",
+      "horario": "09:00 - 12:00",
+      "horario_ini": "09:00",
+      "horario_fin": "12:00",
+      "turno": "Turno Mañana",
+      "ubicacion": "Av. Belgrano 1670",
+      "aula": "Aula E202 - Sede Belgrano",
+      "docente": "",
+      "dia_semana": "Martes",
+      "observacion": "Examen Final",
+      "es_clase_virtual": false,
+      "origen_db": "postgresql",
+      "insert_ts": "14/12/2026, 20:13:50"
+    },
+    {
+      "fecha": "2026-12-15",
+      "año": "",
+      "carrera": "LICENCIATURA EN CIENCIAS BIOLÓGICAS",
+      "actividad": "Física General",
+      "actividad_completa": "Física General",
+      "comision": "",
+      "id_comision": "",
+      "horario": "09:00 - 12:00",
+      "horario_ini": "09:00",
+      "horario_fin": "12:00",
+      "turno": "Turno Mañana",
+      "ubicacion": "Sarmiento 1853",
+      "aula": "Aula B404 (4º Piso) - Sarmiento 1853",
+      "docente": "",
+      "dia_semana": "Martes",
+      "observacion": "Examen Final",
+      "es_clase_virtual": false,
+      "origen_db": "postgresql",
+      "insert_ts": "14/12/2026, 20:13:50"
+    },
+    {
+      "fecha": "2026-12-15",
+      "año": "",
+      "carrera": "LICENCIATURA EN CIENCIAS BIOLÓGICAS",
+      "actividad": "Matemática General",
+      "actividad_completa": "Matemática General",
+      "comision": "",
+      "id_comision": "",
+      "horario": "09:00 - 12:00",
+      "horario_ini": "09:00",
+      "horario_fin": "12:00",
+      "turno": "Turno Mañana",
+      "ubicacion": "Av. Belgrano 1670",
+      "aula": "Aula E502 - Sede Belgrano",
+      "docente": "",
+      "dia_semana": "Martes",
+      "observacion": "Examen Final",
+      "es_clase_virtual": false,
+      "origen_db": "postgresql",
+      "insert_ts": "14/12/2026, 20:13:50"
+    },
+    {
+      "fecha": "2026-12-15",
+      "año": "",
+      "carrera": "LICENCIATURA EN PSICOLOGÍA",
+      "actividad": "Inglés Científico",
+      "actividad_completa": "Inglés Científico",
+      "comision": "",
+      "id_comision": "",
+      "horario": "09:00 - 13:00",
+      "horario_ini": "09:00",
+      "horario_fin": "13:00",
+      "turno": "Turno Mañana",
+      "ubicacion": "Av. Belgrano 1670",
+      "aula": "Aula E701 - Sede Belgrano",
+      "docente": "",
+      "dia_semana": "Martes",
+      "observacion": "Examen Final",
+      "es_clase_virtual": false,
+      "origen_db": "postgresql",
+      "insert_ts": "14/12/2026, 20:13:50"
+    },
+    {
+      "fecha": "2026-12-15",
+      "año": "",
+      "carrera": "LICENCIATURA EN PSICOPEDAGOGÍA",
+      "actividad": "Inglés Científico",
+      "actividad_completa": "Inglés Científico",
+      "comision": "",
+      "id_comision": "",
+      "horario": "09:00 - 13:00",
+      "horario_ini": "09:00",
+      "horario_fin": "13:00",
+      "turno": "Turno Mañana",
+      "ubicacion": "Av. Belgrano 1670",
+      "aula": "Aula E701 - Sede Belgrano",
+      "docente": "",
+      "dia_semana": "Martes",
+      "observacion": "Examen Final",
+      "es_clase_virtual": false,
+      "origen_db": "postgresql",
+      "insert_ts": "14/12/2026, 20:13:50"
+    },
+    {
+      "fecha": "2026-12-15",
+      "año": "",
+      "carrera": "EVENTOS ESPECIALES",
+      "actividad": "Eventos Especiales UF",
+      "actividad_completa": "Eventos Especiales UF",
+      "comision": "Eventos Especiales UF (#743)",
+      "id_comision": "743",
+      "horario": "10:00 - 12:00",
+      "horario_ini": "10:00",
+      "horario_fin": "12:00",
+      "turno": "Turno Mañana",
+      "ubicacion": "Espacios UF",
+      "aula": "Aula A102 (Entrepiso) - Sede Solís",
+      "docente": "",
+      "dia_semana": "Martes",
+      "observacion": "",
+      "es_clase_virtual": false,
+      "origen_db": "postgresql",
+      "insert_ts": "14/12/2026, 20:13:50"
+    },
+    {
+      "fecha": "2026-12-15",
+      "año": "",
+      "carrera": "INGENIERÍA BIOMÉDICA",
+      "actividad": "Física IV",
+      "actividad_completa": "Física IV",
+      "comision": "",
+      "id_comision": "",
+      "horario": "10:00 - 13:00",
+      "horario_ini": "10:00",
+      "horario_fin": "13:00",
+      "turno": "Turno Mañana",
+      "ubicacion": "Virtual (Zoom)",
+      "aula": "",
+      "docente": "",
+      "dia_semana": "Martes",
+      "observacion": "Examen Final (virtual)",
+      "es_clase_virtual": true,
+      "origen_db": "postgresql",
+      "insert_ts": "14/12/2026, 20:13:50"
+    },
+    {
+      "fecha": "2026-12-15",
+      "año": "",
+      "carrera": "INGENIERÍA BIOMÉDICA",
+      "actividad": "Inmunogenética",
+      "actividad_completa": "Inmunogenética",
+      "comision": "",
+      "id_comision": "",
+      "horario": "10:00 - 13:00",
+      "horario_ini": "10:00",
+      "horario_fin": "13:00",
+      "turno": "Turno Mañana",
+      "ubicacion": "Sarmiento 1853",
+      "aula": "Aula B203 (2º Piso) - Sarmiento 1853",
+      "docente": "",
+      "dia_semana": "Martes",
+      "observacion": "Examen Final",
+      "es_clase_virtual": false,
+      "origen_db": "postgresql",
+      "insert_ts": "14/12/2026, 20:13:50"
+    },
+    {
+      "fecha": "2026-12-15",
+      "año": "",
+      "carrera": "INGENIERÍA EN FÍSICA MÉDICA",
+      "actividad": "Física IV",
+      "actividad_completa": "Física IV",
+      "comision": "",
+      "id_comision": "",
+      "horario": "10:00 - 13:00",
+      "horario_ini": "10:00",
+      "horario_fin": "13:00",
+      "turno": "Turno Mañana",
+      "ubicacion": "Virtual (Zoom)",
+      "aula": "",
+      "docente": "",
+      "dia_semana": "Martes",
+      "observacion": "Examen Final (virtual)",
+      "es_clase_virtual": true,
+      "origen_db": "postgresql",
+      "insert_ts": "14/12/2026, 20:13:50"
+    },
+    {
+      "fecha": "2026-12-15",
+      "año": "",
+      "carrera": "LICENCIATURA EN CIENCIAS BIOLÓGICAS",
+      "actividad": "Inmunogenética",
+      "actividad_completa": "Inmunogenética",
+      "comision": "",
+      "id_comision": "",
+      "horario": "10:00 - 13:00",
+      "horario_ini": "10:00",
+      "horario_fin": "13:00",
+      "turno": "Turno Mañana",
+      "ubicacion": "Sarmiento 1853",
+      "aula": "Aula B203 (2º Piso) - Sarmiento 1853",
+      "docente": "",
+      "dia_semana": "Martes",
+      "observacion": "Examen Final",
+      "es_clase_virtual": false,
+      "origen_db": "postgresql",
+      "insert_ts": "14/12/2026, 20:13:50"
+    },
+    {
+      "fecha": "2026-12-15",
+      "año": "",
+      "carrera": "LICENCIATURA EN CIENCIAS BIOLÓGICAS",
+      "actividad": "Neurobiología de la Conducta",
+      "actividad_completa": "Neurobiología de la Conducta",
+      "comision": "",
+      "id_comision": "",
+      "horario": "10:00 - 13:00",
+      "horario_ini": "10:00",
+      "horario_fin": "13:00",
+      "turno": "Turno Mañana",
+      "ubicacion": "Virtual (Zoom)",
+      "aula": "",
+      "docente": "",
+      "dia_semana": "Martes",
+      "observacion": "Examen Final (virtual)",
+      "es_clase_virtual": true,
+      "origen_db": "postgresql",
+      "insert_ts": "14/12/2026, 20:13:50"
+    },
+    {
+      "fecha": "2026-12-15",
+      "año": "",
+      "carrera": "LICENCIATURA EN PSICOLOGÍA",
+      "actividad": "Psicoinmunoneuroendocrinología",
+      "actividad_completa": "Psicoinmunoneuroendocrinología",
+      "comision": "",
+      "id_comision": "",
+      "horario": "10:00 - 14:00",
+      "horario_ini": "10:00",
+      "horario_fin": "14:00",
+      "turno": "Turno Mañana",
+      "ubicacion": "Sarmiento 1853",
+      "aula": "Aula B202 (2º Piso) - Laboratorio PCs - Sarmiento 1853",
+      "docente": "",
+      "dia_semana": "Martes",
+      "observacion": "Examen Final",
+      "es_clase_virtual": false,
+      "origen_db": "postgresql",
+      "insert_ts": "14/12/2026, 20:13:50"
+    },
+    {
+      "fecha": "2026-12-15",
+      "año": "",
+      "carrera": "EVENTOS ESPECIALES",
+      "actividad": "Eventos Especiales UF",
+      "actividad_completa": "Eventos Especiales UF",
+      "comision": "Eventos Especiales UF (#743)",
+      "id_comision": "743",
+      "horario": "10:30 - 12:00",
+      "horario_ini": "10:30",
+      "horario_fin": "12:00",
+      "turno": "Turno Mañana",
+      "ubicacion": "Espacios UF",
+      "aula": "Aula B502 (5º Piso) - Sarmiento 1853",
+      "docente": "",
+      "dia_semana": "Martes",
+      "observacion": "",
+      "es_clase_virtual": false,
+      "origen_db": "postgresql",
+      "insert_ts": "14/12/2026, 20:13:50"
+    },
+    {
+      "fecha": "2026-12-15",
+      "año": "",
+      "carrera": "INGENIERÍA BIOMÉDICA",
+      "actividad": "Introducción a la Ingeniería",
+      "actividad_completa": "Introducción a la Ingeniería",
+      "comision": "",
+      "id_comision": "",
+      "horario": "12:00 - 15:00",
+      "horario_ini": "12:00",
+      "horario_fin": "15:00",
+      "turno": "Turno Mañana",
+      "ubicacion": "Sarmiento 1853",
+      "aula": "Aula B404 (4º Piso) - Sarmiento 1853",
+      "docente": "",
+      "dia_semana": "Martes",
+      "observacion": "Examen Final",
+      "es_clase_virtual": false,
+      "origen_db": "postgresql",
+      "insert_ts": "14/12/2026, 20:13:50"
+    },
+    {
+      "fecha": "2026-12-15",
+      "año": "",
+      "carrera": "INGENIERÍA EN COMPUTACIÓN",
+      "actividad": "Introducción a la Ingeniería",
+      "actividad_completa": "Introducción a la Ingeniería",
+      "comision": "",
+      "id_comision": "",
+      "horario": "12:00 - 15:00",
+      "horario_ini": "12:00",
+      "horario_fin": "15:00",
+      "turno": "Turno Mañana",
+      "ubicacion": "Sarmiento 1853",
+      "aula": "Aula B404 (4º Piso) - Sarmiento 1853",
+      "docente": "",
+      "dia_semana": "Martes",
+      "observacion": "Examen Final",
+      "es_clase_virtual": false,
+      "origen_db": "postgresql",
+      "insert_ts": "14/12/2026, 20:13:50"
+    },
+    {
+      "fecha": "2026-12-15",
+      "año": "",
+      "carrera": "INGENIERÍA EN FÍSICA MÉDICA",
+      "actividad": "Introducción a la Ingeniería",
+      "actividad_completa": "Introducción a la Ingeniería",
+      "comision": "",
+      "id_comision": "",
+      "horario": "12:00 - 15:00",
+      "horario_ini": "12:00",
+      "horario_fin": "15:00",
+      "turno": "Turno Mañana",
+      "ubicacion": "Sarmiento 1853",
+      "aula": "Aula B404 (4º Piso) - Sarmiento 1853",
+      "docente": "",
+      "dia_semana": "Martes",
+      "observacion": "Examen Final",
+      "es_clase_virtual": false,
+      "origen_db": "postgresql",
+      "insert_ts": "14/12/2026, 20:13:50"
+    },
+    {
+      "fecha": "2026-12-15",
+      "año": "",
+      "carrera": "LICENCIATURA EN CIENCIAS BIOLÓGICAS",
+      "actividad": "Biogeografía",
+      "actividad_completa": "Biogeografía",
+      "comision": "",
+      "id_comision": "",
+      "horario": "12:30 - 15:30",
+      "horario_ini": "12:30",
+      "horario_fin": "15:30",
+      "turno": "Turno Mañana",
+      "ubicacion": "Virtual (Zoom)",
+      "aula": "",
+      "docente": "",
+      "dia_semana": "Martes",
+      "observacion": "Examen Final (virtual)",
+      "es_clase_virtual": true,
+      "origen_db": "postgresql",
+      "insert_ts": "14/12/2026, 20:13:50"
     },
     {
       "fecha": "2026-12-15",
@@ -1451,7 +2186,280 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "14/12/2026, 02:28:28"
+      "insert_ts": "14/12/2026, 20:13:50"
+    },
+    {
+      "fecha": "2026-12-15",
+      "año": "",
+      "carrera": "INGENIERÍA BIOMÉDICA",
+      "actividad": "Radiobiología",
+      "actividad_completa": "Radiobiología",
+      "comision": "",
+      "id_comision": "",
+      "horario": "13:30 - 16:30",
+      "horario_ini": "13:30",
+      "horario_fin": "16:30",
+      "turno": "Turno Mañana",
+      "ubicacion": "Sarmiento 1853",
+      "aula": "Aula B402 (4° Piso) - Lab. Elect. Analóg. - Sarmiento 1853",
+      "docente": "",
+      "dia_semana": "Martes",
+      "observacion": "Examen Final",
+      "es_clase_virtual": false,
+      "origen_db": "postgresql",
+      "insert_ts": "14/12/2026, 20:13:50"
+    },
+    {
+      "fecha": "2026-12-15",
+      "año": "",
+      "carrera": "INGENIERÍA EN FÍSICA MÉDICA",
+      "actividad": "Radiobiología",
+      "actividad_completa": "Radiobiología",
+      "comision": "",
+      "id_comision": "",
+      "horario": "13:30 - 16:30",
+      "horario_ini": "13:30",
+      "horario_fin": "16:30",
+      "turno": "Turno Mañana",
+      "ubicacion": "Sarmiento 1853",
+      "aula": "Aula B402 (4° Piso) - Lab. Elect. Analóg. - Sarmiento 1853",
+      "docente": "",
+      "dia_semana": "Martes",
+      "observacion": "Examen Final",
+      "es_clase_virtual": false,
+      "origen_db": "postgresql",
+      "insert_ts": "14/12/2026, 20:13:50"
+    },
+    {
+      "fecha": "2026-12-15",
+      "año": "",
+      "carrera": "LICENCIATURA EN CIENCIAS BIOLÓGICAS",
+      "actividad": "Radiobiología",
+      "actividad_completa": "Radiobiología",
+      "comision": "",
+      "id_comision": "",
+      "horario": "13:30 - 16:30",
+      "horario_ini": "13:30",
+      "horario_fin": "16:30",
+      "turno": "Turno Mañana",
+      "ubicacion": "Sarmiento 1853",
+      "aula": "Aula B402 (4° Piso) - Lab. Elect. Analóg. - Sarmiento 1853",
+      "docente": "",
+      "dia_semana": "Martes",
+      "observacion": "Examen Final",
+      "es_clase_virtual": false,
+      "origen_db": "postgresql",
+      "insert_ts": "14/12/2026, 20:13:50"
+    },
+    {
+      "fecha": "2026-12-15",
+      "año": "",
+      "carrera": "DOCTORADO EN MEDICINA",
+      "actividad": "Toxicología Ambiental",
+      "actividad_completa": "Toxicología Ambiental",
+      "comision": "",
+      "id_comision": "",
+      "horario": "14:00 - 17:00",
+      "horario_ini": "14:00",
+      "horario_fin": "17:00",
+      "turno": "Turno Mañana",
+      "ubicacion": "Virtual (Zoom)",
+      "aula": "",
+      "docente": "",
+      "dia_semana": "Martes",
+      "observacion": "Examen Final (virtual)",
+      "es_clase_virtual": true,
+      "origen_db": "postgresql",
+      "insert_ts": "14/12/2026, 20:13:50"
+    },
+    {
+      "fecha": "2026-12-15",
+      "año": "",
+      "carrera": "INGENIERÍA BIOMÉDICA",
+      "actividad": "Diagnóstico por Imágenes",
+      "actividad_completa": "Diagnóstico por Imágenes",
+      "comision": "",
+      "id_comision": "",
+      "horario": "14:00 - 17:00",
+      "horario_ini": "14:00",
+      "horario_fin": "17:00",
+      "turno": "Turno Mañana",
+      "ubicacion": "Sarmiento 1853",
+      "aula": "Aula B501 (5º Piso) - Sarmiento 1853",
+      "docente": "",
+      "dia_semana": "Martes",
+      "observacion": "Examen Final",
+      "es_clase_virtual": false,
+      "origen_db": "postgresql",
+      "insert_ts": "14/12/2026, 20:13:50"
+    },
+    {
+      "fecha": "2026-12-15",
+      "año": "",
+      "carrera": "INGENIERÍA BIOMÉDICA",
+      "actividad": "Electrónica Digital II",
+      "actividad_completa": "Electrónica Digital II",
+      "comision": "",
+      "id_comision": "",
+      "horario": "14:00 - 17:00",
+      "horario_ini": "14:00",
+      "horario_fin": "17:00",
+      "turno": "Turno Mañana",
+      "ubicacion": "Sarmiento 1853",
+      "aula": "Aula B403 (4° Piso) - Sarmiento 1853",
+      "docente": "",
+      "dia_semana": "Martes",
+      "observacion": "Examen Final",
+      "es_clase_virtual": false,
+      "origen_db": "postgresql",
+      "insert_ts": "14/12/2026, 20:13:50"
+    },
+    {
+      "fecha": "2026-12-15",
+      "año": "",
+      "carrera": "INGENIERÍA BIOMÉDICA",
+      "actividad": "Química II",
+      "actividad_completa": "Química II",
+      "comision": "",
+      "id_comision": "",
+      "horario": "14:00 - 17:00",
+      "horario_ini": "14:00",
+      "horario_fin": "17:00",
+      "turno": "Turno Mañana",
+      "ubicacion": "Sarmiento 1853",
+      "aula": "Aula B502 (5º Piso) - Sarmiento 1853",
+      "docente": "",
+      "dia_semana": "Martes",
+      "observacion": "Examen Final",
+      "es_clase_virtual": false,
+      "origen_db": "postgresql",
+      "insert_ts": "14/12/2026, 20:13:50"
+    },
+    {
+      "fecha": "2026-12-15",
+      "año": "",
+      "carrera": "INGENIERÍA EN COMPUTACIÓN",
+      "actividad": "Electrónica Digital II",
+      "actividad_completa": "Electrónica Digital II",
+      "comision": "",
+      "id_comision": "",
+      "horario": "14:00 - 17:00",
+      "horario_ini": "14:00",
+      "horario_fin": "17:00",
+      "turno": "Turno Mañana",
+      "ubicacion": "Sarmiento 1853",
+      "aula": "Aula B403 (4° Piso) - Sarmiento 1853",
+      "docente": "",
+      "dia_semana": "Martes",
+      "observacion": "Examen Final",
+      "es_clase_virtual": false,
+      "origen_db": "postgresql",
+      "insert_ts": "14/12/2026, 20:13:50"
+    },
+    {
+      "fecha": "2026-12-15",
+      "año": "",
+      "carrera": "INGENIERÍA EN FÍSICA MÉDICA",
+      "actividad": "Diagnóstico por Imágenes",
+      "actividad_completa": "Diagnóstico por Imágenes",
+      "comision": "",
+      "id_comision": "",
+      "horario": "14:00 - 17:00",
+      "horario_ini": "14:00",
+      "horario_fin": "17:00",
+      "turno": "Turno Mañana",
+      "ubicacion": "Sarmiento 1853",
+      "aula": "Aula B501 (5º Piso) - Sarmiento 1853",
+      "docente": "",
+      "dia_semana": "Martes",
+      "observacion": "Examen Final",
+      "es_clase_virtual": false,
+      "origen_db": "postgresql",
+      "insert_ts": "14/12/2026, 20:13:50"
+    },
+    {
+      "fecha": "2026-12-15",
+      "año": "",
+      "carrera": "INGENIERÍA EN FÍSICA MÉDICA",
+      "actividad": "Electrónica Digital II",
+      "actividad_completa": "Electrónica Digital II",
+      "comision": "",
+      "id_comision": "",
+      "horario": "14:00 - 17:00",
+      "horario_ini": "14:00",
+      "horario_fin": "17:00",
+      "turno": "Turno Mañana",
+      "ubicacion": "Sarmiento 1853",
+      "aula": "Aula B403 (4° Piso) - Sarmiento 1853",
+      "docente": "",
+      "dia_semana": "Martes",
+      "observacion": "Examen Final",
+      "es_clase_virtual": false,
+      "origen_db": "postgresql",
+      "insert_ts": "14/12/2026, 20:13:50"
+    },
+    {
+      "fecha": "2026-12-15",
+      "año": "",
+      "carrera": "INGENIERÍA EN FÍSICA MÉDICA",
+      "actividad": "Química II",
+      "actividad_completa": "Química II",
+      "comision": "",
+      "id_comision": "",
+      "horario": "14:00 - 17:00",
+      "horario_ini": "14:00",
+      "horario_fin": "17:00",
+      "turno": "Turno Mañana",
+      "ubicacion": "Sarmiento 1853",
+      "aula": "Aula B502 (5º Piso) - Sarmiento 1853",
+      "docente": "",
+      "dia_semana": "Martes",
+      "observacion": "Examen Final",
+      "es_clase_virtual": false,
+      "origen_db": "postgresql",
+      "insert_ts": "14/12/2026, 20:13:50"
+    },
+    {
+      "fecha": "2026-12-15",
+      "año": "",
+      "carrera": "LICENCIATURA EN CIENCIAS BIOLÓGICAS",
+      "actividad": "Bioinstrumentación",
+      "actividad_completa": "Bioinstrumentación",
+      "comision": "",
+      "id_comision": "",
+      "horario": "14:00 - 17:00",
+      "horario_ini": "14:00",
+      "horario_fin": "17:00",
+      "turno": "Turno Mañana",
+      "ubicacion": "Sarmiento 1853",
+      "aula": "Aula B302 (3° Piso) - Sarmiento 1853",
+      "docente": "",
+      "dia_semana": "Martes",
+      "observacion": "Examen Final",
+      "es_clase_virtual": false,
+      "origen_db": "postgresql",
+      "insert_ts": "14/12/2026, 20:13:50"
+    },
+    {
+      "fecha": "2026-12-15",
+      "año": "",
+      "carrera": "LICENCIATURA EN CIENCIAS BIOLÓGICAS",
+      "actividad": "Toxicología Ambiental",
+      "actividad_completa": "Toxicología Ambiental",
+      "comision": "",
+      "id_comision": "",
+      "horario": "14:00 - 17:00",
+      "horario_ini": "14:00",
+      "horario_fin": "17:00",
+      "turno": "Turno Mañana",
+      "ubicacion": "Virtual (Zoom)",
+      "aula": "",
+      "docente": "",
+      "dia_semana": "Martes",
+      "observacion": "Examen Final (virtual)",
+      "es_clase_virtual": true,
+      "origen_db": "postgresql",
+      "insert_ts": "14/12/2026, 20:13:50"
     },
     {
       "fecha": "2026-12-15",
@@ -1472,7 +2480,7 @@
       "observacion": "Examen Final",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "14/12/2026, 02:28:28"
+      "insert_ts": "14/12/2026, 20:13:50"
     },
     {
       "fecha": "2026-12-15",
@@ -1493,7 +2501,7 @@
       "observacion": "Examen Final",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "14/12/2026, 02:28:28"
+      "insert_ts": "14/12/2026, 20:13:50"
     },
     {
       "fecha": "2026-12-15",
@@ -1514,7 +2522,7 @@
       "observacion": "Examen Final",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "14/12/2026, 02:28:28"
+      "insert_ts": "14/12/2026, 20:13:50"
     },
     {
       "fecha": "2026-12-15",
@@ -1535,7 +2543,70 @@
       "observacion": "Tesis",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "14/12/2026, 02:28:28"
+      "insert_ts": "14/12/2026, 20:13:50"
+    },
+    {
+      "fecha": "2026-12-15",
+      "año": "",
+      "carrera": "LICENCIATURA EN PSICOLOGÍA",
+      "actividad": "Procesos Básicos I",
+      "actividad_completa": "Procesos Básicos I",
+      "comision": "",
+      "id_comision": "",
+      "horario": "18:00 - 22:00",
+      "horario_ini": "18:00",
+      "horario_fin": "22:00",
+      "turno": "Turno Vespertino",
+      "ubicacion": "Sarmiento 1853",
+      "aula": "Aula B501 (5º Piso) - Sarmiento 1853",
+      "docente": "",
+      "dia_semana": "Martes",
+      "observacion": "Examen Final",
+      "es_clase_virtual": false,
+      "origen_db": "postgresql",
+      "insert_ts": "14/12/2026, 20:13:50"
+    },
+    {
+      "fecha": "2026-12-15",
+      "año": "",
+      "carrera": "LICENCIATURA EN PSICOLOGÍA",
+      "actividad": "Psicofarmacología",
+      "actividad_completa": "Psicofarmacología",
+      "comision": "",
+      "id_comision": "",
+      "horario": "18:00 - 21:00",
+      "horario_ini": "18:00",
+      "horario_fin": "21:00",
+      "turno": "Turno Vespertino",
+      "ubicacion": "Sarmiento 1853",
+      "aula": "Aula B302 (3° Piso) - Sarmiento 1853",
+      "docente": "",
+      "dia_semana": "Martes",
+      "observacion": "Examen Final",
+      "es_clase_virtual": false,
+      "origen_db": "postgresql",
+      "insert_ts": "14/12/2026, 20:13:50"
+    },
+    {
+      "fecha": "2026-12-15",
+      "año": "",
+      "carrera": "LICENCIATURA EN PSICOLOGÍA",
+      "actividad": "Psicoinmunoneuroendocrinología",
+      "actividad_completa": "Psicoinmunoneuroendocrinología",
+      "comision": "",
+      "id_comision": "",
+      "horario": "18:00 - 21:00",
+      "horario_ini": "18:00",
+      "horario_fin": "21:00",
+      "turno": "Turno Vespertino",
+      "ubicacion": "Sarmiento 1853",
+      "aula": "Aula B403 (4° Piso) - Sarmiento 1853",
+      "docente": "",
+      "dia_semana": "Martes",
+      "observacion": "Examen Final",
+      "es_clase_virtual": false,
+      "origen_db": "postgresql",
+      "insert_ts": "14/12/2026, 20:13:50"
     },
     {
       "fecha": "2026-12-15",
@@ -1556,7 +2627,7 @@
       "observacion": "Examen Final (virtual)",
       "es_clase_virtual": true,
       "origen_db": "postgresql",
-      "insert_ts": "14/12/2026, 02:28:28"
+      "insert_ts": "14/12/2026, 20:13:50"
     },
     {
       "fecha": "2026-12-16",
@@ -1577,7 +2648,7 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "14/12/2026, 02:28:28"
+      "insert_ts": "14/12/2026, 20:13:50"
     },
     {
       "fecha": "2026-12-16",
@@ -1598,7 +2669,7 @@
       "observacion": "Examen Final",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "14/12/2026, 02:28:28"
+      "insert_ts": "14/12/2026, 20:13:50"
     },
     {
       "fecha": "2026-12-16",
@@ -1619,7 +2690,7 @@
       "observacion": "Examen Final",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "14/12/2026, 02:28:28"
+      "insert_ts": "14/12/2026, 20:13:50"
     },
     {
       "fecha": "2026-12-16",
@@ -1640,7 +2711,7 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "14/12/2026, 02:28:28"
+      "insert_ts": "14/12/2026, 20:13:50"
     },
     {
       "fecha": "2026-12-16",
@@ -1661,7 +2732,7 @@
       "observacion": "Examen Final",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "14/12/2026, 02:28:28"
+      "insert_ts": "14/12/2026, 20:13:50"
     },
     {
       "fecha": "2026-12-16",
@@ -1682,7 +2753,7 @@
       "observacion": "Examen Final",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "14/12/2026, 02:28:28"
+      "insert_ts": "14/12/2026, 20:13:50"
     },
     {
       "fecha": "2026-12-16",
@@ -1703,7 +2774,7 @@
       "observacion": "Examen Final",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "14/12/2026, 02:28:28"
+      "insert_ts": "14/12/2026, 20:13:50"
     },
     {
       "fecha": "2026-12-16",
@@ -1724,7 +2795,7 @@
       "observacion": "Examen Final",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "14/12/2026, 02:28:28"
+      "insert_ts": "14/12/2026, 20:13:50"
     },
     {
       "fecha": "2026-12-17",
@@ -1745,7 +2816,7 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "14/12/2026, 02:28:28"
+      "insert_ts": "14/12/2026, 20:13:50"
     },
     {
       "fecha": "2026-12-17",
@@ -1766,7 +2837,7 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "14/12/2026, 02:28:28"
+      "insert_ts": "14/12/2026, 20:13:50"
     },
     {
       "fecha": "2026-12-17",
@@ -1787,7 +2858,7 @@
       "observacion": "Examen Final",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "14/12/2026, 02:28:28"
+      "insert_ts": "14/12/2026, 20:13:50"
     },
     {
       "fecha": "2026-12-17",
@@ -1808,7 +2879,7 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "14/12/2026, 02:28:28"
+      "insert_ts": "14/12/2026, 20:13:50"
     },
     {
       "fecha": "2026-12-17",
@@ -1829,7 +2900,7 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "14/12/2026, 02:28:28"
+      "insert_ts": "14/12/2026, 20:13:50"
     },
     {
       "fecha": "2026-12-17",
@@ -1850,7 +2921,7 @@
       "observacion": "Examen Final",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "14/12/2026, 02:28:28"
+      "insert_ts": "14/12/2026, 20:13:50"
     },
     {
       "fecha": "2026-12-17",
@@ -1871,7 +2942,7 @@
       "observacion": "Examen Final",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "14/12/2026, 02:28:28"
+      "insert_ts": "14/12/2026, 20:13:50"
     },
     {
       "fecha": "2026-12-17",
@@ -1892,7 +2963,7 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "14/12/2026, 02:28:28"
+      "insert_ts": "14/12/2026, 20:13:50"
     },
     {
       "fecha": "2026-12-17",
@@ -1913,7 +2984,7 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "14/12/2026, 02:28:28"
+      "insert_ts": "14/12/2026, 20:13:50"
     },
     {
       "fecha": "2026-12-17",
@@ -1934,7 +3005,7 @@
       "observacion": "Examen Final",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "14/12/2026, 02:28:28"
+      "insert_ts": "14/12/2026, 20:13:50"
     },
     {
       "fecha": "2026-12-17",
@@ -1955,7 +3026,7 @@
       "observacion": "Examen Final",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "14/12/2026, 02:28:28"
+      "insert_ts": "14/12/2026, 20:13:50"
     },
     {
       "fecha": "2026-12-17",
@@ -1976,7 +3047,7 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "14/12/2026, 02:28:28"
+      "insert_ts": "14/12/2026, 20:13:50"
     },
     {
       "fecha": "2026-12-17",
@@ -1997,7 +3068,7 @@
       "observacion": "Examen Final",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "14/12/2026, 02:28:28"
+      "insert_ts": "14/12/2026, 20:13:50"
     },
     {
       "fecha": "2026-12-18",
@@ -2018,7 +3089,7 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "14/12/2026, 02:28:28"
+      "insert_ts": "14/12/2026, 20:13:50"
     },
     {
       "fecha": "2026-12-18",
@@ -2039,7 +3110,7 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "14/12/2026, 02:28:28"
+      "insert_ts": "14/12/2026, 20:13:50"
     },
     {
       "fecha": "2026-12-18",
@@ -2060,7 +3131,7 @@
       "observacion": "Examen Final",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "14/12/2026, 02:28:28"
+      "insert_ts": "14/12/2026, 20:13:50"
     },
     {
       "fecha": "2026-12-18",
@@ -2081,7 +3152,7 @@
       "observacion": "Tesis",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "14/12/2026, 02:28:28"
+      "insert_ts": "14/12/2026, 20:13:50"
     },
     {
       "fecha": "2026-12-18",
@@ -2102,7 +3173,7 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "14/12/2026, 02:28:28"
+      "insert_ts": "14/12/2026, 20:13:50"
     },
     {
       "fecha": "2026-12-18",
@@ -2123,7 +3194,7 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "14/12/2026, 02:28:28"
+      "insert_ts": "14/12/2026, 20:13:50"
     },
     {
       "fecha": "2026-12-18",
@@ -2144,7 +3215,7 @@
       "observacion": "Examen Final",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "14/12/2026, 02:28:28"
+      "insert_ts": "14/12/2026, 20:13:50"
     },
     {
       "fecha": "2026-12-18",
@@ -2165,7 +3236,7 @@
       "observacion": "Examen Final",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "14/12/2026, 02:28:28"
+      "insert_ts": "14/12/2026, 20:13:50"
     },
     {
       "fecha": "2026-12-18",
@@ -2186,7 +3257,7 @@
       "observacion": "Examen Final (virtual)",
       "es_clase_virtual": true,
       "origen_db": "postgresql",
-      "insert_ts": "14/12/2026, 02:28:28"
+      "insert_ts": "14/12/2026, 20:13:50"
     },
     {
       "fecha": "2026-12-19",
@@ -2207,7 +3278,7 @@
       "observacion": "Examen Final (virtual)",
       "es_clase_virtual": true,
       "origen_db": "postgresql",
-      "insert_ts": "14/12/2026, 02:28:28"
+      "insert_ts": "14/12/2026, 20:13:50"
     },
     {
       "fecha": "2026-12-21",
@@ -2228,7 +3299,7 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "14/12/2026, 02:28:28"
+      "insert_ts": "14/12/2026, 20:13:50"
     },
     {
       "fecha": "2026-12-21",
@@ -2249,7 +3320,7 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "14/12/2026, 02:28:28"
+      "insert_ts": "14/12/2026, 20:13:50"
     },
     {
       "fecha": "2026-12-21",
@@ -2270,7 +3341,7 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "14/12/2026, 02:28:28"
+      "insert_ts": "14/12/2026, 20:13:50"
     },
     {
       "fecha": "2026-12-21",
@@ -2291,7 +3362,7 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "14/12/2026, 02:28:28"
+      "insert_ts": "14/12/2026, 20:13:50"
     }
   ]
 }
