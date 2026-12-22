@@ -1,8 +1,8 @@
 {
   "ok": true,
-  "generatedAt": "2026-12-22T11:57:33+00:00",
+  "generatedAt": "2026-12-22T19:04:54+00:00",
   "source": "guarani",
-  "totalItems": 12,
+  "totalItems": 15,
   "rows": [
     {
       "fecha": "2026-12-22",
@@ -23,7 +23,28 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "22/12/2026, 08:57:33"
+      "insert_ts": "22/12/2026, 16:04:54"
+    },
+    {
+      "fecha": "2026-12-22",
+      "año": "1º año",
+      "carrera": "ESPECIALIZACIÓN EN ENFERMERÍA EN LA ATENCIÓN DEL PACIENTE CRÍTICO PEDIÁTRICO",
+      "actividad": "Cuidados de Enfermería en pacientes críticos pediátricos I",
+      "actividad_completa": "1 AÑO - Cuidados de Enfermería en pacientes críticos pediátricos I - Comisión 1",
+      "comision": "Comisión 1 (#640)",
+      "id_comision": "640",
+      "horario": "11:00 - 16:00",
+      "horario_ini": "11:00",
+      "horario_fin": "16:00",
+      "turno": "Turno Mañana",
+      "ubicacion": "Espacios UF",
+      "aula": "Aula A104 (1º Piso) - Sede Solís",
+      "docente": "",
+      "dia_semana": "Martes",
+      "observacion": "",
+      "es_clase_virtual": false,
+      "origen_db": "postgresql",
+      "insert_ts": "22/12/2026, 16:04:54"
     },
     {
       "fecha": "2026-12-22",
@@ -44,7 +65,7 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "22/12/2026, 08:57:33"
+      "insert_ts": "22/12/2026, 16:04:54"
     },
     {
       "fecha": "2026-12-22",
@@ -65,7 +86,7 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "22/12/2026, 08:57:33"
+      "insert_ts": "22/12/2026, 16:04:54"
     },
     {
       "fecha": "2026-12-22",
@@ -86,7 +107,7 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "22/12/2026, 08:57:33"
+      "insert_ts": "22/12/2026, 16:04:54"
     },
     {
       "fecha": "2026-12-23",
@@ -107,7 +128,7 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "22/12/2026, 08:57:33"
+      "insert_ts": "22/12/2026, 16:04:54"
     },
     {
       "fecha": "2026-12-23",
@@ -128,7 +149,7 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "22/12/2026, 08:57:33"
+      "insert_ts": "22/12/2026, 16:04:54"
     },
     {
       "fecha": "2026-12-24",
@@ -149,7 +170,7 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "22/12/2026, 08:57:33"
+      "insert_ts": "22/12/2026, 16:04:54"
     },
     {
       "fecha": "2026-12-28",
@@ -170,7 +191,28 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "22/12/2026, 08:57:33"
+      "insert_ts": "22/12/2026, 16:04:54"
+    },
+    {
+      "fecha": "2026-12-28",
+      "año": "1º año",
+      "carrera": "ESPECIALIZACIÓN EN ENFERMERÍA EN LA ATENCIÓN DEL PACIENTE CRÍTICO PEDIÁTRICO",
+      "actividad": "Cuidados de Enfermería en pacientes críticos pediátricos I",
+      "actividad_completa": "1 AÑO - Cuidados de Enfermería en pacientes críticos pediátricos I - Comisión 1",
+      "comision": "Comisión 1 (#640)",
+      "id_comision": "640",
+      "horario": "11:00 - 16:00",
+      "horario_ini": "11:00",
+      "horario_fin": "16:00",
+      "turno": "Turno Mañana",
+      "ubicacion": "Espacios UF",
+      "aula": "Aula A104 (1º Piso) - Sede Solís",
+      "docente": "",
+      "dia_semana": "Lunes",
+      "observacion": "",
+      "es_clase_virtual": false,
+      "origen_db": "postgresql",
+      "insert_ts": "22/12/2026, 16:04:54"
     },
     {
       "fecha": "2026-12-28",
@@ -191,7 +233,7 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "22/12/2026, 08:57:33"
+      "insert_ts": "22/12/2026, 16:04:54"
     },
     {
       "fecha": "2026-12-28",
@@ -212,7 +254,7 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "22/12/2026, 08:57:33"
+      "insert_ts": "22/12/2026, 16:04:54"
     },
     {
       "fecha": "2026-12-29",
@@ -233,7 +275,28 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "22/12/2026, 08:57:33"
+      "insert_ts": "22/12/2026, 16:04:54"
+    },
+    {
+      "fecha": "2026-12-29",
+      "año": "",
+      "carrera": "EVENTOS ESPECIALES",
+      "actividad": "Eventos Especiales UF",
+      "actividad_completa": "Eventos Especiales UF",
+      "comision": "Eventos Especiales UF (#743)",
+      "id_comision": "743",
+      "horario": "12:00 - 14:00",
+      "horario_ini": "12:00",
+      "horario_fin": "14:00",
+      "turno": "Turno Mañana",
+      "ubicacion": "Espacios UF",
+      "aula": "Aula A104 (1º Piso) - Sede Solís",
+      "docente": "",
+      "dia_semana": "Martes",
+      "observacion": "",
+      "es_clase_virtual": false,
+      "origen_db": "postgresql",
+      "insert_ts": "22/12/2026, 16:04:54"
     },
     {
       "fecha": "2026-12-29",
@@ -254,7 +317,7 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "22/12/2026, 08:57:33"
+      "insert_ts": "22/12/2026, 16:04:54"
     }
   ]
 }
