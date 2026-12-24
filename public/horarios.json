@@ -1,72 +1,9 @@
 {
   "ok": true,
-  "generatedAt": "2026-12-23T23:49:47+00:00",
+  "generatedAt": "2026-12-24T05:11:51+00:00",
   "source": "guarani",
-  "totalItems": 15,
+  "totalItems": 12,
   "rows": [
-    {
-      "fecha": "2026-12-23",
-      "año": "",
-      "carrera": "EVENTOS ESPECIALES",
-      "actividad": "Eventos Especiales HUFF",
-      "actividad_completa": "Eventos Especiales HUFF",
-      "comision": "Eventos Especiales HUFF (#744)",
-      "id_comision": "744",
-      "horario": "08:00 - 10:00",
-      "horario_ini": "08:00",
-      "horario_fin": "10:00",
-      "turno": "Turno Mañana",
-      "ubicacion": "Espacios UF",
-      "aula": "Aula A101 (1º Piso) - Sede Solís",
-      "docente": "",
-      "dia_semana": "Miércoles",
-      "observacion": "",
-      "es_clase_virtual": false,
-      "origen_db": "postgresql",
-      "insert_ts": "23/12/2026, 20:49:47"
-    },
-    {
-      "fecha": "2026-12-23",
-      "año": "",
-      "carrera": "EVENTOS ESPECIALES",
-      "actividad": "Eventos Especiales UF",
-      "actividad_completa": "Eventos Especiales UF",
-      "comision": "Eventos Especiales UF (#743)",
-      "id_comision": "743",
-      "horario": "12:00 - 14:00",
-      "horario_ini": "12:00",
-      "horario_fin": "14:00",
-      "turno": "Turno Mañana",
-      "ubicacion": "Espacios UF",
-      "aula": "Aula B502 (5º Piso) - Sarmiento 1853",
-      "docente": "",
-      "dia_semana": "Miércoles",
-      "observacion": "",
-      "es_clase_virtual": false,
-      "origen_db": "postgresql",
-      "insert_ts": "23/12/2026, 20:49:47"
-    },
-    {
-      "fecha": "2026-12-23",
-      "año": "",
-      "carrera": "EVENTOS ESPECIALES",
-      "actividad": "Eventos Especiales UF",
-      "actividad_completa": "Eventos Especiales UF",
-      "comision": "Eventos Especiales UF (#743)",
-      "id_comision": "743",
-      "horario": "12:00 - 14:00",
-      "horario_ini": "12:00",
-      "horario_fin": "14:00",
-      "turno": "Turno Mañana",
-      "ubicacion": "Espacios UF",
-      "aula": "Aula F405 - Sede Moreno",
-      "docente": "",
-      "dia_semana": "Miércoles",
-      "observacion": "",
-      "es_clase_virtual": false,
-      "origen_db": "postgresql",
-      "insert_ts": "23/12/2026, 20:49:47"
-    },
     {
       "fecha": "2026-12-24",
       "año": "",
@@ -86,7 +23,7 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "23/12/2026, 20:49:47"
+      "insert_ts": "24/12/2026, 02:11:51"
     },
     {
       "fecha": "2026-12-28",
@@ -107,7 +44,7 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "23/12/2026, 20:49:47"
+      "insert_ts": "24/12/2026, 02:11:51"
     },
     {
       "fecha": "2026-12-28",
@@ -128,7 +65,7 @@
       "observacion": "Tesis",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "23/12/2026, 20:49:47"
+      "insert_ts": "24/12/2026, 02:11:51"
     },
     {
       "fecha": "2026-12-28",
@@ -149,7 +86,7 @@
       "observacion": "Tesis",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "23/12/2026, 20:49:47"
+      "insert_ts": "24/12/2026, 02:11:51"
     },
     {
       "fecha": "2026-12-28",
@@ -170,7 +107,7 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "23/12/2026, 20:49:47"
+      "insert_ts": "24/12/2026, 02:11:51"
     },
     {
       "fecha": "2026-12-28",
@@ -191,7 +128,7 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "23/12/2026, 20:49:47"
+      "insert_ts": "24/12/2026, 02:11:51"
     },
     {
       "fecha": "2026-12-28",
@@ -212,7 +149,7 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "23/12/2026, 20:49:47"
+      "insert_ts": "24/12/2026, 02:11:51"
     },
     {
       "fecha": "2026-12-29",
@@ -233,7 +170,7 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "23/12/2026, 20:49:47"
+      "insert_ts": "24/12/2026, 02:11:51"
     },
     {
       "fecha": "2026-12-29",
@@ -254,7 +191,7 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "23/12/2026, 20:49:47"
+      "insert_ts": "24/12/2026, 02:11:51"
     },
     {
       "fecha": "2026-12-29",
@@ -275,7 +212,7 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "23/12/2026, 20:49:47"
+      "insert_ts": "24/12/2026, 02:11:51"
     },
     {
       "fecha": "2026-12-29",
@@ -296,7 +233,7 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "23/12/2026, 20:49:47"
+      "insert_ts": "24/12/2026, 02:11:51"
     },
     {
       "fecha": "2026-12-30",
@@ -317,7 +254,7 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "23/12/2026, 20:49:47"
+      "insert_ts": "24/12/2026, 02:11:51"
     }
   ]
 }
