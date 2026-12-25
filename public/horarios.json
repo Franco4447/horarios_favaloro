@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generatedAt": "2026-12-25T04:56:37+00:00",
+  "generatedAt": "2026-12-25T11:59:22+00:00",
   "source": "guarani",
   "totalItems": 11,
   "rows": [
@@ -23,7 +23,7 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "25/12/2026, 01:56:37"
+      "insert_ts": "25/12/2026, 08:59:22"
     },
     {
       "fecha": "2026-12-28",
@@ -44,7 +44,7 @@
       "observacion": "Tesis",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "25/12/2026, 01:56:37"
+      "insert_ts": "25/12/2026, 08:59:22"
     },
     {
       "fecha": "2026-12-28",
@@ -65,7 +65,7 @@
       "observacion": "Tesis",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "25/12/2026, 01:56:37"
+      "insert_ts": "25/12/2026, 08:59:22"
     },
     {
       "fecha": "2026-12-28",
@@ -86,7 +86,7 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "25/12/2026, 01:56:37"
+      "insert_ts": "25/12/2026, 08:59:22"
     },
     {
       "fecha": "2026-12-28",
@@ -107,7 +107,7 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "25/12/2026, 01:56:37"
+      "insert_ts": "25/12/2026, 08:59:22"
     },
     {
       "fecha": "2026-12-28",
@@ -128,7 +128,7 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "25/12/2026, 01:56:37"
+      "insert_ts": "25/12/2026, 08:59:22"
     },
     {
       "fecha": "2026-12-29",
@@ -149,7 +149,7 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "25/12/2026, 01:56:37"
+      "insert_ts": "25/12/2026, 08:59:22"
     },
     {
       "fecha": "2026-12-29",
@@ -170,7 +170,7 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "25/12/2026, 01:56:37"
+      "insert_ts": "25/12/2026, 08:59:22"
     },
     {
       "fecha": "2026-12-29",
@@ -191,7 +191,7 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "25/12/2026, 01:56:37"
+      "insert_ts": "25/12/2026, 08:59:22"
     },
     {
       "fecha": "2026-12-29",
@@ -212,7 +212,7 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "25/12/2026, 01:56:37"
+      "insert_ts": "25/12/2026, 08:59:22"
     },
     {
       "fecha": "2026-12-30",
@@ -233,7 +233,7 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "25/12/2026, 01:56:37"
+      "insert_ts": "25/12/2026, 08:59:22"
     }
   ]
 }
