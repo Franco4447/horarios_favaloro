@@ -1,8 +1,8 @@
 {
   "ok": true,
-  "generatedAt": "2026-12-28T02:42:03+00:00",
+  "generatedAt": "2026-12-28T10:56:21+00:00",
   "source": "guarani",
-  "totalItems": 11,
+  "totalItems": 14,
   "rows": [
     {
       "fecha": "2026-12-28",
@@ -23,7 +23,7 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "27/12/2026, 23:42:03"
+      "insert_ts": "28/12/2026, 07:56:21"
     },
     {
       "fecha": "2026-12-28",
@@ -44,7 +44,7 @@
       "observacion": "Tesis",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "27/12/2026, 23:42:03"
+      "insert_ts": "28/12/2026, 07:56:21"
     },
     {
       "fecha": "2026-12-28",
@@ -65,7 +65,7 @@
       "observacion": "Tesis",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "27/12/2026, 23:42:03"
+      "insert_ts": "28/12/2026, 07:56:21"
     },
     {
       "fecha": "2026-12-28",
@@ -86,7 +86,7 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "27/12/2026, 23:42:03"
+      "insert_ts": "28/12/2026, 07:56:21"
     },
     {
       "fecha": "2026-12-28",
@@ -107,7 +107,7 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "27/12/2026, 23:42:03"
+      "insert_ts": "28/12/2026, 07:56:21"
     },
     {
       "fecha": "2026-12-28",
@@ -128,7 +128,7 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "27/12/2026, 23:42:03"
+      "insert_ts": "28/12/2026, 07:56:21"
     },
     {
       "fecha": "2026-12-29",
@@ -149,7 +149,7 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "27/12/2026, 23:42:03"
+      "insert_ts": "28/12/2026, 07:56:21"
     },
     {
       "fecha": "2026-12-29",
@@ -170,7 +170,7 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "27/12/2026, 23:42:03"
+      "insert_ts": "28/12/2026, 07:56:21"
     },
     {
       "fecha": "2026-12-29",
@@ -191,7 +191,7 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "27/12/2026, 23:42:03"
+      "insert_ts": "28/12/2026, 07:56:21"
     },
     {
       "fecha": "2026-12-29",
@@ -212,7 +212,7 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "27/12/2026, 23:42:03"
+      "insert_ts": "28/12/2026, 07:56:21"
     },
     {
       "fecha": "2026-12-30",
@@ -233,7 +233,70 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "27/12/2026, 23:42:03"
+      "insert_ts": "28/12/2026, 07:56:21"
+    },
+    {
+      "fecha": "2027-01-04",
+      "año": "1º año",
+      "carrera": "MEDICINA",
+      "actividad": "Ecología, Ambiente y Salud",
+      "actividad_completa": "1 AÑO - Ecología, Ambiente y Salud - EAS - Comisión 1",
+      "comision": "EAS - Comisión 1 (#8425)",
+      "id_comision": "8425",
+      "horario": "08:30 - 13:30",
+      "horario_ini": "08:30",
+      "horario_fin": "13:30",
+      "turno": "Turno Mañana",
+      "ubicacion": "Espacios UF",
+      "aula": "Aula A101 (1º Piso) - Sede Solís",
+      "docente": "",
+      "dia_semana": "Lunes",
+      "observacion": "",
+      "es_clase_virtual": false,
+      "origen_db": "postgresql",
+      "insert_ts": "28/12/2026, 07:56:21"
+    },
+    {
+      "fecha": "2027-01-04",
+      "año": "5º año",
+      "carrera": "MEDICINA",
+      "actividad": "Emergentología y Catástrofes",
+      "actividad_completa": "5 AÑO - Emergentología y Catástrofes - EMER - Comisión 1",
+      "comision": "EMER - Comisión 1 (#8428)",
+      "id_comision": "8428",
+      "horario": "09:00 - 17:00",
+      "horario_ini": "09:00",
+      "horario_fin": "17:00",
+      "turno": "Turno Mañana",
+      "ubicacion": "Espacios UF",
+      "aula": "Aula A01 Magna PB - Sede Solís",
+      "docente": "",
+      "dia_semana": "Lunes",
+      "observacion": "",
+      "es_clase_virtual": false,
+      "origen_db": "postgresql",
+      "insert_ts": "28/12/2026, 07:56:21"
+    },
+    {
+      "fecha": "2027-01-04",
+      "año": "5º año",
+      "carrera": "MEDICINA",
+      "actividad": "Emergentología y Catástrofes",
+      "actividad_completa": "5 AÑO - Emergentología y Catástrofes - EMER - Comisión 1",
+      "comision": "EMER - Comisión 1 (#8428)",
+      "id_comision": "8428",
+      "horario": "09:00 - 17:00",
+      "horario_ini": "09:00",
+      "horario_fin": "17:00",
+      "turno": "Turno Mañana",
+      "ubicacion": "Espacios UF",
+      "aula": "Aula A501 (5º Piso) - Sede Solís",
+      "docente": "",
+      "dia_semana": "Lunes",
+      "observacion": "",
+      "es_clase_virtual": false,
+      "origen_db": "postgresql",
+      "insert_ts": "28/12/2026, 07:56:21"
     }
   ]
 }
