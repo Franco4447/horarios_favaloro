@@ -1,8 +1,8 @@
 {
   "ok": true,
-  "generatedAt": "2026-12-29T12:03:22+00:00",
+  "generatedAt": "2026-12-29T20:18:03+00:00",
   "source": "guarani",
-  "totalItems": 15,
+  "totalItems": 17,
   "rows": [
     {
       "fecha": "2026-12-29",
@@ -23,7 +23,7 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "29/12/2026, 09:03:22"
+      "insert_ts": "29/12/2026, 17:18:03"
     },
     {
       "fecha": "2026-12-29",
@@ -44,7 +44,7 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "29/12/2026, 09:03:22"
+      "insert_ts": "29/12/2026, 17:18:03"
     },
     {
       "fecha": "2026-12-29",
@@ -65,7 +65,7 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "29/12/2026, 09:03:22"
+      "insert_ts": "29/12/2026, 17:18:03"
     },
     {
       "fecha": "2026-12-29",
@@ -86,7 +86,7 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "29/12/2026, 09:03:22"
+      "insert_ts": "29/12/2026, 17:18:03"
     },
     {
       "fecha": "2026-12-30",
@@ -107,7 +107,28 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "29/12/2026, 09:03:22"
+      "insert_ts": "29/12/2026, 17:18:03"
+    },
+    {
+      "fecha": "2026-12-30",
+      "año": "",
+      "carrera": "EVENTOS ESPECIALES",
+      "actividad": "Eventos Especiales HUFF",
+      "actividad_completa": "Eventos Especiales HUFF",
+      "comision": "Eventos Especiales HUFF (#744)",
+      "id_comision": "744",
+      "horario": "09:00 - 14:30",
+      "horario_ini": "09:00",
+      "horario_fin": "14:30",
+      "turno": "Turno Mañana",
+      "ubicacion": "Espacios UF",
+      "aula": "Aula A102 (Entrepiso) - Sede Solís",
+      "docente": "",
+      "dia_semana": "Miércoles",
+      "observacion": "",
+      "es_clase_virtual": false,
+      "origen_db": "postgresql",
+      "insert_ts": "29/12/2026, 17:18:03"
     },
     {
       "fecha": "2027-01-04",
@@ -128,7 +149,7 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "29/12/2026, 09:03:22"
+      "insert_ts": "29/12/2026, 17:18:03"
     },
     {
       "fecha": "2027-01-04",
@@ -149,7 +170,7 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "29/12/2026, 09:03:22"
+      "insert_ts": "29/12/2026, 17:18:03"
     },
     {
       "fecha": "2027-01-04",
@@ -170,7 +191,7 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "29/12/2026, 09:03:22"
+      "insert_ts": "29/12/2026, 17:18:03"
     },
     {
       "fecha": "2027-01-04",
@@ -191,7 +212,7 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "29/12/2026, 09:03:22"
+      "insert_ts": "29/12/2026, 17:18:03"
     },
     {
       "fecha": "2027-01-04",
@@ -212,7 +233,7 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "29/12/2026, 09:03:22"
+      "insert_ts": "29/12/2026, 17:18:03"
     },
     {
       "fecha": "2027-01-05",
@@ -233,7 +254,7 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "29/12/2026, 09:03:22"
+      "insert_ts": "29/12/2026, 17:18:03"
     },
     {
       "fecha": "2027-01-05",
@@ -254,7 +275,7 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "29/12/2026, 09:03:22"
+      "insert_ts": "29/12/2026, 17:18:03"
     },
     {
       "fecha": "2027-01-05",
@@ -275,7 +296,28 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "29/12/2026, 09:03:22"
+      "insert_ts": "29/12/2026, 17:18:03"
+    },
+    {
+      "fecha": "2027-01-05",
+      "año": "",
+      "carrera": "EVENTOS ESPECIALES",
+      "actividad": "Eventos Especiales HUFF",
+      "actividad_completa": "Eventos Especiales HUFF",
+      "comision": "Eventos Especiales HUFF (#744)",
+      "id_comision": "744",
+      "horario": "12:30 - 15:00",
+      "horario_ini": "12:30",
+      "horario_fin": "15:00",
+      "turno": "Turno Mañana",
+      "ubicacion": "Espacios UF",
+      "aula": "Aula A101 (1º Piso) - Sede Solís",
+      "docente": "",
+      "dia_semana": "Martes",
+      "observacion": "",
+      "es_clase_virtual": false,
+      "origen_db": "postgresql",
+      "insert_ts": "29/12/2026, 17:18:03"
     },
     {
       "fecha": "2027-01-05",
@@ -296,7 +338,7 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "29/12/2026, 09:03:22"
+      "insert_ts": "29/12/2026, 17:18:03"
     },
     {
       "fecha": "2027-01-05",
@@ -317,7 +359,7 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "29/12/2026, 09:03:22"
+      "insert_ts": "29/12/2026, 17:18:03"
     }
   ]
 }
