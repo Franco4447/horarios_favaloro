@@ -1,156 +1,9 @@
 {
   "ok": true,
-  "generatedAt": "2026-12-28T21:24:32+00:00",
+  "generatedAt": "2026-12-29T03:54:46+00:00",
   "source": "guarani",
-  "totalItems": 17,
+  "totalItems": 15,
   "rows": [
-    {
-      "fecha": "2026-12-28",
-      "año": "",
-      "carrera": "EVENTOS ESPECIALES",
-      "actividad": "Eventos Especiales HUFF",
-      "actividad_completa": "Eventos Especiales HUFF",
-      "comision": "Eventos Especiales HUFF (#744)",
-      "id_comision": "744",
-      "horario": "08:00 - 10:00",
-      "horario_ini": "08:00",
-      "horario_fin": "10:00",
-      "turno": "Turno Mañana",
-      "ubicacion": "Espacios UF",
-      "aula": "Aula A101 (1º Piso) - Sede Solís",
-      "docente": "",
-      "dia_semana": "Lunes",
-      "observacion": "",
-      "es_clase_virtual": false,
-      "origen_db": "postgresql",
-      "insert_ts": "28/12/2026, 18:24:32"
-    },
-    {
-      "fecha": "2026-12-28",
-      "año": "",
-      "carrera": "LICENCIATURA EN INSTRUMENTACIÓN QUIRÚRGICA",
-      "actividad": "Trabajo Final",
-      "actividad_completa": "Trabajo Final",
-      "comision": "",
-      "id_comision": "",
-      "horario": "10:00 - 13:00",
-      "horario_ini": "10:00",
-      "horario_fin": "13:00",
-      "turno": "Turno Mañana",
-      "ubicacion": "Solís 453",
-      "aula": "Aula A102 (Entrepiso) - Sede Solís",
-      "docente": "",
-      "dia_semana": "Lunes",
-      "observacion": "Tesis",
-      "es_clase_virtual": false,
-      "origen_db": "postgresql",
-      "insert_ts": "28/12/2026, 18:24:32"
-    },
-    {
-      "fecha": "2026-12-28",
-      "año": "",
-      "carrera": "LICENCIATURA EN INSTRUMENTACIÓN QUIRÚRGICA - CICLO DE COMPLEMENTACIÓN CURRICULAR",
-      "actividad": "Trabajo Final",
-      "actividad_completa": "Trabajo Final",
-      "comision": "",
-      "id_comision": "",
-      "horario": "10:00 - 13:00",
-      "horario_ini": "10:00",
-      "horario_fin": "13:00",
-      "turno": "Turno Mañana",
-      "ubicacion": "Solís 453",
-      "aula": "Aula A102 (Entrepiso) - Sede Solís",
-      "docente": "",
-      "dia_semana": "Lunes",
-      "observacion": "Tesis",
-      "es_clase_virtual": false,
-      "origen_db": "postgresql",
-      "insert_ts": "28/12/2026, 18:24:32"
-    },
-    {
-      "fecha": "2026-12-28",
-      "año": "1º año",
-      "carrera": "ESPECIALIZACIÓN EN ENFERMERÍA EN LA ATENCIÓN DEL PACIENTE CRÍTICO PEDIÁTRICO",
-      "actividad": "Cuidados de Enfermería en pacientes críticos pediátricos I",
-      "actividad_completa": "1 AÑO - Cuidados de Enfermería en pacientes críticos pediátricos I - Comisión 1",
-      "comision": "Comisión 1 (#640)",
-      "id_comision": "640",
-      "horario": "11:00 - 16:00",
-      "horario_ini": "11:00",
-      "horario_fin": "16:00",
-      "turno": "Turno Mañana",
-      "ubicacion": "Espacios UF",
-      "aula": "Aula A104 (1º Piso) - Sede Solís",
-      "docente": "",
-      "dia_semana": "Lunes",
-      "observacion": "",
-      "es_clase_virtual": false,
-      "origen_db": "postgresql",
-      "insert_ts": "28/12/2026, 18:24:32"
-    },
-    {
-      "fecha": "2026-12-28",
-      "año": "",
-      "carrera": "EVENTOS ESPECIALES",
-      "actividad": "Eventos Especiales HUFF",
-      "actividad_completa": "Eventos Especiales HUFF",
-      "comision": "Eventos Especiales HUFF (#744)",
-      "id_comision": "744",
-      "horario": "13:00 - 14:00",
-      "horario_ini": "13:00",
-      "horario_fin": "14:00",
-      "turno": "Turno Mañana",
-      "ubicacion": "Espacios UF",
-      "aula": "Aula A102 (Entrepiso) - Sede Solís",
-      "docente": "",
-      "dia_semana": "Lunes",
-      "observacion": "",
-      "es_clase_virtual": false,
-      "origen_db": "postgresql",
-      "insert_ts": "28/12/2026, 18:24:32"
-    },
-    {
-      "fecha": "2026-12-28",
-      "año": "",
-      "carrera": "EVENTOS ESPECIALES",
-      "actividad": "Eventos Especiales HUFF",
-      "actividad_completa": "Eventos Especiales HUFF",
-      "comision": "Eventos Especiales HUFF (#744)",
-      "id_comision": "744",
-      "horario": "13:00 - 14:00",
-      "horario_ini": "13:00",
-      "horario_fin": "14:00",
-      "turno": "Turno Mañana",
-      "ubicacion": "Espacios UF",
-      "aula": "Aula E201 - Sede Belgrano",
-      "docente": "",
-      "dia_semana": "Lunes",
-      "observacion": "",
-      "es_clase_virtual": false,
-      "origen_db": "postgresql",
-      "insert_ts": "28/12/2026, 18:24:32"
-    },
-    {
-      "fecha": "2026-12-28",
-      "año": "",
-      "carrera": "EVENTOS ESPECIALES",
-      "actividad": "Eventos Especiales UF",
-      "actividad_completa": "Eventos Especiales UF",
-      "comision": "Eventos Especiales UF (#743)",
-      "id_comision": "743",
-      "horario": "15:00 - 16:00",
-      "horario_ini": "15:00",
-      "horario_fin": "16:00",
-      "turno": "Turno Vespertino",
-      "ubicacion": "Espacios UF",
-      "aula": "Aula A101 (1º Piso) - Sede Solís",
-      "docente": "",
-      "dia_semana": "Lunes",
-      "observacion": "",
-      "es_clase_virtual": false,
-      "origen_db": "postgresql",
-      "insert_ts": "28/12/2026, 18:24:32"
-    },
     {
       "fecha": "2026-12-29",
       "año": "",
@@ -170,7 +23,7 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "28/12/2026, 18:24:32"
+      "insert_ts": "29/12/2026, 00:54:46"
     },
     {
       "fecha": "2026-12-29",
@@ -191,7 +44,7 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "28/12/2026, 18:24:32"
+      "insert_ts": "29/12/2026, 00:54:46"
     },
     {
       "fecha": "2026-12-29",
@@ -212,7 +65,7 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "28/12/2026, 18:24:32"
+      "insert_ts": "29/12/2026, 00:54:46"
     },
     {
       "fecha": "2026-12-29",
@@ -233,7 +86,7 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "28/12/2026, 18:24:32"
+      "insert_ts": "29/12/2026, 00:54:46"
     },
     {
       "fecha": "2026-12-30",
@@ -254,7 +107,7 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "28/12/2026, 18:24:32"
+      "insert_ts": "29/12/2026, 00:54:46"
     },
     {
       "fecha": "2027-01-04",
@@ -275,7 +128,7 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "28/12/2026, 18:24:32"
+      "insert_ts": "29/12/2026, 00:54:46"
     },
     {
       "fecha": "2027-01-04",
@@ -296,7 +149,7 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "28/12/2026, 18:24:32"
+      "insert_ts": "29/12/2026, 00:54:46"
     },
     {
       "fecha": "2027-01-04",
@@ -317,7 +170,7 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "28/12/2026, 18:24:32"
+      "insert_ts": "29/12/2026, 00:54:46"
     },
     {
       "fecha": "2027-01-04",
@@ -338,7 +191,7 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "28/12/2026, 18:24:32"
+      "insert_ts": "29/12/2026, 00:54:46"
     },
     {
       "fecha": "2027-01-04",
@@ -359,7 +212,112 @@
       "observacion": "",
       "es_clase_virtual": false,
       "origen_db": "postgresql",
-      "insert_ts": "28/12/2026, 18:24:32"
+      "insert_ts": "29/12/2026, 00:54:46"
+    },
+    {
+      "fecha": "2027-01-05",
+      "año": "",
+      "carrera": "EVENTOS ESPECIALES",
+      "actividad": "Eventos Especiales HUFF",
+      "actividad_completa": "Eventos Especiales HUFF",
+      "comision": "Eventos Especiales HUFF (#744)",
+      "id_comision": "744",
+      "horario": "07:30 - 08:00",
+      "horario_ini": "07:30",
+      "horario_fin": "08:00",
+      "turno": "Turno Mañana",
+      "ubicacion": "Espacios UF",
+      "aula": "Aula A101 (1º Piso) - Sede Solís",
+      "docente": "",
+      "dia_semana": "Martes",
+      "observacion": "",
+      "es_clase_virtual": false,
+      "origen_db": "postgresql",
+      "insert_ts": "29/12/2026, 00:54:46"
+    },
+    {
+      "fecha": "2027-01-05",
+      "año": "5º año",
+      "carrera": "MEDICINA",
+      "actividad": "Emergentología y Catástrofes",
+      "actividad_completa": "5 AÑO - Emergentología y Catástrofes - EMER - Comisión 1",
+      "comision": "EMER - Comisión 1 (#8428)",
+      "id_comision": "8428",
+      "horario": "09:00 - 17:00",
+      "horario_ini": "09:00",
+      "horario_fin": "17:00",
+      "turno": "Turno Mañana",
+      "ubicacion": "Espacios UF",
+      "aula": "Aula A01 Magna PB - Sede Solís",
+      "docente": "",
+      "dia_semana": "Martes",
+      "observacion": "",
+      "es_clase_virtual": false,
+      "origen_db": "postgresql",
+      "insert_ts": "29/12/2026, 00:54:46"
+    },
+    {
+      "fecha": "2027-01-05",
+      "año": "5º año",
+      "carrera": "MEDICINA",
+      "actividad": "Emergentología y Catástrofes",
+      "actividad_completa": "5 AÑO - Emergentología y Catástrofes - EMER - Comisión 1",
+      "comision": "EMER - Comisión 1 (#8428)",
+      "id_comision": "8428",
+      "horario": "09:00 - 17:00",
+      "horario_ini": "09:00",
+      "horario_fin": "17:00",
+      "turno": "Turno Mañana",
+      "ubicacion": "Espacios UF",
+      "aula": "Aula A501 (5º Piso) - Sede Solís",
+      "docente": "",
+      "dia_semana": "Martes",
+      "observacion": "",
+      "es_clase_virtual": false,
+      "origen_db": "postgresql",
+      "insert_ts": "29/12/2026, 00:54:46"
+    },
+    {
+      "fecha": "2027-01-05",
+      "año": "",
+      "carrera": "EVENTOS ESPECIALES",
+      "actividad": "Eventos Especiales HUFF",
+      "actividad_completa": "Eventos Especiales HUFF",
+      "comision": "Eventos Especiales HUFF (#744)",
+      "id_comision": "744",
+      "horario": "13:00 - 14:00",
+      "horario_ini": "13:00",
+      "horario_fin": "14:00",
+      "turno": "Turno Mañana",
+      "ubicacion": "Espacios UF",
+      "aula": "Aula A104 (1º Piso) - Sede Solís",
+      "docente": "",
+      "dia_semana": "Martes",
+      "observacion": "",
+      "es_clase_virtual": false,
+      "origen_db": "postgresql",
+      "insert_ts": "29/12/2026, 00:54:46"
+    },
+    {
+      "fecha": "2027-01-05",
+      "año": "",
+      "carrera": "EVENTOS ESPECIALES",
+      "actividad": "Eventos Especiales HUFF",
+      "actividad_completa": "Eventos Especiales HUFF",
+      "comision": "Eventos Especiales HUFF (#744)",
+      "id_comision": "744",
+      "horario": "13:30 - 15:30",
+      "horario_ini": "13:30",
+      "horario_fin": "15:30",
+      "turno": "Turno Mañana",
+      "ubicacion": "Espacios UF",
+      "aula": "Aula A102 (Entrepiso) - Sede Solís",
+      "docente": "",
+      "dia_semana": "Martes",
+      "observacion": "",
+      "es_clase_virtual": false,
+      "origen_db": "postgresql",
+      "insert_ts": "29/12/2026, 00:54:46"
     }
   ]
 }
